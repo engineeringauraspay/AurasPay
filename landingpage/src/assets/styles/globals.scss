@@ -1,0 +1,143 @@
+// Initialize Tailwind CSS
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// Import signature font
+@font-face {
+  font-family: LaBelleAurore;
+  src: url("/fonts/signature/LaBelleAurore.ttf");
+  font-display: swap;
+}
+
+.signature{
+  font-family: LaBelleAurore;
+}
+
+// CSS Reset
+* {
+  box-sizing: border-box;
+}
+
+// Base Styles
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  scroll-behavior:smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+// Dark Theme (default)
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  color: white;
+  background: #000000;
+}
+
+// Light Theme
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  color: #0f172a;
+  background: #ffffff;
+}
+
+// Force GPU Acceleration 
+nav, .nav{
+  backface-visibility: hidden;
+  transform: translate3d(0, 0, 0);
+  will-change: transform; 
+}
+
+
+// Typography
+p {
+  @apply font-medium leading-relaxed tracking-wide text-sm sm:text-base;
+}
+
+html.dark p {
+  @apply text-gray-400;
+}
+
+html.light p {
+  @apply text-slate-700;
+}
+
+h1 {
+  @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold;
+}
+
+html.dark h1 {
+  @apply text-white;
+}
+
+html.light h1 {
+  @apply text-slate-900;
+}
+
+h2 {
+  @apply text-lg sm:text-xl;
+}
+
+html.dark h2 {
+  @apply text-white;
+}
+
+html.light h2 {
+  @apply text-slate-900;
+}
+
+h3 {
+  @apply text-lg sm:text-xl;
+}
+
+html.dark h3 {
+  @apply text-white;
+}
+
+html.light h3 {
+  @apply text-slate-900;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.inline-link {
+  @apply underline-offset-8 transition-all duration-300 hover:underline;
+}
+
+html.dark .inline-link {
+  @apply text-gray-300 hover:text-white;
+}
+
+html.light .inline-link {
+  @apply text-slate-700 hover:text-slate-900;
+}
+
+
+// Load Theme Colors
+.bg-main {
+  background: var(--main-color);
+}
+.bg-main-hover:hover {
+    background: var(--main-color-darker);
+}
+.text-main {
+  color: var(--main-color-lighter);
+}
+.button-text{
+  color: var(--main-text-color);
+}
+.text-main-hover:hover {
+  color: var(--main-color);
+}

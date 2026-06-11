@@ -1,0 +1,116 @@
+/**
+ * Base styles - Core reset and foundational styles
+ * This file contains fundamental styling that applies across the entire application
+ */
+
+html {
+    height: 100%;
+    color-scheme: dark light;
+}
+
+/* Force dark color scheme for native form controls in dark mode */
+[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+[data-theme="dark"] select,
+[data-theme="dark"] option {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+}
+
+body {
+    font-family: var(--font-inter), Inter, system-ui, sans-serif;
+    background: var(--color-bg-tertiary);
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #a2abb1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8c959b;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Sidebar-specific scrollbar: slimmer and darker than page scrollbar */
+.sidebar-scrollbar {
+    -ms-overflow-style: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #6b6f73 transparent;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb {
+    background: #6b6f73;
+    border-radius: 20px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #56595b;
+}
+
+.logo * {
+    fill: var(--color-text-secondary) !important;
+}
+
+/* Ensure chart elements have no transitions that could interfere */
+svg,
+svg *,
+.recharts-wrapper,
+.recharts-wrapper *,
+.recharts-surface,
+.recharts-surface *,
+.recharts-area,
+.recharts-area *,
+.recharts-dot,
+.recharts-dot *,
+.recharts-active-dot,
+.recharts-active-dot * {
+    transition: none !important;
+}
+
+/* 
+ * Instant theme switching: Disable background-color transitions during theme change
+ * The ThemeContext will toggle this class on html element during theme switch
+ */
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+    transition-duration: 0s !important;
+}

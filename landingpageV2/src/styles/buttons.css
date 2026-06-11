@@ -1,0 +1,19 @@
+.btn {
+  @apply inline-block rounded-[14px] border border-transparent font-semibold capitalize transition px-6 py-3 text-white;
+}
+
+.btn-sm {
+  @apply rounded-lg px-4 py-2 text-sm;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-primary/90 text-white;
+}
+
+.btn-secondary {
+  @apply bg-white hover:bg-white/95 text-text-dark;
+}
+
+.btn-outline-primary {
+  @apply border-primary bg-transparent hover:bg-primary/10 text-white;
+}

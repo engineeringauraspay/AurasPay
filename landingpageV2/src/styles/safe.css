@@ -1,0 +1,15 @@
+.blog-carousel-pagination .swiper-pagination-bullet {
+  @apply bg-default w-2 h-2 rounded-full mx-1;
+}
+
+.blog-carousel-pagination .swiper-pagination-bullet-active {
+  @apply bg-text-light;
+}
+
+.swiper-pagination-bullet {
+  @apply bg-default! w-2 h-2 rounded-full mx-1;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-text-light!;
+}

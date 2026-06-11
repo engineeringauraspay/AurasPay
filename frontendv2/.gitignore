@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.yarn
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# Builds
+build/
+dist/
+.tmp/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Prisma
+prisma/migrations/
+
+# Misc
+coverage/
+*.local

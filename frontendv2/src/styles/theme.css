@@ -1,0 +1,127 @@
+/**
+ * Theme CSS - Default Orange theme with CSS custom properties
+ * Using Tailwind CSS v4 @theme directive for design tokens
+ * This is the default/production theme
+ */
+
+/* ===== DEFAULT THEME (Orange) ===== */
+@theme {
+    /* Primary Brand Colors */
+    --color-primary: #fe4e00;
+    --color-primary-light: #ff6b1a;
+    --color-brand-primary: #fe4e00;
+    --color-brand-primary-light: #ff6b1a;
+    --color-brand-surface: rgba(254, 78, 0, 0.1);
+    --color-brand-border: rgba(254, 78, 0, 0.2);
+    --color-brand-glow: rgba(254, 78, 0, 0.3);
+    --color-accent: #ff8c4d;
+}
+
+/* Light Mode Colors (Default) */
+:root {
+    /* Primary Brand Colors - kept for backward compatibility */
+    --color-primary: #fe4e00;
+    --color-primary-light: #ff6b1a;
+
+    /* Background Colors - Light, clean grays */
+    --color-bg-primary: #f8fafc;
+    --color-bg-secondary: #ffffff;
+    --color-bg-tertiary: #f1f5f9;
+    --color-bg-card: #ffffff;
+    --color-bg-hover: rgba(0, 0, 0, 0.03);
+    --color-bg-input: #ffffff;
+
+    /* Border Colors - Transparent in light mode for cleaner look */
+    --color-border-primary: transparent;
+    --color-border-secondary: transparent;
+    --color-border-tertiary: #cbd5e1;
+    --color-border-input: #e2e8f0;
+    --color-border-table: #e2e8f0;
+
+    /* Shell (Header/Sidebar) borders - visible in light mode */
+    --color-border-shell: var(--color-border-input);
+
+    /* Text Colors - Dark text for light mode */
+    --color-text-primary: #0f172a;
+    --color-text-secondary: #475569;
+    --color-text-muted: #64748b;
+    --color-text-placeholder: #94a3b8;
+
+    /* State/Status Colors */
+    --color-error: #ef4444;
+    --color-success: #10B981;
+    --color-warning: #F59E0B;
+    --color-info: #3B82F6;
+
+    /* Shadow */
+    --color-shadow-primary: rgba(0, 0, 0, 0.1);
+
+    /* Sidebar - Light background */
+    --color-sidebar-bg: #ffffff;
+    --color-sidebar-active-bg: var(--color-brand-surface);
+    --color-sidebar-active-border: var(--color-brand-border);
+
+    /* Brand Colors - Dynamic theming support */
+    --color-brand-primary: #fe4e00;
+    --color-brand-primary-light: #ff6b1a;
+    --color-brand-surface: rgba(254, 78, 0, 0.1);
+    --color-brand-border: rgba(254, 78, 0, 0.2);
+    --color-brand-glow: rgba(254, 78, 0, 0.3);
+    --color-accent: #ff8c4d;
+    --color-button-text: #ffffff;
+
+    /* Card accent colors */
+    --color-card-accent: #ff8c4d;
+    --color-card-accent-muted: #fe4e00;
+
+    /* Map Colors - Light mode (lighter gray tones) */
+    --color-map-fill: #d1d5db;
+    --color-map-stroke: #e5e7eb;
+    --color-map-hover: #9ca3af;
+
+    /* Brand Image Filters (for logo color adjustment) */
+    --brand-hue-rotate: hue-rotate(0deg);
+    --brand-saturate: saturate(1);
+    --brand-brightness: brightness(1);
+}
+
+/* Dark Mode Override */
+.dark {
+    /* Background Colors */
+    --color-bg-primary: #030303;
+    --color-bg-secondary: #0a0a0a;
+    --color-bg-tertiary: #141414;
+    --color-bg-card: #0a0a0a;
+    --color-bg-hover: rgba(255, 255, 255, 0.06);
+    --color-bg-input: rgba(20, 20, 20, 0.9);
+
+    /* Border Colors */
+    --color-border-primary: #1e1e1e;
+    --color-border-secondary: #2a2a2a;
+    --color-border-tertiary: #3a3a3a;
+    --color-border-input: #2a2a2a;
+    --color-border-table: #2a2a2a;
+
+    /* Shell (Header/Sidebar) borders */
+    --color-border-shell: var(--color-border-primary);
+
+    /* Text Colors */
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #e0e0e0;
+    --color-text-muted: rgba(255, 255, 255, 0.65);
+    --color-text-placeholder: #6b6b6b;
+
+    /* Sidebar */
+    --color-sidebar-bg: var(--color-bg-secondary);
+    --color-sidebar-active-bg: var(--color-brand-surface);
+    --color-sidebar-active-border: var(--color-brand-border);
+
+    /* Card accent colors */
+    --color-card-accent: #ff8c4d;
+    --color-card-accent-muted: #fe4e00;
+
+    /* Map Colors - Dark mode (darker gray tones) */
+    --color-map-fill: #3a3a3a;
+    --color-map-stroke: #4a4a4a;
+    --color-map-hover: #5a5a5a;
+}

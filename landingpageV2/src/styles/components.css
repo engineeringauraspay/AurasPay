@@ -1,0 +1,159 @@
+/* section style */
+.section {
+  @apply pt-15 pb-10 lg:pt-25 lg:pb-15;
+}
+
+/* container */
+.container {
+  @apply mx-auto xl:max-w-[1320px]! px-4;
+}
+/* glow layer */
+.glow-layer {
+  @apply pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 rotate-20 w-150 h-50 bg-white/8 blur-3xl rounded-full -z-10;
+}
+
+/* social icons */
+.social-icons {
+  @apply space-x-4;
+}
+.social-icons li {
+  @apply inline-block;
+}
+.social-icons li a {
+  @apply flex h-8 w-8 items-center justify-center text-center leading-9 text-white text-2xl;
+}
+.social-icons li a svg {
+  @apply h-8 w-8;
+}
+
+/* rating */
+.stars {
+  @apply inline-block leading-loose text-[1.6rem];
+
+  &::before {
+    content: "★★★★★";
+    letter-spacing: 4px;
+    background: linear-gradient(
+      90deg,
+      var(--color-quinary) calc(var(--rating) / 5 * 100%),
+      #e7e7e7 calc(var(--rating) / 5 * 100%)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* notice */
+.notice {
+  @apply mb-6 rounded-lg border px-8 py-6;
+}
+.notice-head {
+  @apply flex items-center;
+  svg {
+    @apply mr-3;
+  }
+  p {
+    @apply font-primary text-xl font-semibold text-default;
+  }
+}
+.notice-body {
+  @apply mt-3;
+  p {
+    @apply my-0;
+  }
+}
+.notice.note {
+  @apply text-[#1B83E2];
+  @apply border-current;
+}
+.notice.tip {
+  @apply text-[#40D294];
+  @apply border-current;
+}
+.notice.info {
+  @apply text-[#E3A72C];
+  @apply border-current;
+}
+.notice.warning {
+  @apply text-[#DB2C23];
+  @apply border-current;
+}
+
+/* tab */
+.tab {
+  @apply overflow-hidden rounded-lg border border-border;
+}
+.tab-nav {
+  @apply flex border-b border-border bg-body;
+  @apply m-0!;
+  @apply list-none!;
+}
+.tab-nav-item {
+  @apply cursor-pointer border-b-[3px] border-transparent py-2 text-lg text-text-light! opacity-80;
+  @apply my-0!;
+  @apply px-8!;
+}
+.tab-nav-item.active {
+  @apply border-b-[3px] border-border opacity-100;
+}
+.tab-content {
+  @apply px-5;
+}
+.tab-content-panel {
+  @apply p-8;
+  p {
+    @apply mb-0;
+  }
+}
+.tab-content-panel.active {
+  @apply block;
+}
+
+/* accordion */
+.accordion {
+  @apply mb-6 overflow-hidden rounded-lg border border-border bg-body;
+}
+
+.accordion-header {
+  @apply flex w-full cursor-pointer items-center justify-between px-8 py-4 text-lg text-text-light;
+}
+
+.accordion-icon {
+  @apply h-[.8em] w-[.8em] -rotate-90 transition-transform duration-200;
+}
+
+.accordion-content {
+  @apply max-h-0 overflow-hidden px-8 py-0;
+}
+
+.accordion.active .accordion-icon {
+  @apply rotate-0;
+}
+
+.accordion.active .accordion-content {
+  @apply max-h-screen;
+}
+
+/* content style */
+.content {
+  @apply prose max-w-none;
+  @apply prose-headings:mb-[.3em] prose-headings:mt-[.6em] prose-headings:text-text-light;
+  @apply prose-h1:text-h1-sm md:prose-h1:text-h1;
+  @apply prose-h2:text-h2-sm md:prose-h2:text-h2;
+  @apply prose-h3:text-h3-sm md:prose-h3:text-h3;
+  @apply prose-p:text-base prose-p:text-default;
+  @apply prose-a:text-text-light prose-a:[&.btn]:no-underline;
+  @apply prose-img:max-w-full prose-img:rounded;
+  @apply prose-strong:text-text-light;
+  @apply prose-hr:border-border;
+  @apply prose-pre:rounded-lg prose-pre:bg-dark;
+  @apply prose-code:text-text-dark;
+  @apply prose-li:text-default;
+  @apply prose-blockquote:rounded-lg prose-blockquote:border prose-blockquote:border-l-10 prose-blockquote:border-primary prose-blockquote:bg-body prose-blockquote:px-8 prose-blockquote:py-10 prose-blockquote:font-primary prose-blockquote:text-2xl prose-blockquote:not-italic prose-blockquote:text-text-dark;
+  @apply prose-table:relative prose-table:overflow-hidden prose-table:rounded-lg prose-table:before:absolute prose-table:before:left-0 prose-table:before:top-0 prose-table:before:h-full prose-table:before:w-full prose-table:before:rounded-[inherit] prose-table:before:border prose-table:before:border-border prose-table:before:content-[""];
+  @apply prose-thead:border-border prose-thead:bg-body;
+  @apply prose-th:relative prose-th:z-10 prose-th:px-4 prose-th:py-[18px] prose-th:text-text-light;
+  @apply prose-tr:border-border prose-tr:text-text-light;
+  @apply prose-td:relative prose-td:z-10 prose-td:px-3 prose-td:py-[18px];
+}

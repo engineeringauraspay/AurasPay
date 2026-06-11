@@ -1,0 +1,54 @@
+{
+  "site": {
+    "title": "Auras Pay",
+    "base_url": "https://auraspay.com",
+    "base_path": "/",
+    "trailing_slash": false,
+    "favicon": "/favicon.ico",
+    "logo": "/images/brands/auraspaylogo.png",
+    "logo_width": "150",
+    "logo_height": "40",
+    "logo_text": "Auras Pay"
+  },
+
+  "settings": {
+    "searchable_folders": ["blog", "authors"],
+    "pagination": 6
+  },
+
+  "announcement": {
+    "enable": false,
+    "content": "This is an announcement message!",
+    "expire_days": 7
+  },
+
+  "params": {
+    "contact_form_action": "https://formspree.io/f/xojyyvzj",
+    "footer_description": "Non-custodial payment infrastructure for businesses accepting crypto payments through direct wallet-to-wallet settlement.",
+    "copyright": "© 2026 AURAS Technologies MENA FZCO. All rights reserved."
+  },
+
+  "contact": {
+    "address": "Dubai, United Arab Emirates",
+    "phone": "+971 50 138 6897",
+    "email": "support@auraspay.com",
+    "working_hours": "24/7 Support Available"
+  },
+
+  "navigation_button": {
+    "enable": true,
+    "label": "Request Demo",
+    "link": "/contact"
+  },
+
+  "google_tag_manager": {
+    "enable": false,
+    "gtm_id": "GTM-XXXXXX"
+  },
+
+  "metadata": {
+    "meta_author": "Auras Pay",
+    "meta_image": "/images/ogimage.png",
+    "meta_description": "Non-custodial payment infrastructure for businesses accepting crypto payments through direct wallet-to-wallet settlement."
+  }
+}

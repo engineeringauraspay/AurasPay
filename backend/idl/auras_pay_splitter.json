@@ -1,0 +1,238 @@
+{
+  "address": "2c2Qv6eTQ43tWHEnwmMwByjWUJoneAoUh2yY9zPghyx7",
+  "metadata": {
+    "name": "contract",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "split_payment",
+      "docs": [
+        "Split a SOL payment: 99% to merchant, 1% to platform fee wallet."
+      ],
+      "discriminator": [
+        142,
+        211,
+        58,
+        150,
+        156,
+        255,
+        35,
+        37
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "docs": [
+            "The customer paying — must sign the transaction"
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "merchant",
+          "docs": [
+            "The merchant receiving 99% of the payment"
+          ],
+          "writable": true
+        },
+        {
+          "name": "platform",
+          "docs": [
+            "The platform fee wallet receiving 1% — enforced on-chain"
+          ],
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "split_token_payment",
+      "docs": [
+        "Split an SPL token payment (USDC/USDT): 99% to merchant, 1% to platform."
+      ],
+      "discriminator": [
+        78,
+        7,
+        115,
+        100,
+        27,
+        68,
+        184,
+        247
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "docs": [
+            "The customer paying — must sign"
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "payer_ata",
+          "docs": [
+            "Payer's token account (source of funds)"
+          ],
+          "writable": true
+        },
+        {
+          "name": "merchant_ata",
+          "docs": [
+            "Merchant's token account (receives 99%)"
+          ],
+          "writable": true
+        },
+        {
+          "name": "platform_ata",
+          "docs": [
+            "Platform fee token account (receives 1%)"
+          ],
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "PaymentSplitEvent",
+      "discriminator": [
+        246,
+        82,
+        248,
+        112,
+        188,
+        60,
+        1,
+        226
+      ]
+    },
+    {
+      "name": "TokenPaymentSplitEvent",
+      "discriminator": [
+        190,
+        62,
+        223,
+        160,
+        200,
+        28,
+        149,
+        175
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "InvalidPlatformWallet",
+      "msg": "Invalid platform fee wallet address"
+    },
+    {
+      "code": 6001,
+      "name": "ZeroAmount",
+      "msg": "Payment amount must be greater than zero"
+    },
+    {
+      "code": 6002,
+      "name": "AmountTooSmall",
+      "msg": "Amount too small to split (minimum 100 lamports / token units)"
+    },
+    {
+      "code": 6003,
+      "name": "ArithmeticOverflow",
+      "msg": "Arithmetic overflow in fee calculation"
+    }
+  ],
+  "types": [
+    {
+      "name": "PaymentSplitEvent",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "merchant",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "pubkey"
+          },
+          {
+            "name": "total_amount",
+            "type": "u64"
+          },
+          {
+            "name": "merchant_amount",
+            "type": "u64"
+          },
+          {
+            "name": "platform_amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TokenPaymentSplitEvent",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "merchant",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "total_amount",
+            "type": "u64"
+          },
+          {
+            "name": "merchant_amount",
+            "type": "u64"
+          },
+          {
+            "name": "platform_amount",
+            "type": "u64"
+          }
+        ]
+      }
+    }
+  ]
+}

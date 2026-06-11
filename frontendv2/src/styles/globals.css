@@ -1,0 +1,131 @@
+/**
+ * Global Styles - Main entry point
+ * Imports Tailwind CSS v4 and all modular style files
+ * 
+ * Structure:
+ * - tailwindcss: Core Tailwind CSS framework
+ * - theme.css: Default theme variables and color system
+ * - base.css: Core reset and foundational styles
+ * - fonts.css: Typography and RTL font support
+ * - animations.css: Custom keyframes and animation utilities
+ * - performance.css: Performance mode optimizations
+ * - theme.Ex-*.css: Theme extension files (for reference, applied via JS)
+ */
+
+@import "tailwindcss";
+
+/* Configure dark mode to use .dark class selector */
+@custom-variant dark (&:is(.dark *));
+
+/* Theme and Design Tokens */
+@import "./theme.css";
+
+/* Base Styles */
+@import "./base.css";
+
+/* Typography */
+@import "./fonts.css";
+
+/* Animations */
+@import "./animations.css";
+
+/* Performance Optimizations */
+@import "./performance.css";
+
+/* 
+ * Theme Extensions (for reference - these are applied dynamically via ThemeColorProvider)
+ * Uncomment to include static theme classes:
+ * @import "./theme.Ex-blue.css";
+ * @import "./theme.Ex-cyan.css";
+ * @import "./theme.Ex-mono.css";
+ */
+
+/* ===== RTL SUPPORT ===== */
+html[dir="rtl"] {
+
+    /* Arrow Direction Support */
+    .lucide-chevron-left,
+    .lucide-chevron-right,
+    .lucide-arrow-left,
+    .lucide-arrow-right {
+        transform: scaleX(-1);
+    }
+
+    /* Don't flip vertical arrows */
+    .lucide-chevron-down,
+    .lucide-chevron-up {
+        transform: none;
+    }
+
+    /* Calendar navigation buttons */
+    .react-day-picker button[name="previous-month"] svg,
+    .react-day-picker button[name="next-month"] svg {
+        transform: scaleX(-1);
+    }
+
+    /* Sidebar toggle arrows */
+    .sidebar-toggle svg {
+        transform: scaleX(-1);
+    }
+
+    /* Table pagination arrows */
+    .pagination-prev svg,
+    .pagination-next svg {
+        transform: scaleX(-1);
+    }
+
+    /* Dropdown menu arrows */
+    .dropdown-submenu svg {
+        transform: scaleX(-1);
+    }
+
+    /* Generic arrow flipping for RTL */
+    [class*="arrow"]:not([class*="up"]):not([class*="down"]) {
+        transform: scaleX(-1);
+    }
+
+    [class*="chevron"]:not([class*="up"]):not([class*="down"]) {
+        transform: scaleX(-1);
+    }
+
+    /* Navigation buttons RTL */
+    button[aria-label*="Previous"] svg,
+    button[aria-label*="Next"] svg {
+        transform: scaleX(-1);
+    }
+
+    /* Custom RTL arrow classes */
+    .rtl-flip {
+        transform: scaleX(1);
+    }
+
+    /* Navigation arrows for calendar and components */
+    .rtl-nav-arrow {
+        transform: scaleX(-1);
+    }
+
+    /* Calendar specific RTL support */
+    .react-day-picker-chevron,
+    .rdp-chevron {
+        transform: scaleX(-1);
+    }
+
+    /* Ensure calendar navigation works correctly in RTL */
+    .rdp-nav_button_previous svg,
+    .rdp-nav_button_next svg {
+        transform: scaleX(-1);
+    }
+
+    /* Additional calendar month navigation */
+    [role="button"][aria-label*="Previous"] svg,
+    [role="button"][aria-label*="Next"] svg,
+    [role="button"][aria-label*="السابق"] svg,
+    [role="button"][aria-label*="التالي"] svg {
+        transform: scaleX(-1);
+    }
+}
+
+/* Custom RTL arrow classes - global scope */
+.rtl-flip {
+    transform: scaleX(-1);
+}

@@ -1,0 +1,215 @@
+{
+  "contractAddress": "0x2b3689C4ACb12F7016c4131F6cD84cA831036176",
+  "network": "bscMainnet",
+  "chainId": "56",
+  "platformWallet": "0xe4CDf8FF65378bB9e4008527d471D7c7B7915844",
+  "deployedAt": "2026-05-02T06:33:38.848Z",
+  "abi": [
+    {
+      "type": "constructor",
+      "stateMutability": "undefined",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "address",
+          "name": "_platformWallet"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "AmountTooSmall",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidMerchant",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidToken",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "SafeERC20FailedOperation",
+      "inputs": [
+        {
+          "type": "address",
+          "name": "token"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "TransferFailed",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "ZeroAmount",
+      "inputs": []
+    },
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "PaymentSplit",
+      "inputs": [
+        {
+          "type": "address",
+          "name": "payer",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "merchant",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "platform",
+          "indexed": true
+        },
+        {
+          "type": "uint256",
+          "name": "totalAmount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "merchantAmount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "platformAmount",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "TokenPaymentSplit",
+      "inputs": [
+        {
+          "type": "address",
+          "name": "payer",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "token",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "merchant",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "platform",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "totalAmount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "merchantAmount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "platformAmount",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "BPS_DENOMINATOR",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "FEE_BPS",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "platformWallet",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "address",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "splitPayment",
+      "constant": false,
+      "stateMutability": "payable",
+      "payable": true,
+      "inputs": [
+        {
+          "type": "address",
+          "name": "merchant"
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "splitTokenPayment",
+      "constant": false,
+      "payable": false,
+      "inputs": [
+        {
+          "type": "address",
+          "name": "token"
+        },
+        {
+          "type": "address",
+          "name": "merchant"
+        },
+        {
+          "type": "uint256",
+          "name": "amount"
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "receive",
+      "stateMutability": "payable"
+    }
+  ]
+}

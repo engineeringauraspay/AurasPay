@@ -1,0 +1,35 @@
+{
+    "Hero": {
+        "title": "لوحة التحكم المالية",
+        "subtitle": "إدارة أموالك باستخدام التحليلات المتقدمة والرؤى الفورية والتحكم البديهي.",
+        "analytics": "التحليلات المتقدمة",
+        "analyticsDesc": "رؤى فورية وتقارير مفصلة",
+        "cardManagement": "إدارة البطاقات",
+        "cardManagementDesc": "تحكم آمن وبديهي بالبطاقات",
+        "tracking": "تتبع المعاملات",
+        "trackingDesc": "راقب كل معاملة في الوقت الفعلي",
+        "enterDashboard": "دخول لوحة التحكم"
+    },
+    "Login": {
+        "title": "مرحباً بعودتك",
+        "subtitle": "سجّل الدخول إلى حساب AurasPay الخاص بك",
+        "emailLabel": "البريد الإلكتروني",
+        "emailPlaceholder": "أدخل بريدك الإلكتروني",
+        "passwordLabel": "كلمة المرور",
+        "passwordPlaceholder": "أدخل كلمة المرور",
+        "rememberMe": "تذكرني",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "signIn": "تسجيل الدخول",
+        "signingIn": "جاري تسجيل الدخول...",
+        "orContinueWith": "أو المتابعة باستخدام",
+        "noAccount": "ليس لديك حساب؟",
+        "register": "إنشاء حساب",
+        "showPassword": "إظهار كلمة المرور",
+        "hidePassword": "إخفاء كلمة المرور",
+        "validation": {
+            "emailRequired": "البريد الإلكتروني مطلوب",
+            "emailInvalid": "يرجى إدخال بريد إلكتروني صحيح",
+            "passwordMin": "كلمة المرور يجب أن تكون 6 أحرف على الأقل"
+        }
+    }
+}

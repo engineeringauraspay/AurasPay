@@ -1,0 +1,3607 @@
+{
+  "_note": "Dashboard/Frontend translations for AURAS Pay application",
+  "dashboard": {
+    "navigation": {
+      "menu_items": [
+        {
+          "en": "Dashboard",
+          "ar": "لوحة التحكم"
+        },
+        {
+          "en": "Payments",
+          "ar": "المدفوعات"
+        },
+        {
+          "en": "Create Payment",
+          "ar": "إنشاء دفعة"
+        },
+        {
+          "en": "Plans",
+          "ar": "الخطط"
+        },
+        {
+          "en": "POS App",
+          "ar": "تطبيق نقاط البيع"
+        },
+        {
+          "en": "Plugins",
+          "ar": "الإضافات"
+        },
+        {
+          "en": "Help",
+          "ar": "المساعدة"
+        },
+        {
+          "en": "API Docs",
+          "ar": "وثائق API"
+        },
+        {
+          "en": "Settings",
+          "ar": "الإعدادات"
+        }
+      ],
+      "user_info": {
+        "credits_label": {
+          "en": "credits",
+          "ar": "الأرصدة"
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        },
+        "toggle_theme": {
+          "en": "Toggle theme",
+          "ar": "تبديل المظهر"
+        }
+      }
+    },
+    "dashboard_page": {
+      "title": {
+        "en": "Dashboard",
+        "ar": "لوحة التحكم"
+      },
+      "welcome_message": {
+        "en": "Welcome back, {user}",
+        "ar": "مرحباً بعودتك، {user}"
+      },
+      "buttons": {
+        "create_payment": {
+          "en": "Create Payment",
+          "ar": "إنشاء دفعة"
+        }
+      },
+      "alerts": {
+        "wallet_setup": {
+          "title": {
+            "en": "Wallet Setup Required",
+            "ar": "يتطلب إعداد المحفظة"
+          },
+          "message": {
+            "en": "Configure your Solana wallet address to start receiving payments.",
+            "ar": "قم بتكوين عنوان محفظة Solana الخاصة بك لبدء استقبال المدفوعات."
+          },
+          "action": {
+            "en": "Set up wallet",
+            "ar": "إعداد المحفظة"
+          }
+        }
+      },
+      "trial_banner": {
+        "title": {
+          "en": "7-Day Free Trial Active!",
+          "ar": "تجربة مجانية لمدة 7 أيام نشطة!"
+        },
+        "plan_label": {
+          "en": "Plan",
+          "ar": "الخطة"
+        },
+        "description": {
+          "en": "You have full access to all premium features. Payments are free — we take a 1% fee on-chain.",
+          "ar": "لديك وصول كامل إلى جميع الميزات المميزة. المدفوعات مجانية — نأخذ رسوم 1% على البلوك تشين."
+        },
+        "trial_ends": {
+          "en": "Trial ends:",
+          "ar": "تنتهي التجربة:"
+        },
+        "notice": {
+          "en": "• No charge until trial ends • Cancel anytime",
+          "ar": "• لا رسوم حتى انتهاء التجربة • إلغاء في أي وقت"
+        },
+        "action": {
+          "en": "Manage Trial",
+          "ar": "إدارة التجربة"
+        }
+      },
+      "no_subscription_banner": {
+        "title": {
+          "en": "Start Your 7-Day Free Trial",
+          "ar": "ابدأ تجربتك المجانية لمدة 7 أيام"
+        },
+        "description": {
+          "en": "Get instant access to monthly credits and premium features. No charge during trial.",
+          "ar": "احصل على وصول فوري إلى الأرصدة الشهرية والميزات المميزة. لا رسوم خلال التجربة."
+        },
+        "features": [
+          {
+            "en": "✓ Full API Access",
+            "ar": "✓ وصول كامل لـ API"
+          },
+          {
+            "en": "✓ 250-2000 Credits/Month",
+            "ar": "✓ 250-2000 رصيد/شهر"
+          },
+          {
+            "en": "✓ Cancel Anytime",
+            "ar": "✓ إلغاء في أي وقت"
+          }
+        ],
+        "action": {
+          "en": "Start Free Trial",
+          "ar": "بدء التجربة المجانية"
+        }
+      },
+      "credits_card": {
+        "title": {
+          "en": "Available Credits",
+          "ar": "الأرصدة المتاحة"
+        },
+        "monthly_plan_badge": {
+          "en": "Monthly Plan",
+          "ar": "خطة شهرية"
+        },
+        "credits_remaining": {
+          "en": "credits remaining",
+          "ar": "رصيد متبقي"
+        },
+        "reset_info": {
+          "en": "Credits reset monthly with your subscription",
+          "ar": "يتم إعادة تعيين الأرصدة شهرياً مع اشتراكك"
+        },
+        "single_credit_info": {
+          "en": "Each credit creates one payment link",
+          "ar": "كل رصيد ينشئ رابط دفع واحد"
+        },
+        "resets_on": {
+          "en": "Resets on",
+          "ar": "يعاد التعيين في"
+        },
+        "actions": {
+          "add_credits": {
+            "en": "Add Credits",
+            "ar": "إضافة أرصدة"
+          },
+          "buy_credits": {
+            "en": "Buy Credits",
+            "ar": "شراء أرصدة"
+          }
+        }
+      },
+      "statistics": {
+        "total_payments": {
+          "title": {
+            "en": "Total Payments",
+            "ar": "إجمالي المدفوعات"
+          },
+          "description": {
+            "en": "All time",
+            "ar": "كل الوقت"
+          }
+        },
+        "completed": {
+          "title": {
+            "en": "Completed",
+            "ar": "مكتمل"
+          },
+          "description": {
+            "en": "Successfully paid",
+            "ar": "تم الدفع بنجاح"
+          }
+        },
+        "pending": {
+          "title": {
+            "en": "Pending",
+            "ar": "قيد الانتظار"
+          },
+          "description": {
+            "en": "Awaiting payment",
+            "ar": "في انتظار الدفع"
+          }
+        },
+        "total_received": {
+          "title": {
+            "en": "Total Received",
+            "ar": "إجمالي المستلم"
+          },
+          "description": {
+            "en": "Total earnings",
+            "ar": "إجمالي الأرباح"
+          }
+        }
+      },
+      "recent_payments": {
+        "title": {
+          "en": "Recent Payments",
+          "ar": "المدفوعات الأخيرة"
+        },
+        "view_all": {
+          "en": "View all",
+          "ar": "عرض الكل"
+        },
+        "loading": {
+          "en": "Loading payments...",
+          "ar": "جاري تحميل المدفوعات..."
+        },
+        "no_payments": {
+          "en": "No payments yet",
+          "ar": "لا توجد مدفوعات بعد"
+        },
+        "create_first": {
+          "en": "Create your first payment",
+          "ar": "أنشئ أول دفعة لك"
+        },
+        "no_description": {
+          "en": "No description",
+          "ar": "لا يوجد وصف"
+        },
+        "status_labels": {
+          "pending": {
+            "en": "PENDING",
+            "ar": "قيد الانتظار"
+          },
+          "completed": {
+            "en": "COMPLETED",
+            "ar": "مكتمل"
+          },
+          "expired": {
+            "en": "EXPIRED",
+            "ar": "منتهي الصلاحية"
+          },
+          "failed": {
+            "en": "FAILED",
+            "ar": "فشل"
+          }
+        }
+      },
+      "quick_actions": {
+        "title": {
+          "en": "Quick Actions",
+          "ar": "إجراءات سريعة"
+        },
+        "create_payment": {
+          "en": "Create Payment",
+          "ar": "إنشاء دفعة"
+        },
+        "view_payments": {
+          "en": "View Payments",
+          "ar": "عرض المدفوعات"
+        },
+        "settings": {
+          "en": "Settings",
+          "ar": "الإعدادات"
+        }
+      },
+      "tips": {
+        "title": {
+          "en": "Tips",
+          "ar": "نصائح"
+        },
+        "items": [
+          {
+            "en": "• Use clear payment descriptions to help customers understand charges",
+            "ar": "• استخدم أوصاف دفع واضحة لمساعدة العملاء على فهم الرسوم"
+          },
+          {
+            "en": "• Monitor payment status in real-time from the Payments page",
+            "ar": "• راقب حالة الدفع في الوقت الفعلي من صفحة المدفوعات"
+          },
+          {
+            "en": "• Set up your wallet address to start receiving payments",
+            "ar": "• قم بإعداد عنوان محفظتك لبدء استقبال المدفوعات"
+          }
+        ]
+      }
+    },
+    "payments_page": {
+      "title": {
+        "en": "Payment Links",
+        "ar": "روابط الدفع"
+      },
+      "subtitle": {
+        "en": "Manage and monitor your payment links",
+        "ar": "إدارة ومراقبة روابط الدفع الخاصة بك"
+      },
+      "create_new": {
+        "en": "Create New",
+        "ar": "إنشاء جديد"
+      },
+      "search_placeholder": {
+        "en": "Search by label or message...",
+        "ar": "البحث بالعنوان أو الرسالة..."
+      },
+      "filters": {
+        "all_status": {
+          "en": "All Status",
+          "ar": "جميع الحالات"
+        },
+        "pending": {
+          "en": "Pending",
+          "ar": "قيد الانتظار"
+        },
+        "completed": {
+          "en": "Completed",
+          "ar": "مكتمل"
+        },
+        "expired": {
+          "en": "Expired",
+          "ar": "منتهي الصلاحية"
+        },
+        "failed": {
+          "en": "Failed",
+          "ar": "فشل"
+        }
+      },
+      "loading": {
+        "en": "Loading payments...",
+        "ar": "جاري تحميل المدفوعات..."
+      },
+      "no_payments": {
+        "title": {
+          "en": "No payments found",
+          "ar": "لم يتم العثور على مدفوعات"
+        },
+        "empty_message": {
+          "en": "You haven't created any payment links yet.",
+          "ar": "لم تقم بإنشاء أي روابط دفع بعد."
+        },
+        "no_match": {
+          "en": "No payments match your search criteria.",
+          "ar": "لا توجد مدفوعات تطابق معايير البحث الخاصة بك."
+        },
+        "action": {
+          "en": "Create Your First Payment Link",
+          "ar": "أنشئ رابط الدفع الأول"
+        }
+      },
+      "table_headers": {
+        "payment_details": {
+          "en": "Payment Details",
+          "ar": "تفاصيل الدفع"
+        },
+        "amount": {
+          "en": "Amount",
+          "ar": "المبلغ"
+        },
+        "status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "created": {
+          "en": "Created",
+          "ar": "تم الإنشاء"
+        },
+        "actions": {
+          "en": "Actions",
+          "ar": "الإجراءات"
+        }
+      },
+      "actions": {
+        "copy_url": {
+          "en": "Copy Payment URL",
+          "ar": "نسخ رابط الدفع"
+        },
+        "view_details": {
+          "en": "View Details",
+          "ar": "عرض التفاصيل"
+        },
+        "copy": {
+          "en": "Copy URL",
+          "ar": "نسخ الرابط"
+        },
+        "details": {
+          "en": "Details",
+          "ar": "التفاصيل"
+        }
+      },
+      "pagination": {
+        "previous": {
+          "en": "Previous",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "page_of": {
+          "en": "Page {current} of {total}",
+          "ar": "صفحة {current} من {total}"
+        }
+      }
+    },
+    "payment_details_page": {
+      "not_found": {
+        "en": "Payment not found",
+        "ar": "الدفع غير موجود"
+      },
+      "back_to_payments": {
+        "en": "Back to Payments",
+        "ar": "العودة إلى المدفوعات"
+      },
+      "back_button": {
+        "en": "Back to Payments",
+        "ar": "العودة إلى المدفوعات"
+      },
+      "no_message": {
+        "en": "No message",
+        "ar": "لا توجد رسالة"
+      },
+      "payment_information": {
+        "en": "Payment Information",
+        "ar": "معلومات الدفع"
+      },
+      "amount": {
+        "en": "Amount",
+        "ar": "المبلغ"
+      },
+      "created": {
+        "en": "Created",
+        "ar": "تم الإنشاء"
+      },
+      "completed": {
+        "en": "Completed",
+        "ar": "مكتمل"
+      },
+      "recipient_address": {
+        "en": "Recipient Address",
+        "ar": "عنوان المستلم"
+      },
+      "address": {
+        "en": "Address",
+        "ar": "العنوان"
+      },
+      "transaction_hash": {
+        "en": "Transaction Hash",
+        "ar": "رمز المعاملة"
+      },
+      "view_on_explorer": {
+        "en": "View on Explorer",
+        "ar": "عرض في المتصفح"
+      },
+      "qr_code": {
+        "en": "QR Code",
+        "ar": "رمز الاستجابة السريعة"
+      },
+      "bnb_instruction": {
+        "en": "Scan QR code on mobile wallet or click Pay with BNB button below",
+        "ar": "امسح رمز الاستجابة السريعة على محفظة الهاتف المحمول أو انقر على زر الدفع بواسطة BNB أدناه"
+      },
+      "payment_url": {
+        "en": "Payment URL",
+        "ar": "رابط الدفع"
+      },
+      "copy_url": {
+        "en": "Copy URL",
+        "ar": "نسخ الرابط"
+      },
+      "connect_multi_wallets": {
+        "en": "Connect using WalletConnect to pay with multiple wallet apps",
+        "ar": "اتصل باستخدام WalletConnect للدفع بتطبيقات محفظة متعددة"
+      },
+      "processing": {
+        "en": "Processing...",
+        "ar": "جاري المعالجة..."
+      },
+      "send_payment": {
+        "en": "Send Payment",
+        "ar": "إرسال الدفع"
+      },
+      "wallet_connected_above": {
+        "en": "Wallet connected! Click button above to send payment.",
+        "ar": "تم توصيل المحفظة! انقر على الزر أعلاه لإرسال الدفع."
+      },
+      "connect_btc_wallets": {
+        "en": "Connect using WalletConnect to pay with Bitcoin wallets",
+        "ar": "اتصل باستخدام WalletConnect للدفع بمحافظ البيتكوين"
+      },
+      "pay_with_bnb": {
+        "en": "Pay with BNB",
+        "ar": "الدفع بواسطة BNB"
+      },
+      "open_in_wallet": {
+        "en": "Open in Wallet",
+        "ar": "فتح في المحفظة"
+      },
+      "scan_qr_help": {
+        "en": "Scan the QR code with your wallet app or click the button above",
+        "ar": "امسح رمز الاستجابة السريعة باستخدام تطبيق المحفظة أو انقر على الزر أعلاه"
+      },
+      "additional_info": {
+        "en": "Additional Information",
+        "ar": "معلومات إضافية"
+      },
+      "download_invoice": {
+        "en": "Download Invoice",
+        "ar": "تحميل الفاتورة"
+      },
+      "invoice_downloaded": {
+        "en": "Invoice downloaded successfully!",
+        "ar": "تم تنزيل الفاتورة بنجاح!"
+      },
+      "invoice_error": {
+        "en": "Failed to generate invoice",
+        "ar": "فشل في إنشاء الفاتورة"
+      }
+    },
+    "create_payment_page": {
+      "title": {
+        "en": "Create Payment Link",
+        "ar": "إنشاء رابط دفع"
+      },
+      "subtitle": {
+        "en": "Generate Solana Pay links with QR codes for your customers",
+        "ar": "إنشاء روابط Solana Pay مع رموز QR لعملائك"
+      },
+      "available_credits": {
+        "en": "Available Credits",
+        "ar": "الأرصدة المتاحة"
+      },
+      "form": {
+        "payment_details": {
+          "en": "Payment Details",
+          "ar": "تفاصيل الدفع"
+        },
+        "network": {
+          "en": "Network *",
+          "ar": "الشبكة *"
+        },
+        "amount": {
+          "en": "Amount *",
+          "ar": "المبلغ *"
+        },
+        "currency": {
+          "en": "Currency *",
+          "ar": "العملة *"
+        },
+        "label": {
+          "en": "Label *",
+          "ar": "العنوان *"
+        },
+        "label_help": {
+          "en": "This appears in the customer's wallet",
+          "ar": "يظهر هذا في محفظة العميل"
+        },
+        "message": {
+          "en": "Message",
+          "ar": "الرسالة"
+        },
+        "message_placeholder": {
+          "en": "Optional message for the customer",
+          "ar": "رسالة اختيارية للعميل"
+        },
+        "wallet_address": {
+          "en": "Recipient {Network} Wallet Address *",
+          "ar": "عنوان محفظة {Network} المستلم *"
+        },
+        "wallet_help": {
+          "solana": {
+            "en": "Solana wallet address (Base58 format, ~44 characters)",
+            "ar": "عنوان محفظة Solana (تنسيق Base58، ~44 حرف)"
+          },
+          "bitcoin": {
+            "en": "Bitcoin wallet address (Base58Check format, 26-35 characters)",
+            "ar": "عنوان محفظة Bitcoin (تنسيق Base58Check، 26-35 حرف)"
+          },
+          "ethereum": {
+            "en": "Ethereum wallet address (Hex format, 42 characters starting with 0x)",
+            "ar": "عنوان محفظة Ethereum (تنسيق Hex، 42 حرف يبدأ بـ 0x)"
+          }
+        },
+        "submit": {
+          "en": "Create Payment Link",
+          "ar": "إنشاء رابط دفع"
+        },
+        "creating": {
+          "en": "Creating Payment Link...",
+          "ar": "جاري إنشاء رابط الدفع..."
+        },
+        "insufficient_credits": {
+          "en": "You need at least 1 credit to create a payment link.",
+          "ar": "تحتاج إلى رصيد واحد على الأقل لإنشاء رابط دفع."
+        },
+        "label_placeholder": {
+          "en": "e.g., Payment for Order #123",
+          "ar": "مثال: دفع للطلب #123"
+        }
+      },
+      "result": {
+        "title": {
+          "en": "Payment Link Created",
+          "ar": "تم إنشاء رابط الدفع"
+        },
+        "scan_help": {
+          "solana": {
+            "en": "Scan with any Solana wallet (Phantom, Solflare, etc.)",
+            "ar": "امسح باستخدام أي محفظة Solana (Phantom، Solflare، إلخ.)"
+          },
+          "bitcoin": {
+            "en": "Scan with any Bitcoin wallet",
+            "ar": "امسح باستخدام أي محفظة Bitcoin"
+          },
+          "ethereum": {
+            "en": "Scan with any Ethereum wallet (MetaMask, Trust Wallet, etc.)",
+            "ar": "امسح باستخدام أي محفظة Ethereum (MetaMask، Trust Wallet، إلخ.)"
+          }
+        },
+        "payment_url": {
+          "en": "Payment URL",
+          "ar": "رابط الدفع"
+        },
+        "amount_label": {
+          "en": "Amount",
+          "ar": "المبلغ"
+        },
+        "status_label": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "recipient_wallet": {
+          "en": "Recipient Wallet",
+          "ar": "محفظة المستلم"
+        },
+        "actions": {
+          "connect_wallet_pay": {
+            "en": "Connect Wallet & Pay",
+            "ar": "ربط المحفظة والدفع"
+          },
+          "send_payment": {
+            "en": "Send Payment via WalletConnect",
+            "ar": "إرسال الدفع عبر WalletConnect"
+          },
+          "open_wallet": {
+            "en": "Open in Wallet",
+            "ar": "فتح في المحفظة"
+          },
+          "download_qr": {
+            "en": "Download QR",
+            "ar": "تحميل رمز QR"
+          },
+          "view_details": {
+            "en": "View Details",
+            "ar": "عرض التفاصيل"
+          },
+          "create_another": {
+            "en": "Create Another Payment Link",
+            "ar": "إنشاء رابط دفع آخر"
+          }
+        },
+        "wallet_connected": {
+          "en": "✅ Wallet Connected! Click button to send payment.",
+          "ar": "✅ تم ربط المحفظة! انقر على الزر لإرسال الدفع."
+        },
+        "wallet_info": {
+          "ethereum": {
+            "en": "Connect to 200+ wallets: Phantom, MetaMask, Trust Wallet, Coinbase & more",
+            "ar": "اتصل بأكثر من 200 محفظة: Phantom، MetaMask، Trust Wallet، Coinbase والمزيد"
+          },
+          "bitcoin": {
+            "en": "Connect to Bitcoin wallets: Phantom, Xverse, Leather, Unisat & more",
+            "ar": "اتصل بمحافظ Bitcoin: Phantom، Xverse، Leather، Unisat والمزيد"
+          }
+        },
+        "scan_qr_help": {
+          "en": "Or scan QR code with your mobile wallet app",
+          "ar": "أو امسح رمز QR باستخدام تطبيق المحفظة المحمول"
+        },
+        "scan_wallet_solana": {
+          "en": "Scan with your Solana wallet",
+          "ar": "امسح باستخدام محفظة Solana الخاصة بك"
+        },
+        "scan_wallet_bitcoin": {
+          "en": "Scan with your Bitcoin wallet",
+          "ar": "امسح باستخدام محفظة Bitcoin الخاصة بك"
+        },
+        "scan_wallet_ethereum": {
+          "en": "Scan with your Ethereum wallet",
+          "ar": "امسح باستخدام محفظة Ethereum الخاصة بك"
+        },
+        "scan_wallet_bnb": {
+          "en": "Scan with your BNB wallet",
+          "ar": "امسح باستخدام محفظة BNB الخاصة بك"
+        },
+        "shareable_link_label": {
+          "en": "Shareable Payment Link",
+          "ar": "رابط دفع قابل للمشاركة"
+        },
+        "shareable_link": {
+          "en": "Link",
+          "ar": "الرابط"
+        },
+        "shareable_link_help": {
+          "en": "Share this link with your customer via email, SMS, or any messaging app",
+          "ar": "شارك هذا الرابط مع عميلك عبر البريد الإلكتروني أو الرسائل النصية القصيرة أو أي تطبيق مراسلة"
+        },
+        "payment_url_copy": {
+          "en": "Payment URL",
+          "ar": "رابط الدفع"
+        },
+        "amount": {
+          "en": "Amount",
+          "ar": "المبلغ"
+        },
+        "status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "bnb_instruction": {
+          "en": "💡 BNB payments require BNB Smart Chain network. Your wallet will prompt you to switch networks.",
+          "ar": "💡 مدفوعات BNB تتطلب شبكة BNB Smart Chain. ستطالبك محفظتك بتبديل الشبكات."
+        },
+        "pay_with_bnb": {
+          "en": "Pay with BNB (In-app Wallet)",
+          "ar": "الدفع باستخدام BNB (محفظة داخل التطبيق)"
+        },
+        "processing": {
+          "en": "Processing...",
+          "ar": "جاري المعالجة..."
+        },
+        "send_payment": {
+          "en": "Send Payment",
+          "ar": "إرسال الدفع"
+        },
+        "connect_wallet": {
+          "en": "Connect Wallet & Pay",
+          "ar": "ربط المحفظة والدفع"
+        },
+        "connect_multi_wallets": {
+          "en": "Connect to 200+ wallets: Phantom, MetaMask, Trust Wallet, Coinbase & more",
+          "ar": "اتصل بأكثر من 200 محفظة: Phantom، MetaMask، Trust Wallet، Coinbase والمزيد"
+        },
+        "connect_btc_wallets": {
+          "en": "Connect to Bitcoin wallets: Phantom, Xverse, Leather, Unisat & more",
+          "ar": "اتصل بمحافظ Bitcoin: Phantom، Xverse، Leather، Unisat والمزيد"
+        },
+        "open_in_wallet": {
+          "en": "Open in Wallet",
+          "ar": "فتح في المحفظة"
+        },
+        "download_qr": {
+          "en": "Download QR Code",
+          "ar": "تنزيل رمز QR"
+        },
+        "view_details": {
+          "en": "View Payment Details",
+          "ar": "عرض تفاصيل الدفع"
+        },
+        "create_another": {
+          "en": "Create Another Payment Link",
+          "ar": "إنشاء رابط دفع آخر"
+        }
+      },
+      "ready_to_generate": {
+        "title": {
+          "en": "Ready to Generate",
+          "ar": "جاهز للإنشاء"
+        },
+        "message": {
+          "en": "Fill out the form to create your payment link and QR code",
+          "ar": "املأ النموذج لإنشاء رابط الدفع ورمز QR الخاص بك"
+        }
+      }
+    },
+    "settings_page": {
+      "title": {
+        "en": "Settings",
+        "ar": "الإعدادات"
+      },
+      "subtitle": {
+        "en": "Manage your account, wallet, and API settings",
+        "ar": "إدارة حسابك ومحفظتك وإعدادات API"
+      },
+      "tabs": {
+        "account": {
+          "en": "Account",
+          "ar": "الحساب"
+        },
+        "wallet": {
+          "en": "Wallet",
+          "ar": "المحفظة"
+        },
+        "credits": {
+          "en": "Credits",
+          "ar": "الأرصدة"
+        },
+        "api": {
+          "en": "API Integration",
+          "ar": "تكامل API"
+        }
+      },
+      "account_tab": {
+        "title": {
+          "en": "Account Information",
+          "ar": "معلومات الحساب"
+        },
+        "email_label": {
+          "en": "Email Address",
+          "ar": "عنوان البريد الإلكتروني"
+        },
+        "email_help": {
+          "en": "Email address cannot be changed",
+          "ar": "لا يمكن تغيير عنوان البريد الإلكتروني"
+        },
+        "status_label": {
+          "en": "Account Status",
+          "ar": "حالة الحساب"
+        },
+        "status_active": {
+          "en": "Active",
+          "ar": "نشط"
+        },
+        "member_since": {
+          "en": "Member Since",
+          "ar": "عضو منذ"
+        },
+        "profile_info_title": {
+          "en": "Profile Information",
+          "ar": "معلومات الملف الشخصي"
+        },
+        "full_name_label": {
+          "en": "Full Legal Name",
+          "ar": "الاسم القانوني الكامل"
+        },
+        "full_name_placeholder": {
+          "en": "Enter your full name",
+          "ar": "أدخل اسمك الكامل"
+        },
+        "business_name_label": {
+          "en": "Business Name",
+          "ar": "اسم الشركة"
+        },
+        "business_name_placeholder": {
+          "en": "Enter your company name",
+          "ar": "أدخل اسم شركتك"
+        },
+        "position_label": {
+          "en": "Position / UBO",
+          "ar": "المنصب / المالك المستفيد"
+        },
+        "position_placeholder": {
+          "en": "Enter your position",
+          "ar": "أدخل منصبك"
+        },
+        "location_label": {
+          "en": "Location",
+          "ar": "الموقع"
+        },
+        "location_placeholder": {
+          "en": "Select a country",
+          "ar": "اختر بلداً"
+        },
+        "city_label": {
+          "en": "City",
+          "ar": "المدينة"
+        },
+        "city_placeholder": {
+          "en": "New York",
+          "ar": "نيويورك"
+        },
+        "update_profile_button": {
+          "en": "Save Profile",
+          "ar": "حفظ الملف الشخصي"
+        },
+        "updating_button": {
+          "en": "Updating...",
+          "ar": "جاري التحديث..."
+        }
+      },
+      "wallet_tab": {
+        "title": {
+          "en": "Wallet Settings",
+          "ar": "إعدادات المحفظة"
+        },
+        "solana_label": {
+          "en": "Solana Wallet Address (SOL/USDC/USDT)",
+          "ar": "عنوان محفظة Solana (SOL/USDC/USDT)"
+        },
+        "solana_placeholder": {
+          "en": "Enter your Solana wallet address (e.g., 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)",
+          "ar": "أدخل عنوان محفظة Solana (مثال: 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)"
+        },
+        "solana_help": {
+          "en": "For receiving SOL, USDC, and USDT payments",
+          "ar": "لاستقبال مدفوعات SOL و USDC و USDT"
+        },
+        "bitcoin_label": {
+          "en": "Bitcoin Wallet Address (BTC)",
+          "ar": "عنوان محفظة Bitcoin (BTC)"
+        },
+        "bitcoin_placeholder": {
+          "en": "Enter your Bitcoin wallet address (e.g., 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa or bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh)",
+          "ar": "أدخل عنوان محفظة Bitcoin (مثال: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa أو bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh)"
+        },
+        "bitcoin_help": {
+          "en": "For receiving Bitcoin payments",
+          "ar": "لاستقبال مدفوعات Bitcoin"
+        },
+        "ethereum_label": {
+          "en": "Ethereum Wallet Address (ETH/USDC/USDT)",
+          "ar": "عنوان محفظة Ethereum (ETH/USDC/USDT)"
+        },
+        "ethereum_placeholder": {
+          "en": "Enter your Ethereum wallet address (e.g., 0x742d35Cc6634C0532925a3b8D4C9db96590c6C87)",
+          "ar": "أدخل عنوان محفظة Ethereum (مثال: 0x742d35Cc6634C0532925a3b8D4C9db96590c6C87)"
+        },
+        "ethereum_help": {
+          "en": "For receiving ETH, USDC, and USDT (ERC-20) payments",
+          "ar": "لاستقبال مدفوعات ETH و USDC و USDT (ERC-20)"
+        },
+        "important_notice": {
+          "title": {
+            "en": "Important",
+            "ar": "مهم"
+          },
+          "message": {
+            "en": "Make sure you own these wallet addresses. All payments will be sent directly to these addresses. AURAS Pay does not hold or control your funds. You can set addresses for any or all supported networks.",
+            "ar": "تأكد من أنك تمتلك عناوين المحفظة هذه. سيتم إرسال جميع المدفوعات مباشرة إلى هذه العناوين. لا تحتفظ AURAS Pay أو تتحكم في أموالك. يمكنك تعيين عناوين لأي شبكة أو جميع الشبكات المدعومة."
+          }
+        },
+        "update_button": {
+          "en": "Update Wallet Addresses",
+          "ar": "تحديث عناوين المحفظة"
+        },
+        "updating": {
+          "en": "Updating...",
+          "ar": "جاري التحديث..."
+        }
+      },
+      "credits_tab": {
+        "title": {
+          "en": "Credit Management",
+          "ar": "إدارة الأرصدة"
+        },
+        "current_balance": {
+          "en": "Current Balance",
+          "ar": "الرصيد الحالي"
+        },
+        "how_credits_work": {
+          "title": {
+            "en": "How Credits Work",
+            "ar": "كيف تعمل الأرصدة"
+          },
+          "items": [
+            {
+              "en": "• 1 credit = 1 payment link creation",
+              "ar": "• رصيد واحد = إنشاء رابط دفع واحد"
+            },
+            {
+              "en": "• Pay-as-you-go: Credits never expire, no API access",
+              "ar": "• الدفع حسب الاستخدام: الأرصدة لا تنتهي صلاحيتها، لا يوجد وصول API"
+            },
+            {
+              "en": "• Monthly plans: Start with 7-day free trial, credits reset monthly, full API access",
+              "ar": "• الخطط الشهرية: ابدأ بتجربة مجانية لمدة 7 أيام، تُعاد تعيين الأرصدة شهرياً، وصول كامل لـ API"
+            },
+            {
+              "en": "• Trial: Get full plan credits during trial, automatic billing after 7 days",
+              "ar": "• التجربة: احصل على أرصدة الخطة الكاملة أثناء التجربة، فوترة تلقائية بعد 7 أيام"
+            }
+          ]
+        },
+        "current_plan": {
+          "title": {
+            "en": "Current Plan: {tier}",
+            "ar": "الخطة الحالية: {tier}"
+          },
+          "free_trial_badge": {
+            "en": "🎉 Free Trial",
+            "ar": "🎉 تجربة مجانية"
+          },
+          "cancels_soon_badge": {
+            "en": "⚠️ Cancels Soon",
+            "ar": "⚠️ سيتم الإلغاء قريباً"
+          },
+          "status": {
+            "en": "Status",
+            "ar": "الحالة"
+          },
+          "in_trial": {
+            "en": "In Trial",
+            "ar": "في التجربة"
+          },
+          "active": {
+            "en": "Active",
+            "ar": "نشط"
+          },
+          "credits_label": {
+            "en": "Credits",
+            "ar": "الأرصدة"
+          },
+          "trial_ends": {
+            "en": "Trial Ends",
+            "ar": "تنتهي التجربة"
+          },
+          "next_billing": {
+            "en": "Next Billing",
+            "ar": "الفوترة التالية"
+          },
+          "actions": {
+            "reactivate": {
+              "en": "Reactivate",
+              "ar": "إعادة التنشيط"
+            },
+            "cancel_plan": {
+              "en": "Cancel Plan",
+              "ar": "إلغاء الخطة"
+            }
+          },
+          "cancel_notice": {
+            "en": "Your subscription will end on {date}. You'll keep access until then.",
+            "ar": "سينتهي اشتراكك في {date}. ستحتفظ بالوصول حتى ذلك الحين."
+          }
+        },
+        "subscription_plans": {
+          "title": {
+            "en": "Monthly Subscription Plans",
+            "ar": "خطط الاشتراك الشهرية"
+          },
+          "trial_badge": {
+            "en": "⭐ 7-DAY FREE TRIAL",
+            "ar": "⭐ تجربة مجانية لمدة 7 أيام"
+          },
+          "description": {
+            "en": "Start your free trial today - full access for 7 days, no charge until trial ends. Cancel anytime!",
+            "ar": "ابدأ تجربتك المجانية اليوم - وصول كامل لمدة 7 أيام، لا رسوم حتى انتهاء التجربة. إلغاء في أي وقت!"
+          },
+          "current_plan_badge": {
+            "en": "✓ CURRENT PLAN",
+            "ar": "✓ الخطة الحالية"
+          },
+          "most_popular_badge": {
+            "en": "⭐ MOST POPULAR",
+            "ar": "⭐ الأكثر شعبية"
+          },
+          "plan_features": {
+            "starter": [
+              {
+                "en": "250 Credits/Month",
+                "ar": "250 رصيد/شهر"
+              },
+              {
+                "en": "Full API Access",
+                "ar": "وصول كامل لـ API"
+              },
+              {
+                "en": "Payment Links & QR Codes",
+                "ar": "روابط الدفع ورموز QR"
+              },
+              {
+                "en": "Advanced Dashboard & Analytics",
+                "ar": "لوحة تحكم وتحليلات متقدمة"
+              },
+              {
+                "en": "Email Support",
+                "ar": "دعم البريد الإلكتروني"
+              },
+              {
+                "en": "Credits Reset Monthly",
+                "ar": "إعادة تعيين الأرصدة شهرياً"
+              },
+              {
+                "en": "Integration Support",
+                "ar": "دعم التكامل"
+              }
+            ],
+            "growth": [
+              {
+                "en": "850 Credits/Month",
+                "ar": "850 رصيد/شهر"
+              },
+              {
+                "en": "Full API Access & Webhooks",
+                "ar": "وصول كامل لـ API و Webhooks"
+              },
+              {
+                "en": "Custom Payment Pages",
+                "ar": "صفحات دفع مخصصة"
+              },
+              {
+                "en": "Advanced Dashboard & Analytics",
+                "ar": "لوحة تحكم وتحليلات متقدمة"
+              },
+              {
+                "en": "Priority Support",
+                "ar": "دعم ذو أولوية"
+              },
+              {
+                "en": "Credits Reset Monthly",
+                "ar": "إعادة تعيين الأرصدة شهرياً"
+              },
+              {
+                "en": "Bulk Transaction Reports",
+                "ar": "تقارير المعاملات الجماعية"
+              }
+            ],
+            "enterprise": [
+              {
+                "en": "2000 Credits/Month",
+                "ar": "2000 رصيد/شهر"
+              },
+              {
+                "en": "Full API Access & Webhooks",
+                "ar": "وصول كامل لـ API و Webhooks"
+              },
+              {
+                "en": "White-label Payment Pages",
+                "ar": "صفحات دفع بعلامة بيضاء"
+              },
+              {
+                "en": "Custom Integration Support",
+                "ar": "دعم تكامل مخصص"
+              },
+              {
+                "en": "Dedicated Account Manager",
+                "ar": "مدير حساب مخصص"
+              },
+              {
+                "en": "Credits Reset Monthly",
+                "ar": "إعادة تعيين الأرصدة شهرياً"
+              },
+              {
+                "en": "Advanced Fraud Protection",
+                "ar": "حماية متقدمة من الاحتيال"
+              },
+              {
+                "en": "Custom Reporting & Analytics",
+                "ar": "تقارير وتحليلات مخصصة"
+              }
+            ]
+          },
+          "actions": {
+            "start_trial": {
+              "en": "Start 7-Day Free Trial",
+              "ar": "بدء تجربة مجانية لمدة 7 أيام"
+            },
+            "upgrade": {
+              "en": "Upgrade Plan",
+              "ar": "ترقية الخطة"
+            },
+            "current": {
+              "en": "Current Plan",
+              "ar": "الخطة الحالية"
+            }
+          }
+        }
+      },
+      "api_tab": {
+        "title": {
+          "en": "API Integration",
+          "ar": "تكامل API"
+        },
+        "api_key_section": {
+          "title": {
+            "en": "API Key",
+            "ar": "مفتاح API"
+          },
+          "no_key": {
+            "en": "No API key generated",
+            "ar": "لم يتم إنشاء مفتاح API"
+          },
+          "generate_button": {
+            "en": "Generate API Key",
+            "ar": "إنشاء مفتاح API"
+          },
+          "regenerate_button": {
+            "en": "Regenerate API Key",
+            "ar": "إعادة إنشاء مفتاح API"
+          },
+          "revoke_button": {
+            "en": "Revoke API Key",
+            "ar": "إلغاء مفتاح API"
+          },
+          "show_key": {
+            "en": "Show Key",
+            "ar": "إظهار المفتاح"
+          },
+          "hide_key": {
+            "en": "Hide Key",
+            "ar": "إخفاء المفتاح"
+          },
+          "copy_key": {
+            "en": "Copy Key",
+            "ar": "نسخ المفتاح"
+          },
+          "no_key_title": {
+            "en": "No API Key Found",
+            "ar": "لم يتم العثور على مفتاح API"
+          },
+          "no_key_description": {
+            "en": "Generate an API key to start integrating AURAS Pay into your store.",
+            "ar": "قم بإنشاء مفتاح API لبدء دمج AURAS Pay في متجرك."
+          },
+          "generate_new_key": {
+            "en": "Generate New Key",
+            "ar": "إنشاء مفتاح جديد"
+          },
+          "revoke_key": {
+            "en": "Revoke Key",
+            "ar": "إلغاء المفتاح"
+          },
+          "generating": {
+            "en": "Generating...",
+            "ar": "جاري الإنشاء..."
+          }
+        },
+        "intro": {
+          "title": {
+            "en": "API for E-commerce Integration",
+            "ar": "API لتكامل التجارة الإلكترونية"
+          },
+          "description": {
+            "en": "Use our secure API to create payment links programmatically in your store. No credits required — payments are free.",
+            "ar": "استخدم API الآمن الخاص بنا لإنشاء روابط دفع برمجياً في متجرك. لا أرصدة مطلوبة — المدفوعات مجانية."
+          }
+        },
+        "api_key_label": {
+          "en": "API Key",
+          "ar": "مفتاح API"
+        },
+        "hide_api_key": {
+          "en": "Hide API key",
+          "ar": "إخفاء مفتاح API"
+        },
+        "show_api_key": {
+          "en": "Show API key",
+          "ar": "إظهار مفتاح API"
+        },
+        "copy_to_clipboard": {
+          "en": "Copy to clipboard",
+          "ar": "نسخ إلى الحافظة"
+        },
+        "important_warning": {
+          "title": {
+            "en": "Important:",
+            "ar": "مهم:"
+          },
+          "message": {
+            "en": "This is your new API key. Store it securely - you won't be able to see it again.",
+            "ar": "هذا هو مفتاح API الجديد الخاص بك. احفظه بشكل آمن - لن تتمكن من رؤيته مرة أخرى."
+          }
+        },
+        "status_label": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "status_active": {
+          "en": "Active",
+          "ar": "نشط"
+        },
+        "credits_label": {
+          "en": "Credits",
+          "ar": "الأرصدة"
+        },
+        "credits_remaining": {
+          "en": "remaining",
+          "ar": "متبقي"
+        },
+        "api_calls_label": {
+          "en": "API Calls",
+          "ar": "استدعاءات API"
+        },
+        "api_calls_total": {
+          "en": "total",
+          "ar": "الإجمالي"
+        },
+        "webhook_section": {
+          "title": {
+            "en": "Webhook Secret",
+            "ar": "سر Webhook"
+          },
+          "verification_title": {
+            "en": "Webhook Signature Verification",
+            "ar": "التحقق من توقيع Webhook"
+          },
+          "no_secret_title": {
+            "en": "No Webhook Secret Found",
+            "ar": "لم يتم العثور على سر Webhook"
+          },
+          "no_secret_description": {
+            "en": "Generate a webhook secret to verify webhook signatures from AURAS Pay.",
+            "ar": "قم بإنشاء سر webhook للتحقق من توقيعات webhook من AURAS Pay."
+          },
+          "generate_new_secret": {
+            "en": "Generate New Secret",
+            "ar": "إنشاء سر جديد"
+          },
+          "revoke_secret": {
+            "en": "Revoke Secret",
+            "ar": "إلغاء السر"
+          },
+          "generate_button": {
+            "en": "Generate Webhook Secret",
+            "ar": "إنشاء سر Webhook"
+          },
+          "show_secret": {
+            "en": "Show Secret",
+            "ar": "إظهار السر"
+          },
+          "hide_secret": {
+            "en": "Hide Secret",
+            "ar": "إخفاء السر"
+          },
+          "copy_secret": {
+            "en": "Copy Secret",
+            "ar": "نسخ السر"
+          },
+          "generating": {
+            "en": "Generating...",
+            "ar": "جاري الإنشاء..."
+          }
+        },
+        "webhook_description": {
+          "en": "Use this secret to verify webhook signatures sent from AURAS Pay to your server. All webhook requests include an X-AURAS-Signature header signed with your secret.",
+          "ar": "استخدم هذا السر للتحقق من توقيعات webhook المرسلة من AURAS Pay إلى خادمك. جميع طلبات webhook تتضمن رأس X-AURAS-Signature موقع بسرك."
+        },
+        "webhook_label": {
+          "en": "Webhook Secret",
+          "ar": "سر Webhook"
+        },
+        "hide_webhook_secret": {
+          "en": "Hide webhook secret",
+          "ar": "إخفاء سر webhook"
+        },
+        "show_webhook_secret": {
+          "en": "Show webhook secret",
+          "ar": "إظهار سر webhook"
+        },
+        "webhook_important_warning": {
+          "title": {
+            "en": "Important:",
+            "ar": "مهم:"
+          },
+          "message": {
+            "en": "This is your new webhook secret. Store it securely - you won't be able to see it again.",
+            "ar": "هذا هو سر webhook الجديد الخاص بك. احفظه بشكل آمن - لن تتمكن من رؤيته مرة أخرى."
+          }
+        },
+        "api_documentation": {
+          "title": {
+            "en": "API Documentation",
+            "ar": "وثائق API"
+          }
+        },
+        "quick_start": {
+          "title": {
+            "en": "Quick Start",
+            "ar": "بداية سريعة"
+          },
+          "description": {
+            "en": "Create payment links programmatically with simple HTTP requests.",
+            "ar": "إنشاء روابط دفع برمجياً باستخدام طلبات HTTP بسيطة."
+          }
+        },
+        "rate_limits": {
+          "title": {
+            "en": "Rate Limits",
+            "ar": "حدود المعدل"
+          },
+          "items": [
+            {
+              "en": "100 requests per 15 minutes",
+              "ar": "100 طلب لكل 15 دقيقة"
+            },
+            {
+              "en": "1 credit per payment link",
+              "ar": "رصيد واحد لكل رابط دفع"
+            },
+            {
+              "en": "No burst limits",
+              "ar": "لا توجد حدود اندفاع"
+            }
+          ]
+        },
+        "view_full_docs": {
+          "en": "View Full Documentation →",
+          "ar": "عرض الوثائق الكاملة ←"
+        },
+        "code_examples": {
+          "en": "Code Examples →",
+          "ar": "أمثلة الأكواد ←"
+        }
+      }
+    },
+    "help_page": {
+      "title": {
+        "en": "Support Tickets",
+        "ar": "تذاكر الدعم"
+      },
+      "subtitle": {
+        "en": "Get help from our support team",
+        "ar": "احصل على المساعدة من فريق الدعم لدينا"
+      },
+      "new_ticket": {
+        "en": "New Ticket",
+        "ar": "تذكرة جديدة"
+      },
+      "filters": {
+        "all_status": {
+          "en": "All Status",
+          "ar": "جميع الحالات"
+        },
+        "open": {
+          "en": "Open",
+          "ar": "مفتوح"
+        },
+        "in_progress": {
+          "en": "In Progress",
+          "ar": "قيد التنفيذ"
+        },
+        "resolved": {
+          "en": "Resolved",
+          "ar": "تم الحل"
+        },
+        "closed": {
+          "en": "Closed",
+          "ar": "مغلق"
+        }
+      },
+      "no_tickets": {
+        "title": {
+          "en": "No tickets yet",
+          "ar": "لا توجد تذاكر بعد"
+        },
+        "message": {
+          "en": "Create a ticket to get help from our support team",
+          "ar": "أنشئ تذكرة للحصول على المساعدة من فريق الدعم لدينا"
+        },
+        "action": {
+          "en": "Create Your First Ticket",
+          "ar": "أنشئ تذكرتك الأولى"
+        }
+      },
+      "create_ticket": {
+        "title": {
+          "en": "Create Support Ticket",
+          "ar": "إنشاء تذكرة دعم"
+        },
+        "subject_label": {
+          "en": "Subject *",
+          "ar": "الموضوع *"
+        },
+        "subject_placeholder": {
+          "en": "Brief description of your issue",
+          "ar": "وصف موجز لمشكلتك"
+        },
+        "category_label": {
+          "en": "Category *",
+          "ar": "الفئة *"
+        },
+        "categories": {
+          "general": {
+            "en": "General Question",
+            "ar": "سؤال عام"
+          },
+          "billing": {
+            "en": "Billing & Payments",
+            "ar": "الفوترة والمدفوعات"
+          },
+          "technical": {
+            "en": "Technical Issue",
+            "ar": "مشكلة تقنية"
+          },
+          "payment": {
+            "en": "Payment Problem",
+            "ar": "مشكلة في الدفع"
+          },
+          "account": {
+            "en": "Account Management",
+            "ar": "إدارة الحساب"
+          },
+          "other": {
+            "en": "Other",
+            "ar": "أخرى"
+          }
+        },
+        "priority_label": {
+          "en": "Priority *",
+          "ar": "الأولوية *"
+        },
+        "priorities": {
+          "low": {
+            "en": "Low - General inquiry",
+            "ar": "منخفض - استفسار عام"
+          },
+          "medium": {
+            "en": "Medium - Normal issue",
+            "ar": "متوسط - مشكلة عادية"
+          },
+          "high": {
+            "en": "High - Urgent issue",
+            "ar": "عالي - مشكلة عاجلة"
+          },
+          "urgent": {
+            "en": "Urgent - Critical issue",
+            "ar": "عاجل - مشكلة حرجة"
+          }
+        },
+        "description_label": {
+          "en": "Description *",
+          "ar": "الوصف *"
+        },
+        "description_placeholder": {
+          "en": "Please provide as much detail as possible about your issue...",
+          "ar": "يرجى تقديم أكبر قدر ممكن من التفاصيل حول مشكلتك..."
+        },
+        "character_count": {
+          "en": "{count}/5000 characters",
+          "ar": "{count}/5000 حرف"
+        },
+        "submit": {
+          "en": "Create Ticket",
+          "ar": "إنشاء تذكرة"
+        },
+        "creating": {
+          "en": "Creating...",
+          "ar": "جاري الإنشاء..."
+        },
+        "cancel": {
+          "en": "Cancel",
+          "ar": "إلغاء"
+        }
+      },
+      "ticket_detail": {
+        "close_ticket": {
+          "en": "Close Ticket",
+          "ar": "إغلاق التذكرة"
+        },
+        "original_description": {
+          "en": "Original Description:",
+          "ar": "الوصف الأصلي:"
+        },
+        "no_replies": {
+          "en": "No replies yet. Our support team will respond soon!",
+          "ar": "لا توجد ردود بعد. سيرد فريق الدعم قريباً!"
+        },
+        "support_team": {
+          "en": "Support Team",
+          "ar": "فريق الدعم"
+        },
+        "you": {
+          "en": "You",
+          "ar": "أنت"
+        },
+        "add_reply": {
+          "en": "Add a Reply",
+          "ar": "إضافة رد"
+        },
+        "reply_placeholder": {
+          "en": "Type your message here...",
+          "ar": "اكتب رسالتك هنا..."
+        },
+        "send_reply": {
+          "en": "Send Reply",
+          "ar": "إرسال الرد"
+        },
+        "sending": {
+          "en": "Sending...",
+          "ar": "جاري الإرسال..."
+        }
+      },
+      "public_help": {
+        "title": {
+          "en": "AURAS Pay Help Center",
+          "ar": "مركز مساعدة AURAS Pay"
+        },
+        "subtitle": {
+          "en": "How can we help you?",
+          "ar": "كيف يمكننا مساعدتك؟"
+        },
+        "description": {
+          "en": "Get support for your AURAS Pay account",
+          "ar": "احصل على الدعم لحساب AURAS Pay الخاص بك"
+        },
+        "login": {
+          "en": "Login",
+          "ar": "تسجيل الدخول"
+        },
+        "sign_up": {
+          "en": "Sign Up",
+          "ar": "التسجيل"
+        },
+        "create_ticket_card": {
+          "title": {
+            "en": "Create a Support Ticket",
+            "ar": "إنشاء تذكرة دعم"
+          },
+          "description": {
+            "en": "Have a question or issue? Our support team is here to help. Login to create a support ticket and get personalized assistance.",
+            "ar": "لديك سؤال أو مشكلة؟ فريق الدعم لدينا هنا للمساعدة. قم بتسجيل الدخول لإنشاء تذكرة دعم والحصول على مساعدة شخصية."
+          },
+          "action": {
+            "en": "Login to Submit Ticket",
+            "ar": "تسجيل الدخول لإرسال تذكرة"
+          }
+        },
+        "api_docs_card": {
+          "title": {
+            "en": "API Documentation",
+            "ar": "وثائق API"
+          },
+          "description": {
+            "en": "Looking for technical documentation? Check out our comprehensive API docs to integrate AURAS Pay into your application.",
+            "ar": "تبحث عن وثائق تقنية؟ تحقق من وثائق API الشاملة لدينا لدمج AURAS Pay في تطبيقك."
+          },
+          "action": {
+            "en": "View API Docs",
+            "ar": "عرض وثائق API"
+          }
+        },
+        "faq": {
+          "title": {
+            "en": "Frequently Asked Questions",
+            "ar": "الأسئلة الشائعة"
+          },
+          "questions": [
+            {
+              "question": {
+                "en": "What is AURAS Pay?",
+                "ar": "ما هو AURAS Pay؟"
+              },
+              "answer": {
+                "en": "AURAS Pay is a decentralized cryptocurrency payment gateway built on the Solana blockchain. We enable merchants to accept crypto payments easily and securely.",
+                "ar": "AURAS Pay هي بوابة دفع عملات رقمية لامركزية مبنية على بلوكشين Solana. نمكن التجار من قبول مدفوعات العملات الرقمية بسهولة وأمان."
+              }
+            },
+            {
+              "question": {
+                "en": "Which cryptocurrencies do you support?",
+                "ar": "ما هي العملات الرقمية التي تدعمونها؟"
+              },
+              "answer": {
+                "en": "We support Solana (SOL), USDC, Ethereum (ETH), Bitcoin (BTC), and various SPL and ERC-20 tokens.",
+                "ar": "ندعم Solana (SOL) و USDC و Ethereum (ETH) و Bitcoin (BTC) ومختلف رموز SPL و ERC-20."
+              }
+            },
+            {
+              "question": {
+                "en": "How do credits work?",
+                "ar": "كيف تعمل الأرصدة؟"
+              },
+              "answer": {
+                "en": "Each payment link requires 1 credit. New users get 5 free credits to start. You can purchase more credits or subscribe to a plan for monthly credits.",
+                "ar": "يتطلب كل رابط دفع رصيداً واحداً. يحصل المستخدمون الجدد على 5 أرصدة مجانية للبدء. يمكنك شراء المزيد من الأرصدة أو الاشتراك في خطة للحصول على أرصدة شهرية."
+              }
+            },
+            {
+              "question": {
+                "en": "Is AURAS Pay secure?",
+                "ar": "هل AURAS Pay آمن؟"
+              },
+              "answer": {
+                "en": "Yes! AURAS Pay is non-custodial, meaning we never hold your private keys or funds. Payments go directly from customer to your wallet.",
+                "ar": "نعم! AURAS Pay غير احتجازي، مما يعني أننا لا نحتفظ أبداً بمفاتيحك الخاصة أو أموالك. تذهب المدفوعات مباشرة من العميل إلى محفظتك."
+              }
+            },
+            {
+              "question": {
+                "en": "How do I get started?",
+                "ar": "كيف أبدأ؟"
+              },
+              "answer": {
+                "en": "Simply sign up for a free account, set up your wallet address, and start creating payment links. It takes less than 5 minutes to get started!",
+                "ar": "ببساطة قم بالتسجيل للحصول على حساب مجاني، وقم بإعداد عنوان محفظتك، وابدأ في إنشاء روابط الدفع. يستغرق الأمر أقل من 5 دقائق للبدء!"
+              }
+            }
+          ]
+        },
+        "contact": {
+          "title": {
+            "en": "Still need help?",
+            "ar": "لا تزال بحاجة إلى مساعدة؟"
+          },
+          "description": {
+            "en": "Our support team is here for you. Login to create a support ticket or email us directly.",
+            "ar": "فريق الدعم لدينا هنا من أجلك. قم بتسجيل الدخول لإنشاء تذكرة دعم أو راسلنا مباشرة عبر البريد الإلكتروني."
+          },
+          "login_action": {
+            "en": "Login to Get Support",
+            "ar": "تسجيل الدخول للحصول على الدعم"
+          },
+          "email": {
+            "en": "Email: support@auraspay.com",
+            "ar": "البريد الإلكتروني: support@auraspay.com"
+          }
+        }
+      }
+    },
+    "api_docs_page": {
+      "title": {
+        "en": "AURAS Pay API",
+        "ar": "واجهة برمجة تطبيقات AURAS Pay"
+      },
+      "subtitle": {
+        "en": "Comprehensive guide to integrating Solana-based payment processing into your applications",
+        "ar": "دليل شامل لدمج معالجة المدفوعات المستندة إلى Solana في تطبيقاتك"
+      },
+      "navigation": {
+        "overview": {
+          "en": "Overview",
+          "ar": "نظرة عامة"
+        },
+        "authentication": {
+          "en": "Authentication",
+          "ar": "المصادقة"
+        },
+        "endpoints": {
+          "en": "Endpoints",
+          "ar": "نقاط النهاية"
+        },
+        "webhooks": {
+          "en": "Webhooks",
+          "ar": "Webhooks"
+        },
+        "ecommerce_guide": {
+          "en": "E-commerce Guide",
+          "ar": "دليل التجارة الإلكترونية"
+        },
+        "merchant_integration": {
+          "en": "Merchant Integration",
+          "ar": "تكامل التاجر"
+        },
+        "webview_integration": {
+          "en": "WebView Integration",
+          "ar": "تكامل WebView"
+        },
+        "examples": {
+          "en": "Examples",
+          "ar": "أمثلة"
+        }
+      },
+      "your_api_key": {
+        "en": "Your API Key",
+        "ar": "مفتاح API الخاص بك"
+      },
+      "no_api_key": {
+        "en": "No API key found",
+        "ar": "لم يتم العثور على مفتاح API"
+      },
+      "generate_key_notice": {
+        "en": "Generate an API key in the Settings page to get started",
+        "ar": "قم بإنشاء مفتاح API في صفحة الإعدادات للبدء"
+      },
+      "sign_up_notice": {
+        "en": "Sign up to get your API key and start accepting crypto payments",
+        "ar": "قم بالتسجيل للحصول على مفتاح API الخاص بك وابدأ في قبول مدفوعات العملات الرقمية"
+      },
+      "sign_up_free": {
+        "en": "Sign Up Free",
+        "ar": "التسجيل مجاناً"
+      },
+      "overview": {
+        "description": {
+          "en": "AURAS Pay is a powerful Solana-based payment processing API that allows merchants to create payment links, process transactions, and manage payments seamlessly. Our API supports both SOL and USDC tokens with automatic QR code generation for easy mobile payments.",
+          "ar": "AURAS Pay هي واجهة برمجة تطبيقات قوية لمعالجة المدفوعات المستندة إلى Solana تتيح للتجار إنشاء روابط الدفع ومعالجة المعاملات وإدارة المدفوعات بسلاسة. تدعم واجهة برمجة التطبيقات لدينا كلاً من رموز SOL و USDC مع إنشاء رمز QR تلقائياً لسهولة المدفوعات عبر الهاتف المحمول."
+        },
+        "base_url": {
+          "en": "Base URL",
+          "ar": "عنوان URL الأساسي"
+        },
+        "rate_limit": {
+          "title": {
+            "en": "Rate Limit",
+            "ar": "حد المعدل"
+          },
+          "requests": {
+            "en": "100/15min",
+            "ar": "100/15 دقيقة"
+          },
+          "method": {
+            "en": "Per API Key",
+            "ar": "لكل مفتاح API"
+          }
+        },
+        "features": [
+          {
+            "en": "Create payment links with Solana Pay integration",
+            "ar": "إنشاء روابط دفع مع تكامل Solana Pay"
+          },
+          {
+            "en": "Real-time payment verification",
+            "ar": "التحقق من الدفع في الوقت الفعلي"
+          },
+          {
+            "en": "Webhook notifications for all payment events",
+            "ar": "إشعارات Webhook لجميع أحداث الدفع"
+          },
+          {
+            "en": "Automatic payment expiration management",
+            "ar": "إدارة انتهاء صلاحية الدفع تلقائياً"
+          },
+          {
+            "en": "QR code generation for mobile payments",
+            "ar": "إنشاء رمز QR للمدفوعات عبر الهاتف المحمول"
+          },
+          {
+            "en": "Support for SOL and USDC tokens",
+            "ar": "دعم رموز SOL و USDC"
+          },
+          {
+            "en": "Credit-based pricing system",
+            "ar": "نظام تسعير قائم على الأرصدة"
+          },
+          {
+            "en": "Rate limiting and security features",
+            "ar": "ميزات الحد من المعدل والأمان"
+          }
+        ]
+      },
+      "authentication": {
+        "title": {
+          "en": "Authentication",
+          "ar": "المصادقة"
+        },
+        "description": {
+          "en": "You can authenticate using your API key in two ways:",
+          "ar": "يمكنك المصادقة باستخدام مفتاح API الخاص بك بطريقتين:"
+        },
+        "option_a": {
+          "en": "Option A: Authorization Bearer Header",
+          "ar": "الخيار أ: رأس Authorization Bearer"
+        },
+        "option_b": {
+          "en": "Option B: X-API-Key Header",
+          "ar": "الخيار ب: رأس X-API-Key"
+        },
+        "security_best_practices": {
+          "title": {
+            "en": "🔒 Security Best Practices",
+            "ar": "🔒 أفضل ممارسات الأمان"
+          },
+          "items": [
+            {
+              "en": "Never expose API keys in frontend code - always use backend endpoints",
+              "ar": "لا تكشف أبداً مفاتيح API في كود الواجهة الأمامية - استخدم دائماً نقاط نهاية الواجهة الخلفية"
+            },
+            {
+              "en": "Always verify webhooks using signature verification",
+              "ar": "تحقق دائماً من Webhooks باستخدام التحقق من التوقيع"
+            },
+            {
+              "en": "Implement rate limiting on your payment endpoints",
+              "ar": "قم بتطبيق الحد من المعدل على نقاط نهاية الدفع الخاصة بك"
+            },
+            {
+              "en": "Use HTTPS for all payment-related endpoints",
+              "ar": "استخدم HTTPS لجميع نقاط النهاية المتعلقة بالدفع"
+            }
+          ]
+        }
+      },
+      "endpoints": {
+        "create_payment": {
+          "title": {
+            "en": "Create Payment Link",
+            "ar": "إنشاء رابط دفع"
+          },
+          "description": {
+            "en": "Create a new payment link with Solana Pay integration.",
+            "ar": "إنشاء رابط دفع جديد مع تكامل Solana Pay."
+          },
+          "parameters": {
+            "amount": {
+              "en": "Payment amount (min: 0.001, max: 1000000)",
+              "ar": "مبلغ الدفع (الحد الأدنى: 0.001، الحد الأقصى: 1000000)"
+            },
+            "currency": {
+              "en": "\"SOL\" or \"USDC\" (default: \"SOL\")",
+              "ar": "\"SOL\" أو \"USDC\" (افتراضي: \"SOL\")"
+            },
+            "label": {
+              "en": "Payment description (max: 100 chars)",
+              "ar": "وصف الدفع (الحد الأقصى: 100 حرف)"
+            },
+            "message": {
+              "en": "Additional message for customer",
+              "ar": "رسالة إضافية للعميل"
+            },
+            "reference": {
+              "en": "Your internal order/transaction ID",
+              "ar": "معرف الطلب/المعاملة الداخلي الخاص بك"
+            },
+            "webhookUrl": {
+              "en": "URL for webhook notifications",
+              "ar": "عنوان URL لإشعارات webhook"
+            },
+            "metadata": {
+              "en": "Custom data (order info, customer details)",
+              "ar": "بيانات مخصصة (معلومات الطلب، تفاصيل العميل)"
+            }
+          },
+          "ecommerce_tips": {
+            "title": {
+              "en": "💡 E-commerce Tips:",
+              "ar": "💡 نصائح التجارة الإلكترونية:"
+            },
+            "items": [
+              {
+                "en": "• Use reference for your order ID",
+                "ar": "• استخدم المرجع لمعرف الطلب الخاص بك"
+              },
+              {
+                "en": "• Store customer info in metadata",
+                "ar": "• قم بتخزين معلومات العميل في البيانات الوصفية"
+              },
+              {
+                "en": "• Always set webhookUrl for order fulfillment",
+                "ar": "• قم دائماً بتعيين webhookUrl لتنفيذ الطلب"
+              },
+              {
+                "en": "• Convert USD to SOL/USDC using real-time rates",
+                "ar": "• قم بتحويل USD إلى SOL/USDC باستخدام الأسعار في الوقت الفعلي"
+              }
+            ]
+          }
+        },
+        "get_payment": {
+          "title": {
+            "en": "Get Payment Details",
+            "ar": "الحصول على تفاصيل الدفع"
+          },
+          "description": {
+            "en": "Retrieve details of a specific payment.",
+            "ar": "استرداد تفاصيل دفعة معينة."
+          }
+        }
+      },
+      "webhooks": {
+        "description": {
+          "en": "Webhooks allow you to receive real-time notifications about payment events. Specify a webhookUrl when creating a payment.",
+          "ar": "تتيح لك Webhooks تلقي إشعارات في الوقت الفعلي حول أحداث الدفع. حدد webhookUrl عند إنشاء دفعة."
+        },
+        "events": {
+          "payment_created": {
+            "en": "Payment link created",
+            "ar": "تم إنشاء رابط الدفع"
+          },
+          "payment_completed": {
+            "en": "Payment successfully completed",
+            "ar": "تم إكمال الدفع بنجاح"
+          },
+          "payment_failed": {
+            "en": "Payment failed",
+            "ar": "فشل الدفع"
+          },
+          "payment_expired": {
+            "en": "Payment expired (after 24 hours)",
+            "ar": "انتهت صلاحية الدفع (بعد 24 ساعة)"
+          }
+        }
+      }
+    },
+    "pos_page": {
+      "title": {
+        "en": "Accept Crypto Payments Anywhere",
+        "ar": "قبول مدفوعات العملات الرقمية في أي مكان"
+      },
+      "subtitle": {
+        "en": "Transform your mobile device into a powerful point-of-sale system. Accept cryptocurrency payments with the speed and security of blockchain technology.",
+        "ar": "حوّل جهازك المحمول إلى نظام نقاط بيع قوي. اقبل مدفوعات العملات الرقمية بسرعة وأمان تقنية البلوكشين."
+      },
+      "badge": {
+        "en": "Introducing Auras Pay POS",
+        "ar": "نقدم Auras Pay POS"
+      },
+      "download_playstore": {
+        "en": "Download on Play Store",
+        "ar": "تحميل من متجر Play"
+      },
+      "try_web": {
+        "en": "Try Web Version",
+        "ar": "جرب النسخة على الويب"
+      },
+      "features_title": {
+        "en": "Powerful Features",
+        "ar": "ميزات قوية"
+      },
+      "features_subtitle": {
+        "en": "Everything you need to accept crypto payments and grow your business",
+        "ar": "كل ما تحتاجه لقبول مدفوعات العملات الرقمية وتنمية عملك"
+      },
+      "features": [
+        {
+          "title": {
+            "en": "Accept Crypto Payments",
+            "ar": "قبول مدفوعات العملات الرقمية"
+          },
+          "description": {
+            "en": "Accept payments in SOL, USDC, and other popular cryptocurrencies with ease.",
+            "ar": "اقبل المدفوعات بـ SOL و USDC والعملات الرقمية الشائعة الأخرى بسهولة."
+          }
+        },
+        {
+          "title": {
+            "en": "Lightning Fast",
+            "ar": "سريع كالبرق"
+          },
+          "description": {
+            "en": "Process transactions in seconds with blockchain technology.",
+            "ar": "معالجة المعاملات في ثوانٍ باستخدام تقنية البلوكشين."
+          }
+        },
+        {
+          "title": {
+            "en": "Secure & Reliable",
+            "ar": "آمن وموثوق"
+          },
+          "description": {
+            "en": "Bank-grade security with decentralized blockchain infrastructure.",
+            "ar": "أمان على مستوى البنوك مع بنية تحتية لامركزية للبلوكشين."
+          }
+        },
+        {
+          "title": {
+            "en": "QR Code Payments",
+            "ar": "مدفوعات رمز QR"
+          },
+          "description": {
+            "en": "Generate instant QR codes for quick and contactless payments.",
+            "ar": "إنشاء رموز QR فورية للمدفوعات السريعة وبدون تلامس."
+          }
+        },
+        {
+          "title": {
+            "en": "Real-time Analytics",
+            "ar": "تحليلات في الوقت الفعلي"
+          },
+          "description": {
+            "en": "Track sales, revenue, and customer insights in real-time.",
+            "ar": "تتبع المبيعات والإيرادات ورؤى العملاء في الوقت الفعلي."
+          }
+        },
+        {
+          "title": {
+            "en": "Multi-Wallet Support",
+            "ar": "دعم محافظ متعددة"
+          },
+          "description": {
+            "en": "Compatible with all major Solana wallets and payment methods.",
+            "ar": "متوافق مع جميع محافظ Solana الرئيسية وطرق الدفع."
+          }
+        }
+      ],
+      "benefits_title": {
+        "en": "Why Choose Auras Pay POS?",
+        "ar": "لماذا تختار Auras Pay POS؟"
+      },
+      "benefits_description": {
+        "en": "Join thousands of businesses already accepting crypto payments with confidence. Our POS system combines cutting-edge technology with user-friendly design.",
+        "ar": "انضم إلى آلاف الشركات التي تقبل بالفعل مدفوعات العملات الرقمية بثقة. يجمع نظام نقاط البيع لدينا بين التكنولوجيا المتطورة والتصميم سهل الاستخدام."
+      },
+      "benefits": [
+        {
+          "en": "Zero chargebacks with blockchain transactions",
+          "ar": "لا استرداد للمدفوعات مع معاملات البلوكشين"
+        },
+        {
+          "en": "Instant settlement to your wallet",
+          "ar": "تسوية فورية إلى محفظتك"
+        },
+        {
+          "en": "Global reach with cryptocurrency",
+          "ar": "وصول عالمي مع العملات الرقمية"
+        },
+        {
+          "en": "Simple integration with your business",
+          "ar": "تكامل بسيط مع عملك"
+        }
+      ],
+      "final_cta": {
+        "title": {
+          "en": "Ready to Start Accepting Crypto?",
+          "ar": "جاهز لبدء قبول العملات الرقمية؟"
+        },
+        "description": {
+          "en": "Download Auras Pay POS today and join the future of payments. Available now on Google Play Store.",
+          "ar": "حمّل Auras Pay POS اليوم وانضم إلى مستقبل المدفوعات. متاح الآن على متجر Google Play."
+        },
+        "download": {
+          "en": "Download Now",
+          "ar": "تحميل الآن"
+        },
+        "back_to_dashboard": {
+          "en": "Back to Dashboard",
+          "ar": "العودة إلى لوحة التحكم"
+        }
+      }
+    },
+    "login_page": {
+      "title": {
+        "en": "Welcome Back",
+        "ar": "مرحباً بعودتك"
+      },
+      "subtitle": {
+        "en": "Sign in to AURAS Pay",
+        "ar": "تسجيل الدخول إلى AURAS Pay"
+      },
+      "no_account": {
+        "en": "Don't have an account?",
+        "ar": "ليس لديك حساب؟"
+      },
+      "create_account": {
+        "en": "Create one now",
+        "ar": "أنشئ واحداً الآن"
+      },
+      "google_signin": {
+        "en": "Sign in with Google",
+        "ar": "تسجيل الدخول باستخدام Google"
+      },
+      "or_continue": {
+        "en": "Or continue with email",
+        "ar": "أو تابع باستخدام البريد الإلكتروني"
+      },
+      "email_label": {
+        "en": "Email address",
+        "ar": "عنوان البريد الإلكتروني"
+      },
+      "email_placeholder": {
+        "en": "Enter your email",
+        "ar": "أدخل بريدك الإلكتروني"
+      },
+      "password_label": {
+        "en": "Password",
+        "ar": "كلمة المرور"
+      },
+      "password_placeholder": {
+        "en": "Enter your password",
+        "ar": "أدخل كلمة المرور"
+      },
+      "back_to_home": {
+        "en": "← Back to home",
+        "ar": "← العودة إلى الصفحة الرئيسية"
+      },
+      "forgot_password": {
+        "en": "Forgot password?",
+        "ar": "نسيت كلمة المرور؟"
+      },
+      "sign_in": {
+        "en": "Sign In",
+        "ar": "تسجيل الدخول"
+      },
+      "signing_in": {
+        "en": "Signing in...",
+        "ar": "جاري تسجيل الدخول..."
+      },
+      "new_to_auraspay": {
+        "en": "New to AURAS Pay?",
+        "ar": "جديد على AURAS Pay؟"
+      },
+      "start_trial": {
+        "en": "Start Your Free Trial",
+        "ar": "ابدأ تجربتك المجانية"
+      }
+    },
+    "register_page": {
+      "title": {
+        "en": "Join AURAS Pay",
+        "ar": "انضم إلى AURAS Pay"
+      },
+      "subtitle": {
+        "en": "Start accepting crypto payments today",
+        "ar": "ابدأ قبول مدفوعات العملات الرقمية اليوم"
+      },
+      "already_have_account": {
+        "en": "Already have an account?",
+        "ar": "لديك حساب بالفعل؟"
+      },
+      "sign_in_here": {
+        "en": "Sign in here",
+        "ar": "سجل الدخول هنا"
+      },
+      "benefits": {
+        "free_trial": {
+          "en": "7-Day Free Trial",
+          "ar": "تجربة مجانية لمدة 7 أيام"
+        },
+        "secure": {
+          "en": "Secure",
+          "ar": "آمن"
+        },
+        "full_features": {
+          "en": "Full Features",
+          "ar": "ميزات كاملة"
+        }
+      },
+      "google_signup": {
+        "en": "Sign up with Google",
+        "ar": "التسجيل باستخدام Google"
+      },
+      "or_continue": {
+        "en": "Or continue with email",
+        "ar": "أو تابع باستخدام البريد الإلكتروني"
+      },
+      "email_label": {
+        "en": "Email address",
+        "ar": "عنوان البريد الإلكتروني"
+      },
+      "email_placeholder": {
+        "en": "Enter your email",
+        "ar": "أدخل بريدك الإلكتروني"
+      },
+      "password_label": {
+        "en": "Password",
+        "ar": "كلمة المرور"
+      },
+      "password_placeholder": {
+        "en": "Create a strong password",
+        "ar": "أنشئ كلمة مرور قوية"
+      },
+      "confirm_password_label": {
+        "en": "Confirm Password",
+        "ar": "تأكيد كلمة المرور"
+      },
+      "confirm_password_placeholder": {
+        "en": "Confirm your password",
+        "ar": "أكد كلمة المرور"
+      },
+      "password_requirements": {
+        "title": {
+          "en": "Password requirements:",
+          "ar": "متطلبات كلمة المرور:"
+        },
+        "items": [
+          {
+            "en": "• At least 8 characters long",
+            "ar": "• 8 أحرف على الأقل"
+          },
+          {
+            "en": "• Contains uppercase letter (A-Z)",
+            "ar": "• يحتوي على حرف كبير (A-Z)"
+          },
+          {
+            "en": "• Contains lowercase letter (a-z)",
+            "ar": "• يحتوي على حرف صغير (a-z)"
+          },
+          {
+            "en": "• Contains at least one number (0-9)",
+            "ar": "• يحتوي على رقم واحد على الأقل (0-9)"
+          }
+        ]
+      },
+      "terms_agreement": {
+        "en": "I agree to the Terms of Use and Privacy Policy",
+        "ar": "أوافق على شروط الاستخدام وسياسة الخصوصية"
+      },
+      "back_to_home": {
+        "en": "← Back to home",
+        "ar": "← العودة إلى الصفحة الرئيسية"
+      },
+      "create_account": {
+        "en": "Create Account",
+        "ar": "إنشاء حساب"
+      },
+      "creating_account": {
+        "en": "Creating account...",
+        "ar": "جاري إنشاء الحساب..."
+      },
+      "get_started": {
+        "title": {
+          "en": "🎉 Get Started:",
+          "ar": "🎉 ابدأ:"
+        },
+        "message": {
+          "en": "Start your 7-day free trial and get 250-2000 credits monthly",
+          "ar": "ابدأ تجربتك المجانية لمدة 7 أيام واحصل على 250-2000 رصيد شهرياً"
+        },
+        "notice": {
+          "en": "No credit card required to sign up • Full API access during trial",
+          "ar": "لا حاجة لبطاقة ائتمان للتسجيل • وصول كامل لـ API أثناء التجربة"
+        }
+      },
+      "wallet_notice": {
+        "en": "You can set up your wallet address later from your dashboard to start receiving payments.",
+        "ar": "يمكنك إعداد عنوان محفظتك لاحقاً من لوحة التحكم لبدء استقبال المدفوعات."
+      },
+      "verification_success": {
+        "title": {
+          "en": "Check Your Email",
+          "ar": "تحقق من بريدك الإلكتروني"
+        },
+        "message": {
+          "en": "We've sent a verification link to:",
+          "ar": "لقد أرسلنا رابط التحقق إلى:"
+        },
+        "instructions": {
+          "en": "Click the verification link in your email to activate your account and start accepting crypto payments.",
+          "ar": "انقر على رابط التحقق في بريدك الإلكتروني لتفعيل حسابك وبدء قبول مدفوعات العملات الرقمية."
+        },
+        "important": {
+          "en": "Important:",
+          "ar": "مهم:"
+        },
+        "spam_notice": {
+          "en": "If you don't see the email, please check your spam or junk folder.",
+          "ar": "إذا لم تر البريد الإلكتروني، يرجى التحقق من مجلد البريد العشوائي أو غير المرغوب فيه."
+        },
+        "go_to_login": {
+          "en": "Go to Login",
+          "ar": "الانتقال إلى تسجيل الدخول"
+        },
+        "already_verified": {
+          "en": "Already verified?",
+          "ar": "تم التحقق بالفعل؟"
+        },
+        "sign_in": {
+          "en": "Sign in here",
+          "ar": "سجل الدخول هنا"
+        },
+        "need_help": {
+          "en": "Need help? Contact us at support@auraspay.com",
+          "ar": "تحتاج مساعدة؟ اتصل بنا على support@auraspay.com"
+        }
+      }
+    },
+    "plugins_page": {
+      "title": {
+        "en": "E-Commerce Plugins",
+        "ar": "إضافات التجارة الإلكترونية"
+      },
+      "subtitle": {
+        "en": "Integrate Auras Pay with your favorite e-commerce platform",
+        "ar": "دمج Auras Pay مع منصة التجارة الإلكترونية المفضلة لديك"
+      },
+      "benefits": [
+        {
+          "title": {
+            "en": "Quick Integration",
+            "ar": "تكامل سريع"
+          },
+          "description": {
+            "en": "Install and configure in minutes with our step-by-step guides",
+            "ar": "التثبيت والتكوين في دقائق مع أدلتنا خطوة بخطوة"
+          }
+        },
+        {
+          "title": {
+            "en": "Secure Payments",
+            "ar": "مدفوعات آمنة"
+          },
+          "description": {
+            "en": "Non-custodial architecture ensures your funds are always safe",
+            "ar": "البنية غير الاحتجازية تضمن أن أموالك آمنة دائماً"
+          }
+        },
+        {
+          "title": {
+            "en": "Developer Friendly",
+            "ar": "صديق للمطورين"
+          },
+          "description": {
+            "en": "Well-documented APIs and webhooks for custom integrations",
+            "ar": "واجهات برمجة تطبيقات و webhooks موثقة جيداً للتكاملات المخصصة"
+          }
+        }
+      ],
+      "plugins": [
+        {
+          "name": {
+            "en": "WooCommerce",
+            "ar": "WooCommerce"
+          },
+          "description": {
+            "en": "Accept crypto payments directly on your WooCommerce store. Easy setup with automatic order confirmation.",
+            "ar": "اقبل مدفوعات العملات الرقمية مباشرة على متجر WooCommerce الخاص بك. إعداد سهل مع تأكيد الطلب التلقائي."
+          },
+          "status": {
+            "en": "Available",
+            "ar": "متاح"
+          },
+          "features": [
+            {
+              "en": "Automatic order confirmation",
+              "ar": "تأكيد الطلب التلقائي"
+            },
+            {
+              "en": "Real-time payment tracking",
+              "ar": "تتبع الدفع في الوقت الفعلي"
+            },
+            {
+              "en": "Multi-currency support",
+              "ar": "دعم عملات متعددة"
+            },
+            {
+              "en": "Refund management",
+              "ar": "إدارة المبالغ المستردة"
+            }
+          ],
+          "actions": {
+            "download": {
+              "en": "Download Plugin",
+              "ar": "تحميل الإضافة"
+            },
+            "documentation": {
+              "en": "Documentation",
+              "ar": "الوثائق"
+            }
+          }
+        },
+        {
+          "name": {
+            "en": "AurasPay for WordPress",
+            "ar": "AurasPay لـ WordPress"
+          },
+          "description": {
+            "en": "Accept crypto payments on your WordPress site with AurasPay. Simple shortcodes and secure transactions.",
+            "ar": "اقبل مدفوعات العملات الرقمية على موقع WordPress الخاص بك مع AurasPay. رموز قصيرة بسيطة ومعاملات آمنة."
+          },
+          "status": {
+            "en": "Available",
+            "ar": "متاح"
+          },
+          "features": [
+            {
+              "en": "Easy WordPress integration",
+              "ar": "تكامل سهل مع WordPress"
+            },
+            {
+              "en": "Accept Solana, Bitcoin, Ethereum",
+              "ar": "قبول Solana و Bitcoin و Ethereum"
+            },
+            {
+              "en": "Simple payment shortcodes",
+              "ar": "رموز دفع قصيرة بسيطة"
+            },
+            {
+              "en": "Secure and reliable",
+              "ar": "آمن وموثوق"
+            }
+          ],
+          "actions": {
+            "download": {
+              "en": "Download Plugin",
+              "ar": "تحميل الإضافة"
+            },
+            "documentation": {
+              "en": "Documentation",
+              "ar": "الوثائق"
+            }
+          }
+        },
+        {
+          "name": {
+            "en": "Shopify",
+            "ar": "Shopify"
+          },
+          "description": {
+            "en": "Integrate Auras Pay with your Shopify store for seamless cryptocurrency checkout experience.",
+            "ar": "دمج Auras Pay مع متجر Shopify الخاص بك لتجربة دفع عملات رقمية سلسة."
+          },
+          "status": {
+            "en": "Coming Soon",
+            "ar": "قريباً"
+          },
+          "features": [
+            {
+              "en": "One-click installation",
+              "ar": "تثبيت بنقرة واحدة"
+            },
+            {
+              "en": "Customizable checkout",
+              "ar": "دفع قابل للتخصيص"
+            },
+            {
+              "en": "Inventory sync",
+              "ar": "مزامنة المخزون"
+            },
+            {
+              "en": "Customer notifications",
+              "ar": "إشعارات العملاء"
+            }
+          ]
+        }
+      ],
+      "coming_soon_label": {
+        "en": "Coming Soon - Stay Tuned!",
+        "ar": "قريباً - تابعونا!"
+      },
+      "custom_integration": {
+        "title": {
+          "en": "Need a Custom Integration?",
+          "ar": "تحتاج إلى تكامل مخصص؟"
+        },
+        "description": {
+          "en": "Can't find a plugin for your platform? Our API documentation has everything you need to build custom integrations.",
+          "ar": "لا يمكنك العثور على إضافة لمنصتك؟ وثائق API لدينا تحتوي على كل ما تحتاجه لبناء تكاملات مخصصة."
+        },
+        "actions": {
+          "view_api_docs": {
+            "en": "View API Docs",
+            "ar": "عرض وثائق API"
+          },
+          "contact_support": {
+            "en": "Contact Support",
+            "ar": "اتصل بالدعم"
+          }
+        }
+      }
+    },
+    "plans_page": {
+      "hero": {
+        "title": {
+          "en": "Choose Your Perfect Plan",
+          "ar": "اختر خطتك المثالية"
+        },
+        "subtitle": {
+          "en": "Flexible pricing for businesses of all sizes. Start with a 7-day free trial or pay as you go.",
+          "ar": "أسعار مرنة للشركات من جميع الأحجام. ابدأ بتجربة مجانية لمدة 7 أيام أو ادفع حسب الاستخدام."
+        },
+        "value_props": {
+          "scale": {
+            "en": "Scale As You Grow",
+            "ar": "توسع مع نموك"
+          },
+          "secure": {
+            "en": "Secure Payments",
+            "ar": "مدفوعات آمنة"
+          },
+          "quick": {
+            "en": "Quick Setup",
+            "ar": "إعداد سريع"
+          }
+        }
+      },
+      "current_plan": {
+        "title": {
+          "en": "Your Current Plan: {tier}",
+          "ar": "خطتك الحالية: {tier}"
+        },
+        "status_trialing": {
+          "en": "Free Trial Active",
+          "ar": "التجربة المجانية نشطة"
+        },
+        "status_active": {
+          "en": "Subscription Active",
+          "ar": "الاشتراك نشط"
+        },
+        "credits_used": {
+          "en": "Credits Used",
+          "ar": "الأرصدة المستخدمة"
+        },
+        "trial_ends": {
+          "en": "Trial Ends",
+          "ar": "تنتهي التجربة"
+        },
+        "renews_on": {
+          "en": "Renews On",
+          "ar": "يتجدد في"
+        }
+      },
+      "features": {
+        "title": {
+          "en": "Why Choose AURAS Pay?",
+          "ar": "لماذا تختار AURAS Pay؟"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Bank-Grade Security",
+              "ar": "أمان على مستوى البنوك"
+            },
+            "description": {
+              "en": "Your payments are protected with enterprise-level encryption and security protocols.",
+              "ar": "مدفوعاتك محمية بتشفير على مستوى المؤسسات وبروتوكولات أمان."
+            }
+          },
+          {
+            "title": {
+              "en": "Lightning Fast",
+              "ar": "سريع كالبرق"
+            },
+            "description": {
+              "en": "Create payment links in seconds. Accept payments instantly with real-time notifications.",
+              "ar": "إنشاء روابط الدفع في ثوانٍ. قبول المدفوعات فوراً مع إشعارات في الوقت الفعلي."
+            }
+          },
+          {
+            "title": {
+              "en": "Scale Effortlessly",
+              "ar": "توسع بسهولة"
+            },
+            "description": {
+              "en": "Start small and upgrade as you grow. No hidden fees or complicated pricing tiers.",
+              "ar": "ابدأ صغيراً وقم بالترقية مع نموك. لا توجد رسوم خفية أو مستويات تسعير معقدة."
+            }
+          },
+          {
+            "title": {
+              "en": "Easy Integration",
+              "ar": "تكامل سهل"
+            },
+            "description": {
+              "en": "Simple API, comprehensive docs, and powerful webhooks for seamless integration.",
+              "ar": "API بسيط، وثائق شاملة، و webhooks قوية للتكامل السلس."
+            }
+          }
+        ]
+      },
+      "faq": {
+        "title": {
+          "en": "Frequently Asked Questions",
+          "ar": "الأسئلة المتكررة"
+        },
+        "items": [
+          {
+            "question": {
+              "en": "What happens after the free trial ends?",
+              "ar": "ماذا يحدث بعد انتهاء التجربة المجانية؟"
+            },
+            "answer": {
+              "en": "After your 7-day free trial ends, your card will be charged for your chosen plan. You can cancel anytime during the trial with no charge.",
+              "ar": "بعد انتهاء التجربة المجانية لمدة 7 أيام، سيتم محاسبة بطاقتك على خطتك المختارة. يمكنك الإلغاء في أي وقت خلال التجربة بدون رسوم."
+            }
+          },
+          {
+            "question": {
+              "en": "Can I switch plans later?",
+              "ar": "هل يمكنني تغيير الخطط لاحقاً؟"
+            },
+            "answer": {
+              "en": "Yes! You can upgrade your plan at any time. Downgrades will take effect at the start of your next billing cycle.",
+              "ar": "نعم! يمكنك ترقية خطتك في أي وقت. سيتم تطبيق التخفيض في بداية دورة الفوترة التالية."
+            }
+          },
+          {
+            "question": {
+              "en": "What payment methods do you accept?",
+              "ar": "ما هي طرق الدفع التي تقبلونها؟"
+            },
+            "answer": {
+              "en": "We accept credit cards via Stripe and cryptocurrency payments (SOL, USDC, USDT, ETH, BTC) via AURAS Pay.",
+              "ar": "نقبل بطاقات الائتمان عبر Stripe ومدفوعات العملات المشفرة (SOL، USDC، USDT، ETH، BTC) عبر AURAS Pay."
+            }
+          },
+          {
+            "question": {
+              "en": "Do pay-as-you-go credits expire?",
+              "ar": "هل تنتهي صلاحية أرصدة الدفع حسب الاستخدام؟"
+            },
+            "answer": {
+              "en": "No! Pay-as-you-go credits never expire. They're perfect for businesses with occasional payment needs.",
+              "ar": "لا! أرصدة الدفع حسب الاستخدام لا تنتهي صلاحيتها أبداً. إنها مثالية للشركات التي لديها احتياجات دفع عرضية."
+            }
+          }
+        ]
+      }
+    },
+    "plans_display": {
+      "header": {
+        "title": {
+          "en": "Credit Management",
+          "ar": "إدارة الرصيد"
+        },
+        "current_balance": {
+          "en": "Current Balance",
+          "ar": "الرصيد الحالي"
+        },
+        "credits": {
+          "en": "Credits",
+          "ar": "رصيد"
+        }
+      },
+      "how_credits_work": {
+        "title": {
+          "en": "How Credits Work",
+          "ar": "كيف يعمل الرصيد"
+        },
+        "point_1": {
+          "en": "1 credit = 1 payment link creation",
+          "ar": "1 رصيد = إنشاء رابط دفع واحد"
+        },
+        "point_2": {
+          "en": "Pay-as-you-go: Credits never expire, no API access",
+          "ar": "الدفع حسب الاستخدام: الرصيد لا ينتهي أبداً، بدون وصول إلى API"
+        },
+        "point_3": {
+          "en": "Monthly plans: Start with 7-day free trial, credits reset monthly, full API access",
+          "ar": "الخطط الشهرية: ابدأ بتجربة مجانية لمدة 7 أيام، يتم إعادة تعيين الرصيد شهرياً، وصول كامل إلى API"
+        },
+        "point_4": {
+          "en": "Trial: Get full plan credits during trial, automatic billing after 7 days",
+          "ar": "التجربة: احصل على رصيد الخطة الكامل أثناء التجربة، الفوترة التلقائية بعد 7 أيام"
+        }
+      },
+      "current_plan": {
+        "title": {
+          "en": "Current Plan",
+          "ar": "الخطة الحالية"
+        },
+        "free_trial_badge": {
+          "en": "🎉 Free Trial",
+          "ar": "🎉 تجربة مجانية"
+        },
+        "cancels_soon_badge": {
+          "en": "⚠️ Cancels Soon",
+          "ar": "⚠️ تلغي قريباً"
+        },
+        "status_label": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "in_trial": {
+          "en": "In Trial",
+          "ar": "في التجربة"
+        },
+        "active": {
+          "en": "Active",
+          "ar": "نشط"
+        },
+        "credits_label": {
+          "en": "Credits",
+          "ar": "الرصيد"
+        },
+        "trial_ends": {
+          "en": "Trial Ends",
+          "ar": "تنتهي التجربة"
+        },
+        "next_billing": {
+          "en": "Next Billing",
+          "ar": "الفوترة التالية"
+        },
+        "reactivate_button": {
+          "en": "Reactivate",
+          "ar": "إعادة التنشيط"
+        },
+        "cancel_plan_button": {
+          "en": "Cancel Plan",
+          "ar": "إلغاء الخطة"
+        },
+        "cancel_notice": {
+          "en": "Your subscription will end on",
+          "ar": "ستنتهي اشتراكك في"
+        },
+        "cancel_notice_end": {
+          "en": "You'll keep access until then.",
+          "ar": "ستحتفظ بالوصول حتى ذلك الحين."
+        },
+        "period_end": {
+          "en": "the end of your current period",
+          "ar": "نهاية فترتك الحالية"
+        }
+      },
+      "loading": {
+        "en": "Loading pricing options...",
+        "ar": "جاري تحميل خيارات التسعير..."
+      },
+      "monthly_plans": {
+        "title": {
+          "en": "Monthly Subscription Plans",
+          "ar": "خطط الاشتراك الشهرية"
+        },
+        "trial_badge": {
+          "en": "⭐ 7-DAY FREE TRIAL",
+          "ar": "⭐ تجربة مجانية لمدة 7 أيام"
+        },
+        "subtitle": {
+          "en": "Start your free trial today - full access for 7 days, no charge until trial ends. Cancel anytime!",
+          "ar": "ابدأ تجريبتك المجانية اليوم - وصول كامل لمدة 7 أيام، بدون رسوم حتى تنتهي التجربة. يمكن الإلغاء في أي وقت!"
+        },
+        "current_plan_badge": {
+          "en": "✓ CURRENT PLAN",
+          "ar": "✓ الخطة الحالية"
+        },
+        "most_popular": {
+          "en": "MOST POPULAR",
+          "ar": "الأكثر شعبية"
+        },
+        "per_month": {
+          "en": "/month",
+          "ar": "/شهر"
+        },
+        "your_current_plan": {
+          "en": "Your Current Plan",
+          "ar": "خطتك الحالية"
+        },
+        "upgrade_to": {
+          "en": "Upgrade to",
+          "ar": "الترقية إلى"
+        },
+        "immediate_access": {
+          "en": "Immediate Access",
+          "ar": "وصول فوري"
+        },
+        "upgrade_with_crypto": {
+          "en": "Upgrade with Crypto",
+          "ar": "الترقية بالعملات الرقمية"
+        },
+        "start_free_trial": {
+          "en": "Start 7-Day Free Trial",
+          "ar": "ابدأ تجربة مجانية لمدة 7 أيام"
+        },
+        "then_per_month": {
+          "en": "Then",
+          "ar": "ثم"
+        },
+        "cancel_anytime": {
+          "en": "Cancel anytime",
+          "ar": "يمكن الإلغاء في أي وقت"
+        },
+        "pay_with_crypto_no_trial": {
+          "en": "Pay with Crypto (No Trial)",
+          "ar": "الدفع بالعملات الرقمية (بدون تجربة)"
+        },
+        "processing": {
+          "en": "Processing...",
+          "ar": "جاري المعالجة..."
+        }
+      },
+      "plan_features": {
+        "credits_per_month": {
+          "en": "Credits/Month",
+          "ar": "رصيد/شهر"
+        },
+        "full_api_access": {
+          "en": "Full API Access",
+          "ar": "وصول كامل إلى API"
+        },
+        "payment_links_qr": {
+          "en": "Payment Links & QR Codes",
+          "ar": "روابط الدفع ورموز QR"
+        },
+        "advanced_dashboard": {
+          "en": "Advanced Dashboard & Analytics",
+          "ar": "لوحة تحكم وتحليلات متقدمة"
+        },
+        "email_support": {
+          "en": "Email Support",
+          "ar": "دعم البريد الإلكتروني"
+        },
+        "credits_reset_monthly": {
+          "en": "Credits Reset Monthly",
+          "ar": "يتم إعادة تعيين الرصيد شهرياً"
+        },
+        "integration_support": {
+          "en": "Integration Support",
+          "ar": "دعم التكامل"
+        },
+        "webhooks": {
+          "en": "Full API Access & Webhooks",
+          "ar": "وصول كامل إلى API و Webhooks"
+        },
+        "custom_payment_pages": {
+          "en": "Custom Payment Pages",
+          "ar": "صفحات دفع مخصصة"
+        },
+        "priority_support": {
+          "en": "Priority Support",
+          "ar": "دعم ذو أولوية"
+        },
+        "bulk_reports": {
+          "en": "Bulk Transaction Reports",
+          "ar": "تقارير المعاملات الجماعية"
+        },
+        "white_label": {
+          "en": "White-label Payment Pages",
+          "ar": "صفحات دفع بعلامة تجارية خاصة"
+        },
+        "custom_integration": {
+          "en": "Custom Integration Support",
+          "ar": "دعم تكامل مخصص"
+        },
+        "dedicated_manager": {
+          "en": "Dedicated Account Manager",
+          "ar": "مدير حساب مخصص"
+        },
+        "fraud_protection": {
+          "en": "Advanced Fraud Protection",
+          "ar": "حماية متقدمة من الاحتيال"
+        },
+        "custom_reporting": {
+          "en": "Custom Reporting & Analytics",
+          "ar": "تقارير وتحليلات مخصصة"
+        }
+      },
+      "pay_as_you_go": {
+        "title": {
+          "en": "Pay-As-You-Go",
+          "ar": "الدفع حسب الاستخدام"
+        },
+        "subtitle": {
+          "en": "Purchase credits only when you need them - no monthly commitment. Perfect for small businesses with occasional payment needs.",
+          "ar": "اشترِ الرصيد فقط عندما تحتاج إليه - بدون التزام شهري. مثالي للشركات الصغيرة ذات احتياجات الدفع العرضية."
+        },
+        "features": {
+          "buy_anytime": {
+            "en": "Buy Credits Anytime",
+            "ar": "شراء الرصيد في أي وقت"
+          },
+          "payment_links": {
+            "en": "Payment Links & QR Codes",
+            "ar": "روابط الدفع ورموز QR"
+          },
+          "basic_dashboard": {
+            "en": "Basic Dashboard Analytics",
+            "ar": "تحليلات لوحة التحكم الأساسية"
+          },
+          "email_support": {
+            "en": "Email Support",
+            "ar": "دعم البريد الإلكتروني"
+          },
+          "never_expire": {
+            "en": "Credits Never Expire",
+            "ar": "الرصيد لا ينتهي أبداً"
+          },
+          "dashboard_only": {
+            "en": "Dashboard Use Only",
+            "ar": "استخدام لوحة التحكم فقط"
+          }
+        },
+        "most_popular": {
+          "en": "Most Popular",
+          "ar": "الأكثر شعبية"
+        },
+        "number_of_credits": {
+          "en": "Number of Credits",
+          "ar": "عدد الرصيد"
+        },
+        "min_max": {
+          "en": "Min: {min}, Max: {max}",
+          "ar": "الحد الأدنى: {min}، الحد الأقصى: {max}"
+        },
+        "for_credits": {
+          "en": "for {count} credits",
+          "ar": "مقابل {count} رصيد"
+        },
+        "per_credit": {
+          "en": "/credit",
+          "ar": "/رصيد"
+        },
+        "one_time_purchase": {
+          "en": "One-time purchase",
+          "ar": "شراء لمرة واحدة"
+        },
+        "full_api_access": {
+          "en": "✓ Full API Access",
+          "ar": "✓ وصول كامل إلى API"
+        },
+        "no_api_access": {
+          "en": "⚠ No API Access",
+          "ar": "⚠ بدون وصول إلى API"
+        },
+        "pay_with_card": {
+          "en": "Pay with Card",
+          "ar": "الدفع بالبطاقة"
+        },
+        "pay_with_crypto": {
+          "en": "Pay with Crypto",
+          "ar": "الدفع بالعملات الرقمية"
+        }
+      },
+      "payment_methods": {
+        "title": {
+          "en": "Payment Methods",
+          "ar": "طرق الدفع"
+        },
+        "card_description": {
+          "en": "💳 Card Payment: Processed securely through Stripe. Instant credit addition.",
+          "ar": "💳 الدفع بالبطاقة: يتم معالجته بشكل آمن عبر Stripe. إضافة فورية للرصيد."
+        },
+        "crypto_description": {
+          "en": "🔗 Crypto Payment: Pay with SOL, USDC, USDT, ETH, or BTC via AURAS Pay. Credits added after blockchain confirmation.",
+          "ar": "🔗 الدفع بالعملات الرقمية: ادفع باستخدام SOL أو USDC أو USDT أو ETH أو BTC عبر AURAS Pay. يتم إضافة الرصيد بعد تأكيد البلوكشين."
+        }
+      },
+      "crypto_modal": {
+        "complete_payment": {
+          "en": "Complete Crypto Payment",
+          "ar": "إكمال الدفع بالعملات الرقمية"
+        },
+        "amount": {
+          "en": "Amount:",
+          "ar": "المبلغ:"
+        },
+        "network": {
+          "en": "Network:",
+          "ar": "الشبكة:"
+        },
+        "expires_in": {
+          "en": "Expires in:",
+          "ar": "ينتهي في:"
+        },
+        "open_wallet": {
+          "en": "Open Wallet App",
+          "ar": "فتح تطبيق المحفظة"
+        },
+        "generating_payment": {
+          "en": "Generating payment...",
+          "ar": "جاري إنشاء الدفع..."
+        },
+        "powered_by": {
+          "en": "Powered By Auras Pay",
+          "ar": "مدعوم من Auras Pay"
+        },
+        "payment_successful": {
+          "en": "Payment Successful!",
+          "ar": "تم الدفع بنجاح!"
+        },
+        "credits_added": {
+          "en": "{count} credits have been added to your account.",
+          "ar": "تم إضافة {count} رصيد إلى حسابك."
+        },
+        "payment_failed": {
+          "en": "Payment Failed",
+          "ar": "فشل الدفع"
+        },
+        "payment_failed_message": {
+          "en": "The payment could not be processed. Please try again.",
+          "ar": "تعذر معالجة الدفع. يرجى المحاولة مرة أخرى."
+        },
+        "payment_expired": {
+          "en": "Payment Expired",
+          "ar": "انتهت صلاحية الدفع"
+        },
+        "payment_expired_message": {
+          "en": "This payment link has expired. Please create a new payment.",
+          "ar": "انتهت صلاحية رابط الدفع هذا. يرجى إنشاء دفعة جديدة."
+        },
+        "close": {
+          "en": "Close",
+          "ar": "إغلاق"
+        }
+      },
+      "alerts": {
+        "cancel_confirmation": {
+          "en": "Are you sure you want to cancel your subscription? You will keep access until the end of your current billing period.",
+          "ar": "هل أنت متأكد من أنك تريد إلغاء اشتراكك؟ ستحتفظ بالوصول حتى نهاية فترة الفوترة الحالية."
+        },
+        "credits_range_error": {
+          "en": "Credits must be between {min} and {max}",
+          "ar": "يجب أن يكون الرصيد بين {min} و {max}"
+        }
+      }
+    }
+  },
+  "thank_you_page": {
+    "processing": {
+      "en": "Processing your payment...",
+      "ar": "جاري معالجة دفعتك..."
+    },
+    "cancelled": {
+      "title": {
+        "en": "Payment Cancelled",
+        "ar": "تم إلغاء الدفع"
+      },
+      "message": {
+        "en": "Your payment was cancelled. No charges were made to your account.",
+        "ar": "تم إلغاء دفعتك. لم يتم إجراء أي رسوم على حسابك."
+      },
+      "actions": {
+        "try_again": {
+          "en": "Try Again",
+          "ar": "حاول مرة أخرى"
+        },
+        "go_to_dashboard": {
+          "en": "Go to Dashboard",
+          "ar": "الانتقال إلى لوحة التحكم"
+        }
+      }
+    },
+    "success": {
+      "title_trial": {
+        "en": "🎉 Welcome to Your Free Trial!",
+        "ar": "🎉 مرحباً بك في تجربتك المجانية!"
+      },
+      "title_payment": {
+        "en": "✨ Payment Successful!",
+        "ar": "✨ تم الدفع بنجاح!"
+      },
+      "description_trial": {
+        "en": "Your 7-day free trial has started! Enjoy full access to all features.",
+        "ar": "بدأت تجربتك المجانية لمدة 7 أيام! استمتع بالوصول الكامل إلى جميع الميزات."
+      },
+      "description_payment": {
+        "en": "Your payment has been processed and credits have been added to your account.",
+        "ar": "تمت معالجة دفعتك وتمت إضافة الأرصدة إلى حسابك."
+      },
+      "account_info": {
+        "title": {
+          "en": "Your Account",
+          "ar": "حسابك"
+        },
+        "credits_available": {
+          "en": "Credits Available",
+          "ar": "الأرصدة المتاحة"
+        },
+        "subscription_plan": {
+          "en": "Subscription Plan",
+          "ar": "خطة الاشتراك"
+        },
+        "ready_message": {
+          "en": "Ready to create payment links and accept crypto payments",
+          "ar": "جاهز لإنشاء روابط الدفع وقبول مدفوعات العملات الرقمية"
+        }
+      },
+      "transaction_id": {
+        "en": "Transaction ID",
+        "ar": "معرف المعاملة"
+      },
+      "actions": {
+        "create_first_payment": {
+          "en": "Create Your First Payment",
+          "ar": "أنشئ أول دفعة لك"
+        },
+        "go_to_dashboard": {
+          "en": "Go to Dashboard",
+          "ar": "الانتقال إلى لوحة التحكم"
+        }
+      },
+      "additional_info": {
+        "trial_message": {
+          "en": "🎁 Your trial includes full API access and all features!",
+          "ar": "🎁 تتضمن تجربتك وصولاً كاملاً لـ API وجميع الميزات!"
+        },
+        "payment_message": {
+          "en": "🎁 Thank you for choosing AURAS Pay!",
+          "ar": "🎁 شكراً لاختيارك AURAS Pay!"
+        },
+        "need_help": {
+          "en": "Need help?",
+          "ar": "تحتاج مساعدة؟"
+        },
+        "view_api_docs": {
+          "en": "View API documentation",
+          "ar": "عرض وثائق API"
+        },
+        "contact_support": {
+          "en": "contact support",
+          "ar": "اتصل بالدعم"
+        }
+      }
+    }
+  },
+  "verify_email_page": {
+    "verifying": {
+      "title": {
+        "en": "Verifying Your Email",
+        "ar": "التحقق من بريدك الإلكتروني"
+      },
+      "message": {
+        "en": "Please wait while we verify your email address...",
+        "ar": "يرجى الانتظار بينما نتحقق من عنوان بريدك الإلكتروني..."
+      }
+    },
+    "success": {
+      "title": {
+        "en": "Email Verified!",
+        "ar": "تم التحقق من البريد الإلكتروني!"
+      },
+      "message": {
+        "en": "Your email has been successfully verified.",
+        "ar": "تم التحقق من بريدك الإلكتروني بنجاح."
+      },
+      "description": {
+        "en": "You can now sign in to your AURAS Pay account and start accepting crypto payments.",
+        "ar": "يمكنك الآن تسجيل الدخول إلى حساب AURAS Pay الخاص بك وبدء قبول مدفوعات العملات الرقمية."
+      },
+      "redirecting": {
+        "en": "Redirecting to login page in 3 seconds...",
+        "ar": "إعادة التوجيه إلى صفحة تسجيل الدخول في 3 ثوانٍ..."
+      },
+      "action": {
+        "en": "Go to Login Now",
+        "ar": "الانتقال إلى تسجيل الدخول الآن"
+      }
+    },
+    "error": {
+      "title": {
+        "en": "Verification Failed",
+        "ar": "فشل التحقق"
+      },
+      "message": {
+        "en": "We couldn't verify your email address.",
+        "ar": "لم نتمكن من التحقق من عنوان بريدك الإلكتروني."
+      },
+      "description": {
+        "en": "The verification link may have expired or is invalid.",
+        "ar": "قد يكون رابط التحقق قد انتهت صلاحيته أو غير صالح."
+      },
+      "action": {
+        "en": "Go to Login",
+        "ar": "الانتقال إلى تسجيل الدخول"
+      },
+      "help_text": {
+        "en": "Need a new verification link? Sign in and we'll send you a new one.",
+        "ar": "تحتاج إلى رابط تحقق جديد؟ قم بتسجيل الدخول وسنرسل لك رابطاً جديداً."
+      }
+    },
+    "support": {
+      "en": "Need help? Contact us at support@auraspay.com",
+      "ar": "تحتاج مساعدة؟ اتصل بنا على support@auraspay.com"
+    }
+  },
+  "forgot_password_page": {
+    "title": {
+      "en": "Forgot Password",
+      "ar": "نسيت كلمة المرور"
+    },
+    "subtitle": {
+      "en": "Reset your AURAS Pay password",
+      "ar": "إعادة تعيين كلمة مرور AURAS Pay"
+    },
+    "description": {
+      "en": "Enter your email and we'll send you a reset link",
+      "ar": "أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة التعيين"
+    },
+    "form": {
+      "email_label": {
+        "en": "Email address",
+        "ar": "عنوان البريد الإلكتروني"
+      },
+      "email_placeholder": {
+        "en": "Enter your email",
+        "ar": "أدخل بريدك الإلكتروني"
+      },
+      "submit": {
+        "en": "Send Reset Link",
+        "ar": "إرسال رابط إعادة التعيين"
+      },
+      "sending": {
+        "en": "Sending...",
+        "ar": "جاري الإرسال..."
+      }
+    },
+    "success": {
+      "title": {
+        "en": "Check Your Email",
+        "ar": "تحقق من بريدك الإلكتروني"
+      },
+      "message": {
+        "en": "We've sent a password reset link to:",
+        "ar": "لقد أرسلنا رابط إعادة تعيين كلمة المرور إلى:"
+      },
+      "description": {
+        "en": "Click the link in your email to reset your password. The link will expire in 1 hour.",
+        "ar": "انقر على الرابط في بريدك الإلكتروني لإعادة تعيين كلمة المرور. سينتهي صلاحية الرابط خلال ساعة واحدة."
+      },
+      "important": {
+        "en": "Important:",
+        "ar": "مهم:"
+      },
+      "spam_notice": {
+        "en": "If you don't see the email, please check your spam or junk folder.",
+        "ar": "إذا لم تر البريد الإلكتروني، يرجى التحقق من مجلد البريد العشوائي أو غير المرغوب فيه."
+      },
+      "actions": {
+        "back_to_login": {
+          "en": "Back to Login",
+          "ar": "العودة إلى تسجيل الدخول"
+        },
+        "try_different_email": {
+          "en": "Try a different email",
+          "ar": "جرب بريداً إلكترونياً مختلفاً"
+        }
+      }
+    },
+    "footer": {
+      "remember_password": {
+        "en": "Remember your password?",
+        "ar": "تتذكر كلمة مرورك؟"
+      },
+      "sign_in": {
+        "en": "Sign in here",
+        "ar": "سجل الدخول هنا"
+      },
+      "no_account": {
+        "en": "Don't have an account?",
+        "ar": "ليس لديك حساب؟"
+      },
+      "create_account": {
+        "en": "Create one now",
+        "ar": "أنشئ واحداً الآن"
+      }
+    },
+    "support": {
+      "en": "Need help? Contact us at support@auraspay.com",
+      "ar": "تحتاج مساعدة؟ اتصل بنا على support@auraspay.com"
+    }
+  },
+  "reset_password_page": {
+    "title": {
+      "en": "Reset Password",
+      "ar": "إعادة تعيين كلمة المرور"
+    },
+    "subtitle": {
+      "en": "Create your new password",
+      "ar": "أنشئ كلمة مرورك الجديدة"
+    },
+    "description": {
+      "en": "Enter a new password for your AURAS Pay account",
+      "ar": "أدخل كلمة مرور جديدة لحساب AURAS Pay الخاص بك"
+    },
+    "invalid_link": {
+      "title": {
+        "en": "Invalid Reset Link",
+        "ar": "رابط إعادة التعيين غير صالح"
+      },
+      "message": {
+        "en": "This password reset link is invalid or has expired.",
+        "ar": "رابط إعادة تعيين كلمة المرور هذا غير صالح أو انتهت صلاحيته."
+      },
+      "action": {
+        "en": "Request New Reset Link",
+        "ar": "طلب رابط إعادة تعيين جديد"
+      }
+    },
+    "form": {
+      "new_password_label": {
+        "en": "New Password",
+        "ar": "كلمة المرور الجديدة"
+      },
+      "new_password_placeholder": {
+        "en": "Create a strong password",
+        "ar": "أنشئ كلمة مرور قوية"
+      },
+      "confirm_password_label": {
+        "en": "Confirm New Password",
+        "ar": "تأكيد كلمة المرور الجديدة"
+      },
+      "confirm_password_placeholder": {
+        "en": "Confirm your password",
+        "ar": "أكد كلمة المرور"
+      },
+      "password_requirements": {
+        "title": {
+          "en": "Password requirements:",
+          "ar": "متطلبات كلمة المرور:"
+        },
+        "items": [
+          {
+            "en": "• At least 8 characters long",
+            "ar": "• 8 أحرف على الأقل"
+          },
+          {
+            "en": "• Contains uppercase letter (A-Z)",
+            "ar": "• يحتوي على حرف كبير (A-Z)"
+          },
+          {
+            "en": "• Contains lowercase letter (a-z)",
+            "ar": "• يحتوي على حرف صغير (a-z)"
+          },
+          {
+            "en": "• Contains at least one number (0-9)",
+            "ar": "• يحتوي على رقم واحد على الأقل (0-9)"
+          }
+        ]
+      },
+      "submit": {
+        "en": "Reset Password",
+        "ar": "إعادة تعيين كلمة المرور"
+      },
+      "submitting": {
+        "en": "Resetting password...",
+        "ar": "جاري إعادة تعيين كلمة المرور..."
+      }
+    },
+    "success": {
+      "title": {
+        "en": "Password Reset Successful!",
+        "ar": "تمت إعادة تعيين كلمة المرور بنجاح!"
+      },
+      "message": {
+        "en": "Your password has been reset successfully.",
+        "ar": "تمت إعادة تعيين كلمة مرورك بنجاح."
+      },
+      "description": {
+        "en": "You can now sign in to your AURAS Pay account with your new password.",
+        "ar": "يمكنك الآن تسجيل الدخول إلى حساب AURAS Pay الخاص بك بكلمة المرور الجديدة."
+      },
+      "redirecting": {
+        "en": "Redirecting to login page in 3 seconds...",
+        "ar": "إعادة التوجيه إلى صفحة تسجيل الدخول في 3 ثوانٍ..."
+      },
+      "action": {
+        "en": "Go to Login Now",
+        "ar": "الانتقال إلى تسجيل الدخول الآن"
+      }
+    },
+    "footer": {
+      "remember_password": {
+        "en": "Remember your password?",
+        "ar": "تتذكر كلمة مرورك؟"
+      },
+      "sign_in": {
+        "en": "Sign in here",
+        "ar": "سجل الدخول هنا"
+      }
+    },
+    "support": {
+      "en": "Need help? Contact us at support@auraspay.com",
+      "ar": "تحتاج مساعدة؟ اتصل بنا على support@auraspay.com"
+    }
+  },
+  "common_elements": {
+    "status_labels": {
+      "pending": {
+        "en": "PENDING",
+        "ar": "قيد الانتظار"
+      },
+      "completed": {
+        "en": "COMPLETED",
+        "ar": "مكتمل"
+      },
+      "expired": {
+        "en": "EXPIRED",
+        "ar": "منتهي الصلاحية"
+      },
+      "failed": {
+        "en": "FAILED",
+        "ar": "فشل"
+      },
+      "open": {
+        "en": "OPEN",
+        "ar": "مفتوح"
+      },
+      "in_progress": {
+        "en": "IN_PROGRESS",
+        "ar": "قيد التنفيذ"
+      },
+      "resolved": {
+        "en": "RESOLVED",
+        "ar": "تم الحل"
+      },
+      "closed": {
+        "en": "CLOSED",
+        "ar": "مغلق"
+      }
+    },
+    "priority_labels": {
+      "low": {
+        "en": "LOW",
+        "ar": "منخفض"
+      },
+      "medium": {
+        "en": "MEDIUM",
+        "ar": "متوسط"
+      },
+      "high": {
+        "en": "HIGH",
+        "ar": "عالي"
+      },
+      "urgent": {
+        "en": "URGENT",
+        "ar": "عاجل"
+      }
+    },
+    "currencies": [
+      {
+        "en": "SOL",
+        "ar": "SOL"
+      },
+      {
+        "en": "USDC",
+        "ar": "USDC"
+      },
+      {
+        "en": "USDT",
+        "ar": "USDT"
+      },
+      {
+        "en": "BTC",
+        "ar": "BTC"
+      },
+      {
+        "en": "ETH",
+        "ar": "ETH"
+      }
+    ],
+    "networks": [
+      {
+        "en": "Solana",
+        "ar": "سولانا"
+      },
+      {
+        "en": "Bitcoin",
+        "ar": "بيتكوين"
+      },
+      {
+        "en": "Ethereum",
+        "ar": "إيثريوم"
+      }
+    ],
+    "buttons": {
+      "copy": {
+        "en": "Copy",
+        "ar": "نسخ"
+      },
+      "copied": {
+        "en": "Copied!",
+        "ar": "تم النسخ!"
+      },
+      "save": {
+        "en": "Save",
+        "ar": "حفظ"
+      },
+      "cancel": {
+        "en": "Cancel",
+        "ar": "إلغاء"
+      },
+      "submit": {
+        "en": "Submit",
+        "ar": "إرسال"
+      },
+      "close": {
+        "en": "Close",
+        "ar": "إغلاق"
+      },
+      "delete": {
+        "en": "Delete",
+        "ar": "حذف"
+      },
+      "edit": {
+        "en": "Edit",
+        "ar": "تعديل"
+      },
+      "view": {
+        "en": "View",
+        "ar": "عرض"
+      },
+      "download": {
+        "en": "Download",
+        "ar": "تحميل"
+      },
+      "upload": {
+        "en": "Upload",
+        "ar": "رفع"
+      },
+      "refresh": {
+        "en": "Refresh",
+        "ar": "تحديث"
+      },
+      "back": {
+        "en": "Back",
+        "ar": "رجوع"
+      },
+      "next": {
+        "en": "Next",
+        "ar": "التالي"
+      },
+      "previous": {
+        "en": "Previous",
+        "ar": "السابق"
+      },
+      "loading": {
+        "en": "Loading...",
+        "ar": "جاري التحميل..."
+      },
+      "processing": {
+        "en": "Processing...",
+        "ar": "جاري المعالجة..."
+      }
+    },
+    "messages": {
+      "success": {
+        "en": "Success!",
+        "ar": "نجح!"
+      },
+      "error": {
+        "en": "Error",
+        "ar": "خطأ"
+      },
+      "warning": {
+        "en": "Warning",
+        "ar": "تحذير"
+      },
+      "info": {
+        "en": "Info",
+        "ar": "معلومات"
+      },
+      "loading": {
+        "en": "Loading...",
+        "ar": "جاري التحميل..."
+      },
+      "no_data": {
+        "en": "No data available",
+        "ar": "لا توجد بيانات متاحة"
+      },
+      "try_again": {
+        "en": "Please try again",
+        "ar": "يرجى المحاولة مرة أخرى"
+      }
+    }
+  }
+}

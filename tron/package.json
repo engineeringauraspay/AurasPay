@@ -1,0 +1,25 @@
+{
+  "name": "auraspay-splitter-tron",
+  "version": "1.0.0",
+  "description": "AurasPay on-chain TRX/TRC-20 split payment contract for Tron",
+  "private": true,
+  "scripts": {
+    "compile": "tronbox compile",
+    "test": "tronbox test",
+    "migrate:nile": "tronbox migrate --network nile",
+    "migrate:shasta": "tronbox migrate --network shasta",
+    "migrate:mainnet": "tronbox migrate --network mainnet --reset",
+    "deploy:nile": "node scripts/deploy.js nile",
+    "deploy:shasta": "node scripts/deploy.js shasta",
+    "deploy:mainnet": "node scripts/deploy.js mainnet"
+  },
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "tronbox": "^4.0.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "tronweb": "^6.0.0"
+  }
+}

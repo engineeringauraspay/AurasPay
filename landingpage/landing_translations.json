@@ -1,0 +1,1785 @@
+{
+  "_note": "Landing page translations for AURAS Pay marketing website",
+  "landing_page": {
+    "meta": {
+      "title": {
+        "en": "Auras Pay - Accept crypto payments",
+        "ar": "Auras Pay - قبول مدفوعات العملات الرقمية"
+      },
+      "description": {
+        "en": "Accept Solana payments for your business. Lightning-fast, non-custodial crypto payment gateway built for merchants. Start your free trial today.",
+        "ar": "اقبل مدفوعات Solana لعملك. بوابة دفع عملات رقمية سريعة وغير احتجازية مصممة للتجار. ابدأ تجربتك المجانية اليوم."
+      },
+      "keywords": {
+        "en": "crypto payments, solana payments, accept cryptocurrency, crypto payment gateway, blockchain payments, non-custodial payments, merchant crypto payments, payment processor, bitcoin payments, USDC payments, crypto checkout, payment API, web3 payments, cryptocurrency merchant services, crypto payment integration, decentralized payments, SOL payments, stablecoin payments, crypto commerce, digital currency payments",
+        "ar": "مدفوعات العملات الرقمية، مدفوعات سولانا، قبول العملات الرقمية، بوابة دفع العملات الرقمية، مدفوعات البلوكشين، مدفوعات غير احتجازية، مدفوعات التجار بالعملات الرقمية، معالج الدفع، مدفوعات البيتكوين، مدفوعات USDC، دفع العملات الرقمية، واجهة برمجة تطبيقات الدفع، مدفوعات web3، خدمات التجار بالعملات الرقمية، تكامل دفع العملات الرقمية، مدفوعات لامركزية، مدفوعات SOL، مدفوعات العملات المستقرة، تجارة العملات الرقمية، مدفوعات العملات الرقمية"
+      }
+    },
+    "hero": {
+      "notification": {
+        "tag": {
+          "en": "Revolutionary",
+          "ar": "ثوري"
+        },
+        "text": {
+          "en": "🔷 AURAS Pay: The First True Non-Custodial Payment Gateway on Solana!",
+          "ar": "🔷 AURAS Pay: أول بوابة دفع غير احتجازية حقيقية على Solana!"
+        },
+        "button": {
+          "en": "Join the Revolution",
+          "ar": "انضم إلى الثورة"
+        }
+      },
+      "title": {
+        "en": "Accept Crypto Payments for Your Business",
+        "ar": "اقبل مدفوعات العملات الرقمية لعملك"
+      },
+      "description": {
+        "en": "Start receiving BTC, ETH, SOL and USDC directly to your wallet with a simple on-chain checkout. No intermediaries, no delays, and no technical setup. Auras Pay is the easiest way for businesses to accept crypto payments in minutes.",
+        "ar": "ابدأ في استقبال BTC و ETH و SOL و USDC مباشرة إلى محفظتك مع دفع بسيط على السلسلة. لا وسطاء، لا تأخير، ولا إعداد تقني. Auras Pay هي أسهل طريقة للشركات لقبول مدفوعات العملات الرقمية في دقائق."
+      },
+      "buttons": {
+        "primary": {
+          "en": "Start Accepting Crypto",
+          "ar": "ابدأ قبول العملات الرقمية"
+        },
+        "secondary": {
+          "en": "See How It Works",
+          "ar": "شاهد كيف يعمل"
+        }
+      }
+    },
+    "supported_networks": {
+      "title": {
+        "en": "Supported Networks",
+        "ar": "الشبكات المدعومة"
+      },
+      "networks": [
+        {
+          "en": "Bitcoin",
+          "ar": "بيتكوين"
+        },
+        {
+          "en": "Ethereum",
+          "ar": "إيثريوم"
+        },
+        {
+          "en": "Solana",
+          "ar": "سولانا"
+        }
+      ]
+    },
+    "how_it_works": {
+      "title": {
+        "en": "How Does It Work?",
+        "ar": "كيف يعمل؟"
+      }
+    },
+    "feature_grid": {
+      "title": {
+        "en": "Why Merchants Choose AURAS Pay",
+        "ar": "لماذا يختار التجار AURAS Pay"
+      },
+      "description": {
+        "en": "The only payment gateway where YOU stay in control. Built on Solana for maximum speed, minimum cost, and zero compromises.",
+        "ar": "بوابة الدفع الوحيدة التي تبقى فيها أنت المتحكم. مبنية على Solana لأقصى سرعة وأقل تكلفة وبدون تنازلات."
+      },
+      "features": [
+        {
+          "icon": {
+            "en": "🔷",
+            "ar": "🔷"
+          },
+          "title": {
+            "en": "True Non-Custodial",
+            "ar": "غير احتجازي حقيقي"
+          },
+          "description": {
+            "en": "Your customers pay directly to YOUR wallet. We never touch your funds. You own your money, always.",
+            "ar": "يدفع عملاؤك مباشرة إلى محفظتك. نحن لا نلمس أموالك أبداً. أنت تمتلك أموالك، دائماً."
+          }
+        },
+        {
+          "icon": {
+            "en": "⚡",
+            "ar": "⚡"
+          },
+          "title": {
+            "en": "Lightning-Fast",
+            "ar": "سريع كالبرق"
+          },
+          "description": {
+            "en": "Solana's sub-second confirmation times mean instant payment settlement. No more waiting days for your money.",
+            "ar": "أوقات تأكيد Solana دون الثانية تعني تسوية فورية للدفع. لا مزيد من الانتظار لأيام للحصول على أموالك."
+          }
+        },
+        {
+          "icon": {
+            "en": "🔗",
+            "ar": "🔗"
+          },
+          "title": {
+            "en": "Payment Links & QR Codes",
+            "ar": "روابط الدفع ورموز QR"
+          },
+          "description": {
+            "en": "Generate payment links and QR codes in seconds. Perfect for online stores, invoices, or in-person sales.",
+            "ar": "إنشاء روابط الدفع ورموز QR في ثوانٍ. مثالي للمتاجر عبر الإنترنت أو الفواتير أو المبيعات الشخصية."
+          }
+        },
+        {
+          "icon": {
+            "en": "📊",
+            "ar": "📊"
+          },
+          "title": {
+            "en": "Advanced Merchant Dashboard",
+            "ar": "لوحة تحكم التاجر المتقدمة"
+          },
+          "description": {
+            "en": "Track every transaction, manage payment links, view analytics, and control your entire payment operation.",
+            "ar": "تتبع كل معاملة، وإدارة روابط الدفع، وعرض التحليلات، والتحكم في عملية الدفع بأكملها."
+          }
+        },
+        {
+          "icon": {
+            "en": "🔌",
+            "ar": "🔌"
+          },
+          "title": {
+            "en": "Powerful API Integration",
+            "ar": "تكامل API قوي"
+          },
+          "description": {
+            "en": "Seamlessly integrate with your existing systems. RESTful API for e-commerce, invoicing, and custom applications.",
+            "ar": "تكامل سلس مع أنظمتك الحالية. واجهة برمجة تطبيقات RESTful للتجارة الإلكترونية والفواتير والتطبيقات المخصصة."
+          }
+        },
+        {
+          "icon": {
+            "en": "💰",
+            "ar": "💰"
+          },
+          "title": {
+            "en": "Prepaid Transaction Model",
+            "ar": "نموذج المعاملات المدفوعة مسبقاً"
+          },
+          "description": {
+            "en": "Simple, transparent pricing. Buy transaction credits upfront and use them as you grow. No hidden fees, ever.",
+            "ar": "تسعير بسيط وشفاف. اشترِ أرصدة المعاملات مقدماً واستخدمها مع نموك. لا رسوم مخفية، أبداً."
+          }
+        },
+        {
+          "icon": {
+            "en": "🛡️",
+            "ar": "🛡️"
+          },
+          "title": {
+            "en": "Zero Chargeback Risk",
+            "ar": "لا مخاطر استرداد المدفوعات"
+          },
+          "description": {
+            "en": "Crypto payments are final. No more losing money to fraudulent chargebacks or payment disputes.",
+            "ar": "مدفوعات العملات الرقمية نهائية. لا مزيد من خسارة الأموال بسبب استرداد المدفوعات الاحتيالية أو نزاعات الدفع."
+          }
+        },
+        {
+          "icon": {
+            "en": "🌍",
+            "ar": "🌍"
+          },
+          "title": {
+            "en": "Global Reach",
+            "ar": "وصول عالمي"
+          },
+          "description": {
+            "en": "Accept payments from anywhere in the world. No geographic restrictions or complex international setups.",
+            "ar": "اقبل المدفوعات من أي مكان في العالم. لا قيود جغرافية أو إعدادات دولية معقدة."
+          }
+        }
+      ]
+    },
+    "first_feature": {
+      "kicker": {
+        "en": "True Non-Custodial",
+        "ar": "غير احتجازي حقيقي"
+      },
+      "title": {
+        "en": "Your Customers Pay You Directly",
+        "ar": "عملاؤك يدفعون لك مباشرة"
+      },
+      "description": {
+        "en": "AURAS Pay revolutionizes merchant payments by removing ALL middlemen. Your customers send crypto directly to YOUR wallet - we never touch your funds. Zero custody risk, zero frozen accounts, zero payment processor interference. You own your money, always.",
+        "ar": "تُحدث AURAS Pay ثورة في مدفوعات التجار من خلال إزالة جميع الوسطاء. يرسل عملاؤك العملات الرقمية مباشرة إلى محفظتك - نحن لا نلمس أموالك أبداً. لا مخاطر احتجاز، لا حسابات مجمدة، لا تدخل من معالج الدفع. أنت تمتلك أموالك، دائماً."
+      },
+      "button": {
+        "en": "See How It Works",
+        "ar": "شاهد كيف يعمل"
+      },
+      "features": [
+        {
+          "title": {
+            "en": "Direct Wallet Payments",
+            "ar": "مدفوعات المحفظة المباشرة"
+          },
+          "description": {
+            "en": "Payments flow directly from customer to your wallet. No intermediary accounts or custody risks.",
+            "ar": "تتدفق المدفوعات مباشرة من العميل إلى محفظتك. لا حسابات وسيطة أو مخاطر احتجاز."
+          }
+        },
+        {
+          "title": {
+            "en": "Zero Payment Holds",
+            "ar": "لا تجميد للمدفوعات"
+          },
+          "description": {
+            "en": "Your money arrives instantly. No waiting periods, no account reviews, no frozen funds.",
+            "ar": "تصل أموالك على الفور. لا فترات انتظار، لا مراجعات للحساب، لا أموال مجمدة."
+          }
+        },
+        {
+          "title": {
+            "en": "Complete Ownership",
+            "ar": "ملكية كاملة"
+          },
+          "description": {
+            "en": "You control your wallet, your keys, your funds. True financial sovereignty for merchants.",
+            "ar": "أنت تتحكم في محفظتك ومفاتيحك وأموالك. سيادة مالية حقيقية للتجار."
+          }
+        },
+        {
+          "title": {
+            "en": "Instant Settlement",
+            "ar": "تسوية فورية"
+          },
+          "description": {
+            "en": "Solana's sub-second confirmations mean immediate payment finality. No settlement delays.",
+            "ar": "تأكيدات Solana دون الثانية تعني نهائية فورية للدفع. لا تأخير في التسوية."
+          }
+        }
+      ]
+    },
+    "second_feature": {
+      "kicker": {
+        "en": "Powerful Integration",
+        "ar": "تكامل قوي"
+      },
+      "title": {
+        "en": "Built for Developers, Loved by Merchants",
+        "ar": "مصمم للمطورين، محبوب من التجار"
+      },
+      "description": {
+        "en": "Integrate AURAS Pay into any system with our comprehensive RESTful API. Create payment links, track transactions, manage invoices, and automate everything. From simple e-commerce stores to complex enterprise systems - we've got you covered.",
+        "ar": "دمج AURAS Pay في أي نظام مع واجهة برمجة التطبيقات RESTful الشاملة لدينا. إنشاء روابط الدفع، وتتبع المعاملات، وإدارة الفواتير، وأتمتة كل شيء. من المتاجر الإلكترونية البسيطة إلى أنظمة المؤسسات المعقدة - نحن نغطيك."
+      },
+      "button": {
+        "en": "View API Docs",
+        "ar": "عرض وثائق API"
+      },
+      "features": [
+        {
+          "title": {
+            "en": "RESTful API",
+            "ar": "واجهة برمجة تطبيقات RESTful"
+          },
+          "description": {
+            "en": "Clean, well-documented API for seamless integration with any platform or custom application.",
+            "ar": "واجهة برمجة تطبيقات نظيفة وموثقة جيداً للتكامل السلس مع أي منصة أو تطبيق مخصص."
+          }
+        },
+        {
+          "title": {
+            "en": "Real-time Webhooks",
+            "ar": "Webhooks في الوقت الفعلي"
+          },
+          "description": {
+            "en": "Get instant notifications for payments, confirmations, and transaction status changes.",
+            "ar": "احصل على إشعارات فورية للمدفوعات والتأكيدات وتغييرات حالة المعاملة."
+          }
+        },
+        {
+          "title": {
+            "en": "Payment Links & QR Codes",
+            "ar": "روابط الدفع ورموز QR"
+          },
+          "description": {
+            "en": "Generate payment links and QR codes programmatically or from your merchant dashboard.",
+            "ar": "إنشاء روابط الدفع ورموز QR برمجياً أو من لوحة تحكم التاجر الخاصة بك."
+          }
+        },
+        {
+          "title": {
+            "en": "Advanced Analytics",
+            "ar": "تحليلات متقدمة"
+          },
+          "description": {
+            "en": "Track revenue, monitor payment flows, and analyze customer behavior with detailed reporting.",
+            "ar": "تتبع الإيرادات، ومراقبة تدفقات الدفع، وتحليل سلوك العملاء مع تقارير مفصلة."
+          }
+        }
+      ]
+    },
+    "third_feature": {
+      "kicker": {
+        "en": "Developer-First API",
+        "ar": "واجهة برمجة تطبيقات تركز على المطورين"
+      },
+      "title": {
+        "en": "Integrate Crypto Payments in Minutes, Not Months",
+        "ar": "دمج مدفوعات العملات الرقمية في دقائق، وليس شهور"
+      },
+      "description": {
+        "en": "Our comprehensive API documentation and developer tools make integration effortless. From simple payment links to complex e-commerce workflows, everything you need is documented with real examples and ready-to-use code snippets.",
+        "ar": "وثائق واجهة برمجة التطبيقات الشاملة وأدوات المطورين لدينا تجعل التكامل سهلاً. من روابط الدفع البسيطة إلى سير عمل التجارة الإلكترونية المعقد، كل ما تحتاجه موثق مع أمثلة حقيقية ومقتطفات كود جاهزة للاستخدام."
+      },
+      "button_primary": {
+        "en": "View API Docs",
+        "ar": "عرض وثائق API"
+      },
+      "button_secondary": {
+        "en": "Try Dashboard",
+        "ar": "جرب لوحة التحكم"
+      },
+      "features": [
+        {
+          "title": {
+            "en": "Complete API Documentation",
+            "ar": "وثائق API كاملة"
+          },
+          "description": {
+            "en": "Step-by-step guides, code examples, and interactive documentation for seamless integration.",
+            "ar": "أدلة خطوة بخطوة، وأمثلة الكود، ووثائق تفاعلية للتكامل السلس."
+          }
+        },
+        {
+          "title": {
+            "en": "E-commerce Ready",
+            "ar": "جاهز للتجارة الإلكترونية"
+          },
+          "description": {
+            "en": "Pre-built integrations for WooCommerce, Shopify, and custom checkout flows with webhooks.",
+            "ar": "تكاملات جاهزة لـ WooCommerce و Shopify وتدفقات الدفع المخصصة مع webhooks."
+          }
+        },
+        {
+          "title": {
+            "en": "Real-time Webhooks",
+            "ar": "Webhooks في الوقت الفعلي"
+          },
+          "description": {
+            "en": "Instant payment notifications to automate order fulfillment and customer communications.",
+            "ar": "إشعارات دفع فورية لأتمتة تنفيذ الطلبات واتصالات العملاء."
+          }
+        },
+        {
+          "title": {
+            "en": "Developer Dashboard",
+            "ar": "لوحة تحكم المطور"
+          },
+          "description": {
+            "en": "Test payments, monitor API usage, manage keys, and debug integrations with powerful tools.",
+            "ar": "اختبار المدفوعات، ومراقبة استخدام API، وإدارة المفاتيح، وتصحيح أخطاء التكاملات بأدوات قوية."
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "title": {
+        "en": "Simple, Transparent Pricing",
+        "ar": "تسعير بسيط وشفاف"
+      },
+      "description": {
+        "en": "Choose between pay-as-you-go credits or monthly subscription plans with API access. No hidden costs, no surprises.",
+        "ar": "اختر بين أرصدة الدفع حسب الاستخدام أو خطط الاشتراك الشهرية مع وصول API. لا تكاليف مخفية، لا مفاجآت."
+      },
+      "notice": {
+        "en": "🔷 Monthly plans include API access. Pay-as-you-go is for dashboard use only. All prices exclude Solana network fees (~$0.00025 per transaction).",
+        "ar": "🔷 Monthly plans include API access. Pay-as-you-go is for dashboard use only. All prices exclude Solana network fees (~$0.00025 per transaction)."
+      }
+    },
+    "faq": {
+      "kicker": {
+        "en": "Frequently Asked Questions",
+        "ar": "الأسئلة الشائعة"
+      },
+      "title": {
+        "en": "Everything You Need to Know About AURAS Pay",
+        "ar": "كل ما تحتاج لمعرفته حول AURAS Pay"
+      },
+      "description": {
+        "en": "Get answers to common questions about fees, security, and getting started with crypto payments.",
+        "ar": "احصل على إجابات للأسئلة الشائعة حول الرسوم والأمان والبدء في مدفوعات العملات الرقمية."
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "How does AURAS Pay work?",
+            "ar": "كيف يعمل AURAS Pay؟"
+          },
+          "answer": {
+            "en": "AURAS Pay is a non-custodial payment gateway. You create payment links, customers pay with Solana, and funds go directly to your wallet. We never hold your money, ensuring complete security and control.",
+            "ar": "AURAS Pay is a non-custodial payment gateway. You create payment links, customers pay with Solana, and funds go directly to your wallet. We never hold your money, ensuring complete security and control."
+          }
+        },
+        {
+          "question": {
+            "en": "What are the fees?",
+            "ar": "ما هي الرسوم؟"
+          },
+          "answer": {
+            "en": "No fees! You purchase credits: 100 credits for $10, 500 for $40, or 1000 for $70. Each credit creates one payment link. You only pay for what you use.",
+            "ar": "No fees! You purchase credits: 100 credits for $10, 500 for $40, or 1000 for $70. Each credit creates one payment link. You only pay for what you use."
+          }
+        },
+        {
+          "question": {
+            "en": "How fast are payments processed?",
+            "ar": "ما مدى سرعة معالجة المدفوعات؟"
+          },
+          "answer": {
+            "en": "Payments are processed instantly on the Solana blockchain, typically confirming in under 0.5 seconds. Much faster than traditional payment processors that take days to settle.",
+            "ar": "Payments are processed instantly on the Solana blockchain, typically confirming in under 0.5 seconds. Much faster than traditional payment processors that take days to settle."
+          }
+        },
+        {
+          "question": {
+            "en": "Do I need a wallet?",
+            "ar": "هل أحتاج إلى محفظة؟"
+          },
+          "answer": {
+            "en": "Yes, you'll need wallet addresses to receive payments. You can set this up during registration or later in your dashboard. We recommend using hardware wallets for maximum security.",
+            "ar": "Yes, you'll need wallet addresses to receive payments. You can set this up during registration or later in your dashboard. We recommend using hardware wallets for maximum security."
+          }
+        },
+        {
+          "question": {
+            "en": "Can I integrate AURAS Pay into my website?",
+            "ar": "هل يمكنني دمج AURAS Pay في موقعي الإلكتروني؟"
+          },
+          "answer": {
+            "en": "Absolutely! We provide a comprehensive API for seamless integration into e-commerce platforms, custom applications, and existing systems. Full documentation is available in your dashboard.",
+            "ar": "Absolutely! We provide a comprehensive API for seamless integration into e-commerce platforms, custom applications, and existing systems. Full documentation is available in your dashboard."
+          }
+        },
+        {
+          "question": {
+            "en": "What cryptocurrencies are supported?",
+            "ar": "ما هي العملات الرقمية المدعومة؟"
+          },
+          "answer": {
+            "en": "Currently, we support SOL, USDT, USDC, and all SPL tokens on the Solana blockchain. We're continuously expanding support as the ecosystem grows.",
+            "ar": "Currently, we support SOL, USDT, USDC, and all SPL tokens on the Solana blockchain. We're continuously expanding support as the ecosystem grows."
+          }
+        }
+      ]
+    },
+    "call_to_action": {
+      "title": {
+        "en": "Ready to Break Free from Payment Processors?",
+        "ar": "جاهز للتحرر من معالجات الدفع؟"
+      },
+      "description": {
+        "en": "Join the merchant revolution! Get paid directly with zero chargebacks, instant settlements, and the lowest fees in crypto. Your customers pay you directly - no middlemen taking your hard-earned profits. Built on Solana for lightning speed and rock-bottom costs.",
+        "ar": "انضم إلى ثورة التجار! احصل على أموالك مباشرة بدون استرداد مدفوعات، وتسويات فورية، وأقل الرسوم في عالم العملات الرقمية. عملاؤك يدفعون لك مباشرة - لا وسطاء يأخذون أرباحك التي اكتسبتها بجهد. مبني على Solana للسرعة الفائقة والتكاليف المنخفضة."
+      },
+      "buttons": {
+        "primary": {
+          "en": "Claim Your Spot",
+          "ar": "احجز مكانك"
+        },
+        "secondary": {
+          "en": "See Live Demo",
+          "ar": "شاهد العرض التوضيحي المباشر"
+        }
+      }
+    },
+    "navigation": {
+      "links": {
+        "api_docs": {
+          "en": "API Docs",
+          "ar": "وثائق API"
+        },
+        "plugins": {
+          "en": "Plugins",
+          "ar": "الإضافات"
+        },
+        "auras_pos": {
+          "en": "Auras Pos",
+          "ar": "نقاط البيع"
+        },
+        "pricing": {
+          "en": "Pricing",
+          "ar": "الأسعار"
+        },
+        "privacy_policy": {
+          "en": "Privacy Policy",
+          "ar": "سياسة الخصوصية"
+        },
+        "terms_of_use": {
+          "en": "Terms of Use",
+          "ar": "شروط الاستخدام"
+        },
+        "contact_us": {
+          "en": "Contact Us",
+          "ar": "اتصل بنا"
+        }
+      },
+      "buttons": {
+        "login": {
+          "en": "Merchant Login",
+          "ar": "تسجيل دخول التاجر"
+        },
+        "sign_up": {
+          "en": "Sign Up",
+          "ar": "سجل الآن"
+        }
+      }
+    },
+    "footer": {
+      "description": {
+        "en": "AURAS Pay is a blockchain payment gateway API that enables merchants to accept direct on-chain cryptocurrency payments securely and transparently — without intermediaries, custody, or payment processing. It provides simple integration through APIs, plugins, and merchant tools for seamless blockchain transactions.\n\nCompany Address:\nAURAS Technologies MENA FZCO\nUnit No: UT-12-CO-223\nDMCC Business Centre, Level 12, Uptown Tower\nDubai, United Arab Emirates\n\nEmail: support@auraspay.com\nWebsite: www.auraspay.com",
+        "ar": "AURAS Pay هي واجهة برمجة تطبيقات لبوابة الدفع بالبلوكشين تمكن التجار من قبول مدفوعات العملات الرقمية المباشرة على السلسلة بأمان وشفافية - بدون وسطاء أو حفظ أو معالجة دفع. توفر تكاملاً بسيطاً من خلال واجهات برمجة التطبيقات والإضافات وأدوات التجار للمعاملات السلسة على البلوكشين.\n\nعنوان الشركة:\nAURAS Technologies MENA FZCO\nUnit No: UT-12-CO-223\nDMCC Business Centre, Level 12, Uptown Tower\nدبي، الإمارات العربية المتحدة\n\nالبريد الإلكتروني: support@auraspay.com\nالموقع الإلكتروني: www.auraspay.com"
+      },
+      "disclaimer": {
+        "en": "Non-VASP Disclaimer: AURAS Pay is a non-custodial DLT platform licensed under DMCC. It does not provide any VARA-regulated services, including custody, exchange, payments, lending, or brokerage. All transactions occur directly between merchants and users.\n\nDisclaimer: Auras Pay provides blockchain-powered SaaS infrastructure for Web3 payments. We do not store, hold, trade, or manage digital assets on behalf of users. Licence Number DMCC-975093",
+        "ar": "إخلاء مسؤولية عدم تقديم خدمات VASP: AURAS Pay هي منصة DLT غير احتجازية مرخصة من DMCC. لا تقدم أي خدمات منظمة من VARA، بما في ذلك الحفظ أو التبادل أو المدفوعات أو الإقراض أو الوساطة. تتم جميع المعاملات مباشرة بين التجار والمستخدمين.\n\nإخلاء المسؤولية: يوفر Auras Pay بنية تحتية SaaS مدعومة بالبلوكشين لمدفوعات Web3. نحن لا نخزن أو نحتفظ أو نتداول أو ندير الأصول الرقمية نيابة عن المستخدمين. رقم الترخيص DMCC-975093"
+      },
+      "copyright": {
+        "en": "AURAS Technologies MENA FZCO. All rights reserved.",
+        "ar": "AURAS Technologies MENA FZCO. جميع الحقوق محفوظة."
+      },
+      "link_groups": [
+        {
+          "title": {
+            "en": "Pages",
+            "ar": "الصفحات"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Features",
+                "ar": "الميزات"
+              },
+              "href": "/#features"
+            },
+            {
+              "title": {
+                "en": "API Docs",
+                "ar": "وثائق API"
+              },
+              "href": "/api-docs"
+            },
+            {
+              "title": {
+                "en": "Pricing",
+                "ar": "الأسعار"
+              },
+              "href": "/pricing"
+            },
+            {
+              "title": {
+                "en": "Auras Pos",
+                "ar": "نقاط البيع"
+              },
+              "href": "/pos"
+            },
+            {
+              "title": {
+                "en": "Service Description",
+                "ar": "وصف الخدمة"
+              },
+              "href": "/service-description"
+            },
+            {
+              "title": {
+                "en": "FAQ",
+                "ar": "الأسئلة الشائعة"
+              },
+              "href": "/#faq"
+            },
+            {
+              "title": {
+                "en": "Wallet",
+                "ar": "المحفظة"
+              },
+              "href": "https://wallet.auraspay.com"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Legal",
+            "ar": "قانوني"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Terms of Use",
+                "ar": "شروط الاستخدام"
+              },
+              "href": "/terms-of-use"
+            },
+            {
+              "title": {
+                "en": "Privacy Policy",
+                "ar": "سياسة الخصوصية"
+              },
+              "href": "/privacy-policy"
+            },
+            {
+              "title": {
+                "en": "Risk Disclosure",
+                "ar": "الإفصاح عن المخاطر"
+              },
+              "href": "/risk-disclosure"
+            },
+            {
+              "title": {
+                "en": "API Terms",
+                "ar": "شروط API"
+              },
+              "href": "/api-terms"
+            },
+            {
+              "title": {
+                "en": "Refund Policy",
+                "ar": "سياسة الاسترداد"
+              },
+              "href": "/refund-policy"
+            }
+          ]
+        }
+      ]
+    },
+    "founders_note": {
+      "kicker": {
+        "en": "From Our Founders",
+        "ar": "من مؤسسينا"
+      },
+      "title": {
+        "en": "Building the Bridge Between Crypto and Everyday Life",
+        "ar": "بناء الجسر بين العملات الرقمية والحياة اليومية"
+      },
+      "paragraphs": [
+        {
+          "en": "When we started AURAS, we had a simple vision: make crypto as easy to use as sending a text message. We saw the incredible potential of Solana's technology but noticed that existing wallets were either too complex for newcomers or too limited for power users.",
+          "ar": "When we started AURAS, we had a simple vision: make crypto as easy to use as sending a text message. We saw the incredible potential of Solana's technology but noticed that existing wallets were either too complex for newcomers or too limited for power users."
+        },
+        {
+          "en": "That's why we built AURAS - a wallet that doesn't compromise. Whether you're buying coffee with a QR code, executing complex DeFi strategies, or simply storing your digital assets, AURAS provides the security, speed, and simplicity you deserve.",
+          "ar": "That's why we built AURAS - a wallet that doesn't compromise. Whether you're buying coffee with a QR code, executing complex DeFi strategies, or simply storing your digital assets, AURAS provides the security, speed, and simplicity you deserve."
+        },
+        {
+          "en": "We believe the future of finance is decentralized, instant, and accessible to everyone. AURAS is our contribution to making that future a reality.",
+          "ar": "We believe the future of finance is decentralized, instant, and accessible to everyone. AURAS is our contribution to making that future a reality."
+        }
+      ],
+      "author": {
+        "name": {
+          "en": "Alex Kumar & Sarah Lee",
+          "ar": "Alex Kumar & Sarah Lee"
+        },
+        "title": {
+          "en": "Co-Founders, AURAS",
+          "ar": "المؤسسون المشاركون، AURAS"
+        }
+      },
+      "button": {
+        "en": "Learn Our Story",
+        "ar": "تعرف على قصتنا"
+      }
+    }
+  },
+  "legal_pages": {
+    "privacy_policy": {
+      "title": {
+        "en": "Privacy Policy (GDPR & UAE-Compliant)",
+        "ar": "سياسة الخصوصية (متوافقة مع GDPR والإمارات)"
+      },
+      "effective_date": {
+        "en": "30/04/2025",
+        "ar": "30/04/2025"
+      },
+      "company": {
+        "en": "AURAS Technologies MENA FZCO",
+        "ar": "AURAS Technologies MENA FZCO"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "1. Who We Are",
+            "ar": "1. من نحن"
+          },
+          "content": {
+            "en": "Auras Pay is a blockchain-based, non-custodial crypto payment gateway operated by AURAS Technologies MENA FZCO, a company registered in Dubai, United Arab Emirates. We do not hold or transfer customer or merchant funds. Our service is a software-as-a-service (SaaS) solution for merchants accepting direct on-chain crypto payments.",
+            "ar": "Auras Pay هي بوابة دفع عملات رقمية غير احتجازية قائمة على البلوكشين تديرها AURAS Technologies MENA FZCO، وهي شركة مسجلة في دبي، الإمارات العربية المتحدة. نحن لا نحتفظ أو ننقل أموال العملاء أو التجار. خدمتنا هي حل برمجيات كخدمة (SaaS) للتجار الذين يقبلون مدفوعات العملات الرقمية المباشرة على السلسلة."
+          }
+        },
+        {
+          "title": {
+            "en": "2. Data We Collect",
+            "ar": "2. البيانات التي نجمعها"
+          },
+          "content": {
+            "en": "When registering for our service, we collect:",
+            "ar": "عند التسجيل في خدمتنا، نجمع:"
+          },
+          "items": [
+            {
+              "en": "Full name",
+              "ar": "الاسم الكامل"
+            },
+            {
+              "en": "Email address",
+              "ar": "عنوان البريد الإلكتروني"
+            },
+            {
+              "en": "Mobile number",
+              "ar": "رقم الهاتف المحمول"
+            },
+            {
+              "en": "Store name",
+              "ar": "اسم المتجر"
+            },
+            {
+              "en": "Wallet address (optional)",
+              "ar": "عنوان المحفظة (اختياري)"
+            }
+          ],
+          "note": {
+            "en": "Know Your Customer (KYC) checks are conducted through licensed third-party providers.",
+            "ar": "يتم إجراء فحوصات اعرف عميلك (KYC) من خلال مزودي خدمات خارجيين مرخصين."
+          }
+        },
+        {
+          "title": {
+            "en": "3. Legal Basis for Processing",
+            "ar": "3. الأساس القانوني للمعالجة"
+          },
+          "content": {
+            "en": "We process your data under:",
+            "ar": "نعالج بياناتك بموجب:"
+          },
+          "items": [
+            {
+              "en": "Contractual necessity (to create and manage your account)",
+              "ar": "الضرورة التعاقدية (لإنشاء وإدارة حسابك)"
+            },
+            {
+              "en": "Legal obligation (to comply with UAE and international regulations)",
+              "ar": "الالتزام القانوني (للامتثال للوائح الإمارات والدولية)"
+            },
+            {
+              "en": "Legitimate interests (to provide and improve our services)",
+              "ar": "المصالح المشروعة (لتقديم وتحسين خدماتنا)"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "4. How We Use Your Data",
+            "ar": "4. كيف نستخدم بياناتك"
+          },
+          "items": [
+            {
+              "en": "Create and maintain your merchant account",
+              "ar": "إنشاء وصيانة حساب التاجر الخاص بك"
+            },
+            {
+              "en": "Process payment gateway transactions",
+              "ar": "معالجة معاملات بوابة الدفع"
+            },
+            {
+              "en": "Comply with KYC/AML requirements",
+              "ar": "الامتثال لمتطلبات KYC/AML"
+            },
+            {
+              "en": "Send service-related notifications",
+              "ar": "إرسال إشعارات متعلقة بالخدمة"
+            },
+            {
+              "en": "Improve our platform and user experience",
+              "ar": "تحسين منصتنا وتجربة المستخدم"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "5. Data Sharing and Third Parties",
+            "ar": "5. مشاركة البيانات والأطراف الثالثة"
+          },
+          "items": [
+            {
+              "en": "Licensed KYC/AML verification providers",
+              "ar": "مزودو التحقق المرخصون من KYC/AML"
+            },
+            {
+              "en": "Cloud hosting services (data stored in secure, compliant data centers)",
+              "ar": "خدمات الاستضافة السحابية (البيانات المخزنة في مراكز بيانات آمنة ومتوافقة)"
+            },
+            {
+              "en": "Law enforcement or regulatory bodies when legally required",
+              "ar": "جهات إنفاذ القانون أو الهيئات التنظيمية عند الطلب قانونياً"
+            }
+          ],
+          "note": {
+            "en": "We do not sell or rent your personal data to third parties.",
+            "ar": "نحن لا نبيع أو نؤجر بياناتك الشخصية لأطراف ثالثة."
+          }
+        },
+        {
+          "title": {
+            "en": "6. Data Retention",
+            "ar": "6. الاحتفاظ بالبيانات"
+          },
+          "content": {
+            "en": "We retain your personal data for as long as your account is active or as needed to provide services. After account closure, we retain data for the minimum period required by UAE and international law (typically 5-7 years for financial records).",
+            "ar": "نحتفظ ببياناتك الشخصية طالما كان حسابك نشطاً أو حسب الحاجة لتقديم الخدمات. بعد إغلاق الحساب، نحتفظ بالبيانات للحد الأدنى من الفترة المطلوبة بموجب قانون الإمارات والقانون الدولي (عادة 5-7 سنوات للسجلات المالية)."
+          }
+        },
+        {
+          "title": {
+            "en": "7. Your Rights",
+            "ar": "7. حقوقك"
+          },
+          "content": {
+            "en": "Under GDPR and UAE law, you have the right to:",
+            "ar": "بموجب GDPR وقانون الإمارات، لديك الحق في:"
+          },
+          "items": [
+            {
+              "en": "Access: Request a copy of your personal data",
+              "ar": "الوصول: طلب نسخة من بياناتك الشخصية"
+            },
+            {
+              "en": "Rectification: Correct inaccurate or incomplete data",
+              "ar": "التصحيح: تصحيح البيانات غير الدقيقة أو غير الكاملة"
+            },
+            {
+              "en": "Erasure: Request deletion of your data (subject to legal obligations)",
+              "ar": "المحو: طلب حذف بياناتك (مع مراعاة الالتزامات القانونية)"
+            },
+            {
+              "en": "Portability: Receive your data in a structured format",
+              "ar": "قابلية النقل: تلقي بياناتك بتنسيق منظم"
+            },
+            {
+              "en": "Object: Object to processing based on legitimate interests",
+              "ar": "الاعتراض: الاعتراض على المعالجة بناءً على المصالح المشروعة"
+            },
+            {
+              "en": "Withdraw Consent: Where processing is based on consent",
+              "ar": "سحب الموافقة: حيث تستند المعالجة إلى الموافقة"
+            }
+          ],
+          "contact": {
+            "en": "To exercise your rights, contact us at: privacy@auraspay.com",
+            "ar": "لممارسة حقوقك، اتصل بنا على: privacy@auraspay.com"
+          }
+        },
+        {
+          "title": {
+            "en": "8. Security Measures",
+            "ar": "8. التدابير الأمنية"
+          },
+          "items": [
+            {
+              "en": "Encryption of data in transit and at rest",
+              "ar": "تشفير البيانات أثناء النقل وأثناء الراحة"
+            },
+            {
+              "en": "Regular security audits and penetration testing",
+              "ar": "عمليات تدقيق أمنية منتظمة واختبار الاختراق"
+            },
+            {
+              "en": "Access controls and authentication mechanisms",
+              "ar": "ضوابط الوصول وآليات المصادقة"
+            },
+            {
+              "en": "Secure blockchain infrastructure",
+              "ar": "بنية تحتية آمنة للبلوكشين"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "9. International Data Transfers",
+            "ar": "9. نقل البيانات الدولية"
+          },
+          "content": {
+            "en": "If data is transferred outside the UAE or EEA, we ensure adequate protection through:",
+            "ar": "إذا تم نقل البيانات خارج الإمارات أو المنطقة الاقتصادية الأوروبية، فإننا نضمن الحماية الكافية من خلال:"
+          },
+          "items": [
+            {
+              "en": "Standard Contractual Clauses (SCCs)",
+              "ar": "البنود التعاقدية القياسية (SCCs)"
+            },
+            {
+              "en": "Adequacy decisions",
+              "ar": "قرارات الكفاية"
+            },
+            {
+              "en": "Other legally approved transfer mechanisms",
+              "ar": "آليات النقل الأخرى المعتمدة قانونياً"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "10. Cookies and Tracking",
+            "ar": "10. ملفات تعريف الارتباط والتتبع"
+          },
+          "content": {
+            "en": "We use essential cookies to ensure platform functionality. Optional analytics cookies may be used with your consent. You can manage cookie preferences in your browser settings.",
+            "ar": "نستخدم ملفات تعريف الارتباط الأساسية لضمان وظائف المنصة. يمكن استخدام ملفات تعريف الارتباط التحليلية الاختيارية بموافقتك. يمكنك إدارة تفضيلات ملفات تعريف الارتباط في إعدادات المتصفح الخاص بك."
+          }
+        },
+        {
+          "title": {
+            "en": "11. Children's Privacy",
+            "ar": "11. خصوصية الأطفال"
+          },
+          "content": {
+            "en": "Our services are not intended for individuals under 18 years of age. We do not knowingly collect data from minors.",
+            "ar": "خدماتنا ليست مخصصة للأفراد الذين تقل أعمارهم عن 18 عاماً. نحن لا نجمع بيانات عن علم من القصر."
+          }
+        },
+        {
+          "title": {
+            "en": "12. Changes to This Policy",
+            "ar": "12. التغييرات على هذه السياسة"
+          },
+          "content": {
+            "en": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. Continued use of our services constitutes acceptance of the revised policy.",
+            "ar": "قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر التغييرات على هذه الصفحة مع تاريخ سريان محدث. يشكل الاستخدام المستمر لخدماتنا قبولاً للسياسة المنقحة."
+          }
+        },
+        {
+          "title": {
+            "en": "13. Contact Us",
+            "ar": "13. اتصل بنا"
+          },
+          "company_name": {
+            "en": "AURAS Technologies MENA FZCO",
+            "ar": "AURAS Technologies MENA FZCO"
+          },
+          "location": {
+            "en": "Dubai, United Arab Emirates",
+            "ar": "دبي، الإمارات العربية المتحدة"
+          },
+          "email": {
+            "en": "privacy@auraspay.com",
+            "ar": "privacy@auraspay.com"
+          },
+          "dpo_email": {
+            "en": "dpo@auraspay.com",
+            "ar": "dpo@auraspay.com"
+          }
+        },
+        {
+          "title": {
+            "en": "14. Supervisory Authority",
+            "ar": "14. السلطة الإشرافية"
+          },
+          "content": {
+            "en": "If you are located in the EEA, you have the right to lodge a complaint with your local data protection authority. In the UAE, you may contact the UAE Data Office.",
+            "ar": "إذا كنت موجوداً في المنطقة الاقتصادية الأوروبية، فلديك الحق في تقديم شكوى إلى سلطة حماية البيانات المحلية الخاصة بك. في الإمارات، يمكنك الاتصال بمكتب بيانات الإمارات."
+          }
+        }
+      ]
+    },
+    "terms_of_use": {
+      "title": {
+        "en": "Terms of Use – Auras Pay",
+        "ar": "شروط الاستخدام – Auras Pay"
+      },
+      "effective_date": {
+        "en": "30/04/2025",
+        "ar": "30/04/2025"
+      },
+      "legal_entity": {
+        "en": "AURAS Technologies MENA FZCO",
+        "ar": "AURAS Technologies MENA FZCO"
+      },
+      "jurisdiction": {
+        "en": "Dubai, United Arab Emirates",
+        "ar": "دبي، الإمارات العربية المتحدة"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "1. Acceptance of Terms",
+            "ar": "1. قبول الشروط"
+          },
+          "content": {
+            "en": "By registering and using Auras Pay (\"Service\"), the merchant (\"You\" or \"Merchant\") agrees to these Terms of Use. If you do not agree, you may not access or use the service.",
+            "ar": "By registering and using Auras Pay (\"Service\"), the merchant (\"You\" or \"Merchant\") agrees to these Terms of Use. If you do not agree, you may not access or use the service."
+          }
+        },
+        {
+          "title": {
+            "en": "2. Nature of the Service",
+            "ar": "2. طبيعة الخدمة"
+          },
+          "content": {
+            "en": "Auras Pay is a non-custodial blockchain payment gateway that enables merchants to receive direct on-chain payments from their customers. Auras Pay is provided as a Software-as-a-Service (SaaS) platform and does not hold, transfer, or process any fiat or crypto funds on behalf of merchants or customers.",
+            "ar": "Auras Pay is a non-custodial blockchain payment gateway that enables merchants to receive direct on-chain payments from their customers. Auras Pay is provided as a Software-as-a-Service (SaaS) platform and does not hold, transfer, or process any fiat or crypto funds on behalf of merchants or customers."
+          }
+        },
+        {
+          "title": {
+            "en": "3. Merchant Eligibility",
+            "ar": "3. أهلية التاجر"
+          },
+          "content": {
+            "en": "To use Auras Pay, you must:",
+            "ar": "لاستخدام Auras Pay، يجب عليك:"
+          },
+          "items": [
+            {
+              "en": "Be a registered business entity",
+              "ar": "أن تكون كياناً تجارياً مسجلاً"
+            },
+            {
+              "en": "Provide accurate business and identity documentation",
+              "ar": "تقديم وثائق الأعمال والهوية الدقيقة"
+            },
+            {
+              "en": "Complete KYC verification via a licensed third-party provider",
+              "ar": "إكمال التحقق من KYC عبر مزود خدمة خارجي مرخص"
+            }
+          ],
+          "note": {
+            "en": "You are responsible for ensuring that all data you provide is truthful and up to date.",
+            "ar": "أنت مسؤول عن التأكد من أن جميع البيانات التي تقدمها صحيحة ومحدثة."
+          }
+        },
+        {
+          "title": {
+            "en": "4. Service Fees",
+            "ar": "4. رسوم الخدمة"
+          },
+          "content": {
+            "en": "Merchants agree to pay fixed subscription fees for use of the Auras Pay platform. These fees are collected off-chain via bank transfer or approved payment processor. Auras Pay does not charge per transaction and does not take custody of funds.",
+            "ar": "Merchants agree to pay fixed subscription fees for use of the Auras Pay platform. These fees are collected off-chain via bank transfer or approved payment processor. Auras Pay does not charge per transaction and does not take custody of funds."
+          }
+        },
+        {
+          "title": {
+            "en": "5. Payment Flow",
+            "ar": "5. تدفق الدفع"
+          },
+          "items": [
+            {
+              "en": "Customers pay merchants directly via on-chain transactions",
+              "ar": "يدفع العملاء للتجار مباشرة عبر المعاملات على السلسلة"
+            },
+            {
+              "en": "Auras Pay only facilitates the user interface, payment links, and technical tools to enable this interaction",
+              "ar": "Auras Pay only facilitates the user interface, payment links, and technical tools to enable this interaction"
+            },
+            {
+              "en": "The company has no involvement in the transfer, custody, or exchange of virtual assets",
+              "ar": "الشركة ليس لها أي دور في نقل أو حفظ أو تبادل الأصول الافتراضية"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "6. Merchant Responsibilities",
+            "ar": "6. مسؤوليات التاجر"
+          },
+          "items": [
+            {
+              "en": "You are responsible for integrating Auras Pay's tools securely into your systems (e.g., API, plugins)",
+              "ar": "You are responsible for integrating Auras Pay's tools securely into your systems (e.g., API, plugins)"
+            },
+            {
+              "en": "You must ensure compliance with applicable local laws in your jurisdiction",
+              "ar": "يجب عليك التأكد من الامتثال للقوانين المحلية المعمول بها في ولايتك القضائية"
+            },
+            {
+              "en": "You shall not use the platform for any prohibited or unlawful purpose, including money laundering or fraud",
+              "ar": "You shall not use the platform for any prohibited or unlawful purpose, including money laundering or fraud"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "7. Data Use and Compliance",
+            "ar": "7. استخدام البيانات والامتثال"
+          },
+          "items": [
+            {
+              "en": "Auras Pay may collect business-related data and analytics to improve service delivery",
+              "ar": "قد تجمع Auras Pay البيانات والتحليلات المتعلقة بالأعمال لتحسين تقديم الخدمة"
+            },
+            {
+              "en": "Personal data is handled in accordance with our Privacy Policy",
+              "ar": "يتم التعامل مع البيانات الشخصية وفقاً لسياسة الخصوصية الخاصة بنا"
+            },
+            {
+              "en": "All KYC/AML requirements are fulfilled through licensed third-party providers, not directly by Auras Pay",
+              "ar": "All KYC/AML requirements are fulfilled through licensed third-party providers, not directly by Auras Pay"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "8. Third-Party Services",
+            "ar": "8. خدمات الأطراف الثالثة"
+          },
+          "content": {
+            "en": "The platform may integrate with third-party tools or services. Auras Technologies MENA FZCO shall not be held responsible for errors, failures, or liabilities arising from external services used in connection with the platform.",
+            "ar": "The platform may integrate with third-party tools or services. Auras Technologies MENA FZCO shall not be held responsible for errors, failures, or liabilities arising from external services used in connection with the platform."
+          }
+        },
+        {
+          "title": {
+            "en": "9. Intellectual Property",
+            "ar": "9. الملكية الفكرية"
+          },
+          "content": {
+            "en": "All intellectual property related to the Auras Pay platform, including code, design, branding, and documentation, remains the sole property of AURAS Technologies MENA FZCO.",
+            "ar": "All intellectual property related to the Auras Pay platform, including code, design, branding, and documentation, remains the sole property of AURAS Technologies MENA FZCO."
+          }
+        },
+        {
+          "title": {
+            "en": "10. Limitation of Liability",
+            "ar": "10. حدود المسؤولية"
+          },
+          "content": {
+            "en": "Auras Pay is provided \"as is\" without warranties of any kind. To the extent permitted by law, we disclaim all liability for losses, damages, or claims arising from your use of the platform.",
+            "ar": "Auras Pay is provided \"as is\" without warranties of any kind. To the extent permitted by law, we disclaim all liability for losses, damages, or claims arising from your use of the platform."
+          }
+        },
+        {
+          "title": {
+            "en": "11. Termination",
+            "ar": "11. الإنهاء"
+          },
+          "content": {
+            "en": "We reserve the right to suspend or terminate your access to the platform in case of:",
+            "ar": "نحتفظ بالحق في تعليق أو إنهاء وصولك إلى المنصة في حالة:"
+          },
+          "items": [
+            {
+              "en": "Violation of these terms",
+              "ar": "انتهاك هذه الشروط"
+            },
+            {
+              "en": "Fraudulent or unlawful activity",
+              "ar": "نشاط احتيالي أو غير قانوني"
+            },
+            {
+              "en": "Non-payment of subscription fees",
+              "ar": "عدم دفع رسوم الاشتراك"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "12. Governing Law",
+            "ar": "12. القانون الحاكم"
+          },
+          "content": {
+            "en": "These terms are governed by the laws of the United Arab Emirates. Any disputes shall be subject to the exclusive jurisdiction of the courts in Dubai.",
+            "ar": "These terms are governed by the laws of the United Arab Emirates. Any disputes shall be subject to the exclusive jurisdiction of the courts in Dubai."
+          }
+        },
+        {
+          "title": {
+            "en": "13. Amendments",
+            "ar": "13. التعديلات"
+          },
+          "content": {
+            "en": "These Terms of Use may be updated from time to time. Your continued use of the platform after such updates signifies your acceptance of the revised terms.",
+            "ar": "These Terms of Use may be updated from time to time. Your continued use of the platform after such updates signifies your acceptance of the revised terms."
+          }
+        },
+        {
+          "title": {
+            "en": "14. Contact",
+            "ar": "14. الاتصال"
+          },
+          "email": {
+            "en": "support@auraspay.com",
+            "ar": "support@auraspay.com"
+          }
+        }
+      ]
+    },
+    "refund_policy": {
+      "title": {
+        "en": "Refund Policy",
+        "ar": "سياسة الاسترداد"
+      },
+      "company": {
+        "en": "AURAS Technologies MENA FZCO",
+        "ar": "AURAS Technologies MENA FZCO"
+      },
+      "effective_date": {
+        "en": "1 December 2025",
+        "ar": "1 ديسمبر 2025"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "1. Nature of Service and Irreversibility of On-Chain Transactions",
+            "ar": "1. طبيعة الخدمة وعدم قابلية المعاملات على السلسلة للإلغاء"
+          },
+          "content": {
+            "en": "Auras Pay operates exclusively as a non-custodial distributed ledger technology (DLT) platform. The Company does not receive, store, transmit, or control any virtual assets on behalf of users. All cryptocurrency payments facilitated through Auras Pay occur directly between the merchant and the customer on a public blockchain network.",
+            "ar": "Auras Pay operates exclusively as a non-custodial distributed ledger technology (DLT) platform. The Company does not receive, store, transmit, or control any virtual assets on behalf of users. All cryptocurrency payments facilitated through Auras Pay occur directly between the merchant and the customer on a public blockchain network."
+          },
+          "key_points": [
+            {
+              "en": "Auras Pay has no technical or legal ability to reverse, cancel, or refund any blockchain transaction.",
+              "ar": "ليس لدى Auras Pay أي قدرة تقنية أو قانونية لعكس أو إلغاء أو استرداد أي معاملة بلوكشين."
+            },
+            {
+              "en": "All on-chain transfers are final, irreversible, and not subject to chargebacks once broadcast to the network.",
+              "ar": "All on-chain transfers are final, irreversible, and not subject to chargebacks once broadcast to the network."
+            },
+            {
+              "en": "Any refund related to a customer purchase must be handled solely and directly between the merchant and the customer.",
+              "ar": "Any refund related to a customer purchase must be handled solely and directly between the merchant and the customer."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "2. Refunds Relating to Subscription Fees or Transaction Credits",
+            "ar": "2. المبالغ المستردة المتعلقة برسوم الاشتراك أو أرصدة المعاملات"
+          },
+          "eligible_refunds": {
+            "title": {
+              "en": "2.1 Eligible Refunds",
+              "ar": "2.1 المبالغ المستردة المؤهلة"
+            },
+            "content": {
+              "en": "A refund request may be approved if:",
+              "ar": "قد تتم الموافقة على طلب الاسترداد إذا:"
+            },
+            "items": [
+              {
+                "en": "a) A billing error occurred resulting in an incorrect charge;",
+                "ar": "أ) حدث خطأ في الفوترة أدى إلى رسوم غير صحيحة؛"
+              },
+              {
+                "en": "b) A material technical failure of the Auras Pay platform prevented the user from accessing the service;",
+                "ar": "ب) فشل تقني جوهري في منصة Auras Pay منع المستخدم من الوصول إلى الخدمة؛"
+              },
+              {
+                "en": "c) The user cancels a new subscription within seven (7) days of activation, provided that no transaction credits have been consumed.",
+                "ar": "c) The user cancels a new subscription within seven (7) days of activation, provided that no transaction credits have been consumed."
+              }
+            ]
+          },
+          "non_eligible_refunds": {
+            "title": {
+              "en": "2.2 Non-Eligible Refunds",
+              "ar": "2.2 المبالغ المستردة غير المؤهلة"
+            },
+            "content": {
+              "en": "Refunds will not be issued for:",
+              "ar": "لن يتم إصدار المبالغ المستردة لـ:"
+            },
+            "items": [
+              {
+                "en": "Consumed transaction credits;",
+                "ar": "أرصدة المعاملات المستهلكة؛"
+              },
+              {
+                "en": "Subscription periods during which the service was accessed or used;",
+                "ar": "فترات الاشتراك التي تم خلالها الوصول إلى الخدمة أو استخدامها؛"
+              },
+              {
+                "en": "Free trials that converted to paid plans after usage;",
+                "ar": "التجارب المجانية التي تحولت إلى خطط مدفوعة بعد الاستخدام؛"
+              },
+              {
+                "en": "Inability to process payments due to incorrect merchant wallet configuration, network congestion, or third-party system failures;",
+                "ar": "Inability to process payments due to incorrect merchant wallet configuration, network congestion, or third-party system failures;"
+              },
+              {
+                "en": "User errors relating to crypto transfers.",
+                "ar": "أخطاء المستخدم المتعلقة بتحويلات العملات الرقمية."
+              }
+            ],
+            "note": {
+              "en": "Auras Pay is not responsible for losses arising from network downtime, gas-fee fluctuations, incorrect wallet addresses, or blockchain-related risks inherent to decentralized systems.",
+              "ar": "Auras Pay is not responsible for losses arising from network downtime, gas-fee fluctuations, incorrect wallet addresses, or blockchain-related risks inherent to decentralized systems."
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "3. Merchant Responsibility for Customer Refunds",
+            "ar": "3. مسؤولية التاجر عن استرداد أموال العملاء"
+          },
+          "content": {
+            "en": "Merchants utilizing Auras Pay acknowledge and agree that:",
+            "ar": "يقر التجار الذين يستخدمون Auras Pay ويوافقون على أن:"
+          },
+          "items": [
+            {
+              "en": "They bear full and exclusive responsibility for issuing refunds to their customers;",
+              "ar": "يتحملون المسؤولية الكاملة والحصرية عن إصدار المبالغ المستردة لعملائهم؛"
+            },
+            {
+              "en": "Refunds must be executed by sending cryptocurrency directly back to the customer's wallet address;",
+              "ar": "يجب تنفيذ المبالغ المستردة عن طريق إرسال العملة الرقمية مباشرة إلى عنوان محفظة العميل؛"
+            },
+            {
+              "en": "Auras Pay does not mediate disputes, process chargebacks, or intervene in merchant–customer relationships.",
+              "ar": "لا تتوسط Auras Pay في النزاعات أو تعالج استرداد المدفوعات أو تتدخل في علاقات التاجر والعميل."
+            }
+          ],
+          "note": {
+            "en": "Each merchant remains independently responsible for compliance with applicable consumer protection and commercial laws in their jurisdiction.",
+            "ar": "Each merchant remains independently responsible for compliance with applicable consumer protection and commercial laws in their jurisdiction."
+          }
+        },
+        {
+          "title": {
+            "en": "4. Refund Request Procedure (Auras Pay Fees Only)",
+            "ar": "4. إجراء طلب الاسترداد (رسوم Auras Pay فقط)"
+          },
+          "content": {
+            "en": "Requests concerning subscription fees or transaction credits must be submitted to: support@auraspay.com",
+            "ar": "يجب تقديم الطلبات المتعلقة برسوم الاشتراك أو أرصدة المعاملات إلى: support@auraspay.com"
+          },
+          "requirements": [
+            {
+              "en": "Registered account email address;",
+              "ar": "عنوان البريد الإلكتروني للحساب المسجل؛"
+            },
+            {
+              "en": "Date and description of the charge;",
+              "ar": "تاريخ ووصف الرسوم؛"
+            },
+            {
+              "en": "Reason for the refund request;",
+              "ar": "سبب طلب الاسترداد؛"
+            },
+            {
+              "en": "Supporting documentation, if applicable.",
+              "ar": "الوثائق الداعمة، إن وجدت."
+            }
+          ],
+          "note": {
+            "en": "Auras Pay will review all requests and respond within five (5) business days. Approval of any refund is solely at the discretion of Auras Technologies MENA FZCO.",
+            "ar": "Auras Pay will review all requests and respond within five (5) business days. Approval of any refund is solely at the discretion of Auras Technologies MENA FZCO."
+          }
+        },
+        {
+          "title": {
+            "en": "5. Amendments to This Policy",
+            "ar": "5. التعديلات على هذه السياسة"
+          },
+          "content": {
+            "en": "Auras Technologies MENA FZCO reserves the right to amend, update, or modify this Refund Policy at any time. Any revisions will take effect upon publication on the Auras Pay website. Continued use of the platform constitutes acceptance of the updated terms.",
+            "ar": "Auras Technologies MENA FZCO reserves the right to amend, update, or modify this Refund Policy at any time. Any revisions will take effect upon publication on the Auras Pay website. Continued use of the platform constitutes acceptance of the updated terms."
+          }
+        },
+        {
+          "title": {
+            "en": "6. Governing Law",
+            "ar": "6. القانون الحاكم"
+          },
+          "content": {
+            "en": "This Refund Policy shall be governed by and construed in accordance with the laws applicable in the Dubai Multi Commodities Centre (DMCC), United Arab Emirates, without regard to conflict-of-law principles.",
+            "ar": "This Refund Policy shall be governed by and construed in accordance with the laws applicable in the Dubai Multi Commodities Centre (DMCC), United Arab Emirates, without regard to conflict-of-law principles."
+          }
+        }
+      ]
+    },
+    "risk_disclosure": {
+      "title": {
+        "en": "Risk Disclosure Statement – Auras Pay",
+        "ar": "بيان الإفصاح عن المخاطر – Auras Pay"
+      },
+      "effective_date": {
+        "en": "30/04/2025",
+        "ar": "30/04/2025"
+      },
+      "issued_by": {
+        "en": "AURAS Technologies MENA FZCO",
+        "ar": "AURAS Technologies MENA FZCO"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "1. Purpose of This Statement",
+            "ar": "1. الغرض من هذا البيان"
+          },
+          "content": {
+            "en": "This Risk Disclosure Statement is intended to inform merchants and users of Auras Pay (\"you\") of the potential risks associated with using blockchain-based systems and third-party services integrated within the Auras Pay platform. By using Auras Pay, you acknowledge that you understand and accept the following risks.",
+            "ar": "This Risk Disclosure Statement is intended to inform merchants and users of Auras Pay (\"you\") of the potential risks associated with using blockchain-based systems and third-party services integrated within the Auras Pay platform. By using Auras Pay, you acknowledge that you understand and accept the following risks."
+          }
+        },
+        {
+          "title": {
+            "en": "2. No Custody or Asset Handling",
+            "ar": "2. عدم الاحتجاز أو التعامل مع الأصول"
+          },
+          "content": {
+            "en": "Auras Pay is a non-custodial Software-as-a-Service (SaaS) platform. We do not hold, store, or transfer any fiat or virtual assets on behalf of merchants or customers. Payments are made directly from customer to merchant on-chain. Auras Pay is not a Virtual Asset Service Provider (VASP) and does not provide financial intermediation of any kind.",
+            "ar": "Auras Pay is a non-custodial Software-as-a-Service (SaaS) platform. We do not hold, store, or transfer any fiat or virtual assets on behalf of merchants or customers. Payments are made directly from customer to merchant on-chain. Auras Pay is not a Virtual Asset Service Provider (VASP) and does not provide financial intermediation of any kind."
+          }
+        },
+        {
+          "title": {
+            "en": "3. Blockchain Risk",
+            "ar": "3. مخاطر البلوكشين"
+          },
+          "content": {
+            "en": "Use of blockchain technologies (such as Solana) involves inherent risks, including but not limited to:",
+            "ar": "ينطوي استخدام تقنيات البلوكشين (مثل Solana) على مخاطر كامنة، بما في ذلك على سبيل المثال لا الحصر:"
+          },
+          "items": [
+            {
+              "en": "Network congestion, delayed confirmations, or failed transactions",
+              "ar": "ازدحام الشبكة أو التأكيدات المتأخرة أو المعاملات الفاشلة"
+            },
+            {
+              "en": "Smart contract vulnerabilities or exploits",
+              "ar": "نقاط ضعف أو استغلال العقود الذكية"
+            },
+            {
+              "en": "Unexpected changes in transaction fees or protocol behavior",
+              "ar": "تغييرات غير متوقعة في رسوم المعاملات أو سلوك البروتوكول"
+            },
+            {
+              "en": "Blockchain forks or governance changes that may impact functionality",
+              "ar": "انقسامات البلوكشين أو تغييرات الحوكمة التي قد تؤثر على الوظائف"
+            }
+          ],
+          "note": {
+            "en": "You are solely responsible for ensuring that your connected wallet addresses and integrations are correctly configured.",
+            "ar": "You are solely responsible for ensuring that your connected wallet addresses and integrations are correctly configured."
+          }
+        },
+        {
+          "title": {
+            "en": "4. Volatility of Virtual Assets",
+            "ar": "4. تقلب الأصول الافتراضية"
+          },
+          "content": {
+            "en": "Virtual assets and tokens are subject to high market volatility, regulatory changes, and limited liquidity. Auras Pay does not guarantee or influence any asset price, transaction value, or token utility. Merchants are advised to conduct their own due diligence and risk assessment before accepting cryptocurrency payments.",
+            "ar": "Virtual assets and tokens are subject to high market volatility, regulatory changes, and limited liquidity. Auras Pay does not guarantee or influence any asset price, transaction value, or token utility. Merchants are advised to conduct their own due diligence and risk assessment before accepting cryptocurrency payments."
+          }
+        },
+        {
+          "title": {
+            "en": "5. Third-Party Service Providers",
+            "ar": "5. مزودو الخدمات الخارجيون"
+          },
+          "content": {
+            "en": "Auras Pay may integrate or facilitate access to third-party services, such as:",
+            "ar": "قد تدمج Auras Pay أو تسهل الوصول إلى خدمات الأطراف الثالثة، مثل:"
+          },
+          "items": [
+            {
+              "en": "Wallet providers",
+              "ar": "مزودو المحفظة"
+            },
+            {
+              "en": "On-chain payment relays",
+              "ar": "مرحلات الدفع على السلسلة"
+            },
+            {
+              "en": "Analytics dashboards",
+              "ar": "لوحات تحكم التحليلات"
+            },
+            {
+              "en": "Web3 utilities",
+              "ar": "أدوات Web3"
+            }
+          ],
+          "note": {
+            "en": "These services operate independently and are governed by their own terms and risks. Auras Pay is not liable for any technical failure, data loss, or damages arising from their use.",
+            "ar": "These services operate independently and are governed by their own terms and risks. Auras Pay is not liable for any technical failure, data loss, or damages arising from their use."
+          }
+        },
+        {
+          "title": {
+            "en": "6. Legal and Regulatory Risk",
+            "ar": "6. المخاطر القانونية والتنظيمية"
+          },
+          "content": {
+            "en": "The legal and regulatory treatment of virtual assets varies across jurisdictions and may change without notice. You are solely responsible for ensuring that your use of Auras Pay is compliant with local laws, including but not limited to tax, licensing, or reporting obligations.",
+            "ar": "The legal and regulatory treatment of virtual assets varies across jurisdictions and may change without notice. You are solely responsible for ensuring that your use of Auras Pay is compliant with local laws, including but not limited to tax, licensing, or reporting obligations."
+          }
+        },
+        {
+          "title": {
+            "en": "7. System Availability and Downtime",
+            "ar": "7. توفر النظام ووقت التوقف"
+          },
+          "content": {
+            "en": "While Auras Pay aims to maintain a high level of availability, we do not guarantee uninterrupted access. System downtime, maintenance, or third-party outages may affect the performance of the platform. We are not responsible for any loss of revenue or disruption caused by such events.",
+            "ar": "While Auras Pay aims to maintain a high level of availability, we do not guarantee uninterrupted access. System downtime, maintenance, or third-party outages may affect the performance of the platform. We are not responsible for any loss of revenue or disruption caused by such events."
+          }
+        },
+        {
+          "title": {
+            "en": "8. Security",
+            "ar": "8. الأمان"
+          },
+          "content": {
+            "en": "While Auras Pay does not hold any user funds or private keys, merchants are responsible for maintaining their own operational and cybersecurity controls. This includes proper wallet management, secure integration of APIs, and controlling access to merchant dashboards.",
+            "ar": "While Auras Pay does not hold any user funds or private keys, merchants are responsible for maintaining their own operational and cybersecurity controls. This includes proper wallet management, secure integration of APIs, and controlling access to merchant dashboards."
+          }
+        },
+        {
+          "title": {
+            "en": "9. No Financial Advice",
+            "ar": "9. لا نصيحة مالية"
+          },
+          "content": {
+            "en": "Auras Pay does not provide financial, legal, or tax advice. All use of the platform is at your own risk. You are strongly advised to consult with professional advisors before making decisions involving digital assets.",
+            "ar": "Auras Pay does not provide financial, legal, or tax advice. All use of the platform is at your own risk. You are strongly advised to consult with professional advisors before making decisions involving digital assets."
+          }
+        },
+        {
+          "title": {
+            "en": "10. Acceptance of Risk",
+            "ar": "10. قبول المخاطر"
+          },
+          "content": {
+            "en": "By using Auras Pay, you confirm that:",
+            "ar": "باستخدام Auras Pay، فإنك تؤكد أن:"
+          },
+          "items": [
+            {
+              "en": "You understand the technical and regulatory risks involved",
+              "ar": "أنت تفهم المخاطر التقنية والتنظيمية المعنية"
+            },
+            {
+              "en": "You accept full responsibility for your use of the platform",
+              "ar": "أنت تقبل المسؤولية الكاملة عن استخدامك للمنصة"
+            },
+            {
+              "en": "You release AURAS Technologies MENA FZCO from liability arising from market loss, technical failure, or third-party service behavior",
+              "ar": "You release AURAS Technologies MENA FZCO from liability arising from market loss, technical failure, or third-party service behavior"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "11. Contact",
+            "ar": "11. الاتصال"
+          },
+          "email": {
+            "en": "support@auraspay.com",
+            "ar": "support@auraspay.com"
+          }
+        }
+      ]
+    },
+    "service_description": {
+      "title": {
+        "en": "Service Description – Auras Pay",
+        "ar": "وصف الخدمة – Auras Pay"
+      },
+      "company": {
+        "en": "AURAS Technologies MENA FZCO",
+        "ar": "AURAS Technologies MENA FZCO"
+      },
+      "service_name": {
+        "en": "Auras Pay",
+        "ar": "Auras Pay"
+      },
+      "jurisdiction": {
+        "en": "Dubai, United Arab Emirates",
+        "ar": "دبي، الإمارات العربية المتحدة"
+      },
+      "service_type": {
+        "en": "Non-custodial Blockchain Payment Interface (DLT SaaS Tool)",
+        "ar": "واجهة دفع بلوكشين غير احتجازية (أداة DLT SaaS)"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "1. Overview",
+            "ar": "1. نظرة عامة"
+          },
+          "content": {
+            "en": "Auras Pay is a non-custodial, blockchain-based payment interface offered as a Software-as-a-Service (SaaS) solution for merchants. The platform enables businesses to generate on-chain payment requests and accept direct cryptocurrency payments from customers without handling or processing any virtual or fiat assets.",
+            "ar": "Auras Pay is a non-custodial, blockchain-based payment interface offered as a Software-as-a-Service (SaaS) solution for merchants. The platform enables businesses to generate on-chain payment requests and accept direct cryptocurrency payments from customers without handling or processing any virtual or fiat assets."
+          }
+        },
+        {
+          "title": {
+            "en": "2. Key Functionalities",
+            "ar": "2. الوظائف الرئيسية"
+          },
+          "items": [
+            {
+              "en": "Generation of Solana-compatible payment links",
+              "ar": "إنشاء روابط دفع متوافقة مع Solana"
+            },
+            {
+              "en": "Merchant dashboard with analytics and tracking tools",
+              "ar": "لوحة تحكم التاجر مع أدوات التحليلات والتتبع"
+            },
+            {
+              "en": "API access for eCommerce or POS integration",
+              "ar": "وصول API لتكامل التجارة الإلكترونية أو نقاط البيع"
+            },
+            {
+              "en": "No-code front-end payment request interface",
+              "ar": "واجهة طلب دفع أمامية بدون كود"
+            },
+            {
+              "en": "Compatibility with major Web3 wallets",
+              "ar": "التوافق مع محافظ Web3 الرئيسية"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "3. Flow of Funds",
+            "ar": "3. تدفق الأموال"
+          },
+          "items": [
+            {
+              "en": "No funds—whether fiat or crypto—flow through or are handled by Auras Pay.",
+              "ar": "لا تتدفق أو تُعالج أي أموال - سواء كانت عملات ورقية أو رقمية - من خلال Auras Pay."
+            },
+            {
+              "en": "The payment occurs directly between the customer and the merchant via on-chain peer-to-peer transaction.",
+              "ar": "The payment occurs directly between the customer and the merchant via on-chain peer-to-peer transaction."
+            },
+            {
+              "en": "Auras Pay does not collect, hold, transfer, or settle any funds.",
+              "ar": "لا تجمع Auras Pay أو تحتفظ أو تنقل أو تسوي أي أموال."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "4. Legal and Regulatory Position",
+            "ar": "4. الموقف القانوني والتنظيمي"
+          },
+          "items": [
+            {
+              "en": "Auras Pay is a non-custodial tool built on Distributed Ledger Technology (DLT)",
+              "ar": "Auras Pay هي أداة غير احتجازية مبنية على تقنية دفتر الأستاذ الموزع (DLT)"
+            },
+            {
+              "en": "The company does not operate as a Virtual Asset Service Provider (VASP)",
+              "ar": "الشركة لا تعمل كمزود خدمات الأصول الافتراضية (VASP)"
+            },
+            {
+              "en": "No license is required under current UAE financial regulations for this technical software offering",
+              "ar": "لا يلزم ترخيص بموجب اللوائح المالية الحالية في الإمارات لعرض البرمجيات التقنية هذا"
+            },
+            {
+              "en": "KYC for merchants is performed through licensed third-party providers only",
+              "ar": "يتم إجراء KYC للتجار من خلال مزودي خدمات خارجيين مرخصين فقط"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "5. Commercial Model",
+            "ar": "5. النموذج التجاري"
+          },
+          "items": [
+            {
+              "en": "Merchants pay a fixed monthly subscription fee to use Auras Pay tools",
+              "ar": "يدفع التجار رسوم اشتراك شهرية ثابتة لاستخدام أدوات Auras Pay"
+            },
+            {
+              "en": "Subscription payments are made through off-chain methods (e.g., bank transfer or PSP)",
+              "ar": "يتم دفع رسوم الاشتراك من خلال طرق خارج السلسلة (مثل التحويل البنكي أو PSP)"
+            },
+            {
+              "en": "There is no per-transaction fee or commission on on-chain payments",
+              "ar": "لا توجد رسوم لكل معاملة أو عمولة على المدفوعات على السلسلة"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "6. Technical Infrastructure",
+            "ar": "6. البنية التحتية التقنية"
+          },
+          "items": [
+            {
+              "en": "Built on the Solana blockchain",
+              "ar": "مبني على بلوكشين Solana"
+            },
+            {
+              "en": "Hosted via secure VPS servers (e.g., Hetzner EU)",
+              "ar": "مستضاف عبر خوادم VPS آمنة (مثل Hetzner EU)"
+            },
+            {
+              "en": "Integrated with third-party services such as Jupiter (for reference rates), DingConnect, and virtual card APIs (e.g., NymCard)",
+              "ar": "Integrated with third-party services such as Jupiter (for reference rates), DingConnect, and virtual card APIs (e.g., NymCard)"
+            },
+            {
+              "en": "Auras Pay does not retain private keys, seed phrases, or wallet access",
+              "ar": "لا تحتفظ Auras Pay بالمفاتيح الخاصة أو عبارات الاسترداد أو الوصول إلى المحفظة"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "7. Security Measures",
+            "ar": "7. التدابير الأمنية"
+          },
+          "items": [
+            {
+              "en": "TLS encryption and API authentication for all platform access",
+              "ar": "تشفير TLS ومصادقة API لجميع عمليات الوصول إلى المنصة"
+            },
+            {
+              "en": "No sensitive data stored related to crypto transactions",
+              "ar": "لا توجد بيانات حساسة مخزنة تتعلق بمعاملات العملات الرقمية"
+            },
+            {
+              "en": "Full control remains with the merchant and their connected wallets",
+              "ar": "يبقى التحكم الكامل مع التاجر ومحافظه المتصلة"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "8. Target Users",
+            "ar": "8. المستخدمون المستهدفون"
+          },
+          "items": [
+            {
+              "en": "Registered businesses (merchants)",
+              "ar": "الشركات المسجلة (التجار)"
+            },
+            {
+              "en": "Crypto-accepting stores, service providers, and eCommerce platforms",
+              "ar": "المتاجر ومقدمو الخدمات ومنصات التجارة الإلكترونية التي تقبل العملات الرقمية"
+            },
+            {
+              "en": "No individual (retail) user onboarding",
+              "ar": "لا يوجد تأهيل للمستخدمين الأفراد (التجزئة)"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "9. Contact",
+            "ar": "9. الاتصال"
+          },
+          "email": {
+            "en": "support@auraspay.com",
+            "ar": "support@auraspay.com"
+          }
+        }
+      ]
+    }
+  }
+}

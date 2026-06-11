@@ -1,0 +1,35 @@
+{
+    "Hero": {
+        "title": "AurasPay Dashboard",
+        "subtitle": "Accept crypto payments globally with advanced analytics and real-time insights.",
+        "analytics": "Payment Analytics",
+        "analyticsDesc": "Real-time insights and detailed reports",
+        "cardManagement": "Multi-Chain Support",
+        "cardManagementDesc": "ETH, BNB, Tron, Solana and more",
+        "tracking": "Transaction Tracking",
+        "trackingDesc": "Monitor every payment in real-time",
+        "enterDashboard": "Enter Dashboard"
+    },
+    "Login": {
+        "title": "Welcome Back",
+        "subtitle": "Sign in to your AurasPay merchant account",
+        "emailLabel": "Email Address",
+        "emailPlaceholder": "Enter your email",
+        "passwordLabel": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "signIn": "Sign In",
+        "signingIn": "Signing in...",
+        "orContinueWith": "Or continue with",
+        "noAccount": "Don't have an account?",
+        "register": "Create account",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "validation": {
+            "emailRequired": "Email is required",
+            "emailInvalid": "Please enter a valid email address",
+            "passwordMin": "Password must be at least 6 characters"
+        }
+    }
+}

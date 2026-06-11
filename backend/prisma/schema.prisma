@@ -1,0 +1,211 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model credit_pricing {
+  id                String   @id
+  name              String   @unique
+  display_name      String
+  price_per_credit  Float
+  min_credits       Int      @default(1)
+  max_credits       Int      @default(10000)
+  is_active         Boolean  @default(true)
+  allowedFor        String   @default("ALL")
+  description       String?
+  created_at        DateTime @default(now())
+  updated_at        DateTime
+  subscription_tier String?
+}
+
+model payments {
+  id                    String    @id
+  user_id               String
+  amount                Float
+  currency              String    @default("SOL")
+  network               String    @default("solana")
+  label                 String
+  message               String
+  solana_pay_url        String
+  qr_code_data          String?
+  reference             String?   @unique
+  public_id             String?   @unique  // Secure public identifier for shareable links (e.g., pay_abc123...)
+  transaction_signature String?
+  verified_at           DateTime?
+  webhook_url           String?
+  created_via_api       Boolean   @default(false)
+  status                String    @default("PENDING")
+  created_at            DateTime  @default(now())
+  updated_at            DateTime
+  recipient_address     String?
+  transaction_hash      String?
+  fiat_amount           Float?
+  fiat_currency         String?
+  merchant_reference    String?
+  users                 users     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+}
+
+model subscription_plans {
+  id              String   @id
+  name            String   @unique
+  display_name    String
+  description     String
+  credits         Int
+  price           Float
+  currency        String   @default("USD")
+  stripe_price_id String?
+  features        String
+  is_active       Boolean  @default(true)
+  is_monthly      Boolean  @default(true)
+  sort_order      Int      @default(0)
+  created_at      DateTime @default(now())
+  updated_at      DateTime
+}
+
+model subscriptions {
+  id                String   @id
+  user_id           String
+  plan_name         String
+  credits           Int
+  status            String   @default("ACTIVE")
+  start_date        DateTime @default(now())
+  end_date          DateTime
+  is_monthly        Boolean  @default(true)
+  auto_renew        Boolean  @default(false)
+  stripe_payment_id String?
+  crypto_payment_id String?
+  amount_paid       Float
+  created_at        DateTime @default(now())
+  updated_at        DateTime
+  users             users    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+}
+
+model ticket_messages {
+  id             String   @id
+  ticket_id      String
+  user_id        String
+  message        String
+  is_admin_reply Boolean  @default(false)
+  created_at     DateTime @default(now())
+  users          users    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  tickets        tickets  @relation(fields: [ticket_id], references: [id], onDelete: Cascade)
+}
+
+model tickets {
+  id              String            @id
+  user_id         String
+  subject         String
+  description     String
+  status          String            @default("OPEN")
+  priority        String            @default("MEDIUM")
+  category        String            @default("GENERAL")
+  created_at      DateTime          @default(now())
+  updated_at      DateTime
+  ticket_messages ticket_messages[]
+  users           users             @relation(fields: [user_id], references: [id], onDelete: Cascade)
+}
+
+model transactions {
+  id                String   @id
+  user_id           String
+  credits_added     Int
+  amount_paid       Float
+  payment_method    String
+  stripe_payment_id String?
+  status            String   @default("PENDING")
+  created_at        DateTime @default(now())
+  users             users    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+}
+
+model users {
+  id                        String            @id
+  email                     String            @unique
+  password_hash             String?
+  google_id                 String?           @unique
+  facebook_id               String?           @unique
+  name                      String?
+  picture                   String?
+  auth_provider             String            @default("email")
+  wallet_address            String?
+  api_key                   String?           @unique
+  webhook_secret            String?           @unique
+  transaction_credits       Int               @default(0)
+  is_admin                  Boolean           @default(false)
+  status                    String            @default("ACTIVE")
+  subscription_tier         String            @default("NONE")
+  subscription_status       String            @default("INACTIVE")
+  subscription_start_date   DateTime?
+  subscription_end_date     DateTime?
+  monthly_credits           Int               @default(0)
+  credits_reset_date        DateTime?
+  stripe_customer_id        String?           @unique
+  stripe_subscription_id    String?           @unique
+  trial_ends_at             DateTime?
+  cancel_at_period_end      Boolean           @default(false)
+  current_period_end        DateTime?
+  email_verified            Boolean           @default(false)
+  verification_token        String?           @unique
+  verification_code         String?
+  verification_token_expiry DateTime?
+  password_reset_token      String?           @unique
+  password_reset_expiry     DateTime?
+  two_fa_code               String?
+  two_fa_expiry             DateTime?
+  two_fa_attempts           Int               @default(0)
+  created_at                DateTime          @default(now())
+  updated_at                DateTime
+  btc_address               String?
+  eth_address               String?
+  bnb_address               String?
+  tron_address              String?
+
+  // Onboarding & Profile Fields (Old - kept for backward compatibility)
+  company_name              String?
+  position                  String?
+  location                  String?
+  city                      String?
+  onboarding_completed      Boolean           @default(false)
+  onboarding_completed_at   DateTime?
+
+  // New Onboarding Fields - Company Information
+  legal_trade_name          String?
+  registered_address        String?
+  company_mobile            String?
+  tax_number                String?
+
+  payments                  payments[]
+  subscriptions             subscriptions[]
+  ticket_messages           ticket_messages[]
+  tickets                   tickets[]
+  transactions              transactions[]
+}
+
+model wallet_ticket_messages {
+  id             String         @id
+  ticket_id      String
+  email          String
+  name           String?
+  message        String
+  is_admin_reply Boolean        @default(false)
+  created_at     DateTime       @default(now())
+  wallet_tickets wallet_tickets @relation(fields: [ticket_id], references: [id], onDelete: Cascade)
+}
+
+model wallet_tickets {
+  id                     String                   @id
+  email                  String
+  name                   String?
+  subject                String
+  description            String
+  status                 String                   @default("OPEN")
+  priority               String                   @default("MEDIUM")
+  category               String                   @default("WALLET")
+  created_at             DateTime                 @default(now())
+  updated_at             DateTime
+  wallet_ticket_messages wallet_ticket_messages[]
+}

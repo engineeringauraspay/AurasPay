@@ -1,0 +1,19 @@
+{
+  "main": [
+    {
+      "name": "facebook",
+      "icon": "FaFacebookF",
+      "link": "https://www.facebook.com/share/16hgaEA3Pv/"
+    },
+    {
+      "name": "x",
+      "icon": "FaXTwitter",
+      "link": "https://x.com/auras_wallet"
+    },
+    {
+      "name": "linkedin",
+      "icon": "FaLinkedinIn",
+      "link": "https://www.linkedin.com/company/auras-technolgies-mena-fzco/"
+    }
+  ]
+}

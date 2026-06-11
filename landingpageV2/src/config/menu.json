@@ -1,0 +1,106 @@
+{
+  "main": [
+    {
+      "name": "Solutions",
+      "url": "",
+      "hasChildren": true,
+      "children": [
+        {
+          "name": "Point of Sale (POS)",
+          "url": "/features/pos"
+        },
+        {
+          "name": "QR Payments",
+          "url": "/qr-payments"
+        },
+        {
+          "name": "Smart Invoicing",
+          "url": "/invoicing"
+        },
+        {
+          "name": "Dashboard & Analytics",
+          "url": "/features/dashboard"
+        },
+        {
+          "name": "Plugins",
+          "url": "/features/plugins"
+        },
+        {
+          "name": "API Documentation",
+          "url": "/api-docs"
+        }
+      ]
+    },
+    {
+      "name": "Pricing",
+      "url": "/pricing-v1"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "/privacy-policy"
+    },
+    {
+      "name": "Contact",
+      "url": "/contact"
+    }
+  ],
+  "footer": [
+    {
+      "title": "Quick Links",
+      "children": [
+        {
+          "name": "Solutions",
+          "url": "/#solutions"
+        },
+        {
+          "name": "Pricing",
+          "url": "/pricing-v1"
+        },
+        {
+          "name": "Contact",
+          "url": "/contact"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "children": [
+        {
+          "name": "API Documentation",
+          "url": "/api-docs"
+        },
+        {
+          "name": "Plugins",
+          "url": "/features/plugins"
+        },
+        {
+          "name": "How It Works",
+          "url": "/how-it-works"
+        }
+      ]
+    },
+    {
+      "title": "Contact",
+      "children": [
+        {
+          "name": "Dubai, United Arab Emirates",
+          "url": "https://www.google.com/maps"
+        },
+        {
+          "name": "Email: support@auraspay.com",
+          "url": "mailto:support@auraspay.com"
+        }
+      ]
+    }
+  ],
+  "footer_bottom": [
+    {
+      "name": "Privacy Policy",
+      "url": "/privacy-policy"
+    },
+    {
+      "name": "Terms of Use",
+      "url": "/terms-of-use"
+    }
+  ]
+}
